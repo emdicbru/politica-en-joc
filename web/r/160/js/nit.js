@@ -292,7 +292,7 @@ function nitDuel(p, { flip = false, year = "", poll = false } = {}) {
   return `<button type="button" class="nt-duel lvl-${a.lvl || "segur"}" data-prov="${p.i}">
     <span class="nt-duel-h"><b>${esc(p.name)}</b><small>${p.seats} ${p.seats === 1 ? "escó" : "escons"}${p.escrutat < 100 ? ` · ${espPct(p.escrutat, 0)} escrutat` : year ? ` · ${esc(year)}` : ""}</small>${a.lvl ? `<em class="nt-badge">${a.lvl === "fil" ? "Al fil" : "Ajustat"}</em>` : ""}</span>
     <span class="nt-vs">${nitChip(a.victim || a.holder, "has")}<span class="nt-vs-a" aria-hidden="true">⇄</span>${nitChip(a.challenger)}</span>
-    <span class="nt-need">${poll ? `Segons les enquestes, a ${esc(nitSig(a.challenger))} li faltarien` : year ? `A ${esc(nitSig(a.challenger))} li van faltar` : `A ${esc(nitSig(a.challenger))} li falten`} <b>${nitN(a.need)}</b> vots <small>(${nitPct(a.margin, 2)})</small></span>
+    <span class="nt-need">${poll === "vot" ? `Amb el vot d'Espanya, a ${esc(nitSig(a.challenger))} li faltarien` : poll ? `Segons les enquestes, a ${esc(nitSig(a.challenger))} li faltarien` : year ? `A ${esc(nitSig(a.challenger))} li van faltar` : `A ${esc(nitSig(a.challenger))} li falten`} <b>${nitN(a.need)}</b> vots <small>(${nitPct(a.margin, 2)})</small></span>
     <span class="nt-tug" aria-hidden="true"><i style="width:${(a.ratio * 100).toFixed(1)}%;--c:${nitParty(a.challenger).color}"></i></span>
     ${a.barrier ? `<span class="nt-barrier">${esc(nitSig(a.victim))} quedaria per sota del 3 % i perdria l'escó</span>` : ""}
     ${flip ? `<span class="nt-flip">↻ Acaba de canviar de mans</span>` : ""}
@@ -459,17 +459,22 @@ function espPaint(first = false) {
   $("[data-gov]", root).innerHTML = live && d ? nitGovHtml(d) : "";
   // Pestanyes: [id, títol, secció]
   const play = espPorraState() === "oberta" && !live ? "La teva porra" : "Les teves prediccions";
-  const pr = live ? nitPollRef() : null;
-  const tabs = live && d?.nacional ? [["resultats", "El Congrés", "nt-congres"], ...(pr ? [["joc", "Escons a vigilar", "nt-joc"]] : []), ["majories", "Majories", "nt-majories"], ["hora", "Última hora", "nt-hora"], ["jugues", play, "nt-jugues"]]
-    : live && d ? [["resultats", "El Congrés", "nt-congres"], ["joc", "Escons en joc", "nt-joc"], ["mapa", "Mapa", "nt-mapa"], ["majories", "Majories", "nt-majories"], ["moviola", "La nit, pas a pas", "nt-moviola"], ["hora", "Última hora", "nt-hora"], ["jugues", play, "nt-jugues"]]
-    : live ? [["espera", "Escrutini", "nt-espera"], ...(pr ? [["joc", "Escons a vigilar", "nt-joc"]] : []), ["jugues", play, "nt-jugues"]]
-    : [["com", "Com seguir la nit", "nt-com"], ["joc", "Escons a vigilar", "nt-joc"], ["mapa", "Mapa del 2023", "nt-mapa"], ["congres", "El Congrés del 2023", "nt-congres"], ["jugues", play, "nt-jugues"]];
+  const pr = live ? nitPollRef(d) : null;
+  const tabs = live && d?.nacional ? [["resultats", "El Congrés", "nt-congres"], ...(pr ? [["joc", "Escons a vigilar", "nt-joc"]] : []), ["majories", "Majories", "nt-majories"], ["hora", "Última hora", "nt-hora"], ["2023", "2023 a fons", "nt-2023"], ["jugues", play, "nt-jugues"]]
+    : live && d ? [["resultats", "El Congrés", "nt-congres"], ["joc", "Escons en joc", "nt-joc"], ["mapa", "Mapa", "nt-mapa"], ["majories", "Majories", "nt-majories"], ["moviola", "La nit, pas a pas", "nt-moviola"], ["hora", "Última hora", "nt-hora"], ["2023", "2023 a fons", "nt-2023"], ["jugues", play, "nt-jugues"]]
+    : live ? [["espera", "Escrutini", "nt-espera"], ...(pr ? [["joc", "Escons a vigilar", "nt-joc"]] : []), ["2023", "2023 a fons", "nt-2023"], ["jugues", play, "nt-jugues"]]
+    : [["com", "Com seguir la nit", "nt-com"], ["joc", "Escons a vigilar", "nt-joc"], ["mapa", "Mapa del 2023", "nt-mapa"], ["congres", "El Congrés del 2023", "nt-congres"], ["2023", "2023 a fons", "nt-2023"], ["jugues", play, "nt-jugues"]];
   if (!tabs.some(([id]) => id === Nit.tab)) Nit.tab = tabs[0][0];
   const cur = tabs.find(([id]) => id === Nit.tab);
   const count = (id) => (id === "joc" ? (live ? (d && !d.nacional ? d.ballen.length : pr?.ballen.length) : ref.ballen.length) : id === "hora" ? Esp.feed.length : 0);
   $("[data-tabs]", root).innerHTML = tabs.map(([id, t]) => `<button type="button" role="tab" aria-selected="${id === Nit.tab}" class="${id === Nit.tab ? "on" : ""}" data-tab="${id}">${esc(t)}${count(id) ? ` <b>${count(id)}</b>` : ""}</button>`).join("");
   const main = $("[data-main]", root);
-  main.innerHTML = live ? (d ? nitMainNight(d, ref) : nitWaiting()) + (pr && !(d && !d.nacional) ? nitPollWatch(pr) : "") : nitMainDay(ref);
+  const q23 = document.activeElement?.matches?.("[data-q23]");
+  main.innerHTML = (live ? (d ? nitMainNight(d, ref) : nitWaiting()) + (pr && !(d && !d.nacional) ? nitPollWatch(pr) : "") : nitMainDay(ref)) + nit23Html(ref);
+  nit23Bind(main, q23);
+  // Amb només els totals d'Espanya, la secció d'escons en joc de l'escrutini és buida: hi va la de nitPollWatch
+  const jocs = $$("#nt-joc", main);
+  if (jocs.length > 1) jocs[0].remove();
   // Només es veu la secció de la pestanya triada
   $$(".nt-sec, .esp-wait", main).forEach((s) => { s.hidden = s.id !== cur[2]; });
   $("#nt-jugues", root).hidden = cur[2] !== "nt-jugues";
@@ -503,7 +508,7 @@ function espPaint(first = false) {
     espPorraBind(root);
   }
   $("[data-src]", root).textContent = live
-    ? d?.nacional ? `Dades: ${d.font === "Sala de control" ? "escrutini provisional del Ministeri de l'Interior, entrat a mà per l'equip de Política en Joc" : "Viquipèdia (actualitzada pels seus editors amb l'escrutini provisional del Ministeri de l'Interior), amb uns minuts de retard"}. Els resultats oficials són els que proclama la Junta Electoral. El detall per circumscripció arribarà amb les dades oficials.`
+    ? d?.nacional ? `Dades: ${d.font === "Sala de control" ? "escrutini provisional del Ministeri de l'Interior, entrat a mà per l'equip de Política en Joc" : d.font && d.font !== "Viquipèdia" ? `escrutini provisional del Ministeri de l'Interior tal com el publica ${d.font}, recollit per Política en Joc` : "Viquipèdia (actualitzada pels seus editors amb l'escrutini provisional del Ministeri de l'Interior), amb uns minuts de retard"}. Els resultats oficials són els que proclama la Junta Electoral. El detall per circumscripció arribarà amb les dades oficials.`
     : `Dades: ${d?.simulacre ? "simulacre a partir dels vots del 2023, amb canvis inventats, només per provar la pàgina." : "escrutini provisional del Ministeri de l'Interior. Els resultats oficials són els que proclama la Junta Electoral."} Escons en joc: últims escons amb un marge de menys de l'1 % dels vots vàlids (més ample mentre queda per escrutar).`
     : "Dades del 2023: Ministeri de l'Interior. Escons a vigilar: els últims escons que el 2023 es van decidir per menys vots.";
   if (!first) window.scrollTo({ top: keepScroll });
@@ -524,7 +529,7 @@ function nitHeroNight(f, d) {
     </div>
     ${d ? `<div class="nt-kpis">
       ${part ? `<div><small>Participació</small><b>${espPct(part, 2)}</b><span class="${part >= p23 ? "up" : "down"}">${part >= p23 ? "+" : "−"}${espPct(Math.abs(part - p23), 2)} vs. 2023</span></div>` : av ? nitPartKpi(av) : `<div><small>Participació</small><b>—</b></div>`}
-      ${d.nacional ? `<div><small>Font</small><b class="nt-src-b">${d.font === "Sala de control" ? "Política en Joc" : "Viquipèdia"}</b><span>${d.actualitzat ? `actualitzat a les ${new Date(d.actualitzat).toLocaleTimeString(typeof PEJ_LANG !== "undefined" && PEJ_LANG === "es" ? "es-ES" : "ca-ES", { hour: "2-digit", minute: "2-digit" })}` : ""}</span></div>` : `<button type="button" data-tab="joc" class="${d.ballen.length ? "hot" : ""}"><small>Escons en joc</small><b>${d.ballen.length}</b><span>${d.ballen.length ? "poden canviar de mans" : "cap ara mateix"}</span></button>`}
+      ${d.nacional ? `<div><small>Font</small><b class="nt-src-b">${d.font === "Sala de control" ? "Política en Joc" : esc(d.font || "Viquipèdia")}</b><span>${d.actualitzat ? `actualitzat a les ${new Date(d.actualitzat).toLocaleTimeString(typeof PEJ_LANG !== "undefined" && PEJ_LANG === "es" ? "es-ES" : "ca-ES", { hour: "2-digit", minute: "2-digit" })}` : ""}</span></div>` : `<button type="button" data-tab="joc" class="${d.ballen.length ? "hot" : ""}"><small>Escons en joc</small><b>${d.ballen.length}</b><span>${d.ballen.length ? "poden canviar de mans" : "cap ara mateix"}</span></button>`}
     </div>
     ${Esp.feed[0] ? `<p class="nt-tick"><span>⚡ Última hora</span>${esc(Esp.feed[0].text)}</p>` : ""}` : espPartRows().length ? `<div class="nt-kpis">${espPartRows().map((x) => nitPartKpi(x)).join("")}</div>` : ""}`;
 }
@@ -863,12 +868,22 @@ function nitPartKpi(x) {
 
 // ---------- Escons a vigilar segons les enquestes (només des de les 20:00: abans hi ha la veda, art. 69.7 LOREG) ----------
 // La mitjana de les enquestes publicades abans de la veda, repartida per circumscripcions amb el mateix model de l'eina
-// de predicció (prdCompute). Serveix mentre no hi ha l'escrutini per circumscripció.
-let nitPollCache = null;
-function nitPollRef() {
+// de predicció (prdCompute). Serveix mentre no hi ha l'escrutini per circumscripció. Quan arriba el vot d'Espanya (els % de
+// la Viquipèdia o de la Sala de control), es fa el mateix amb el vot real en comptes de les enquestes.
+let nitPollCache = null, nitPollKey = "";
+function nitPollRef(d) {
   if (espNow() < ESP_T.nit || typeof prdStart !== "function" || typeof POLL_PCT === "undefined" || !POLL_PCT.length) return null;
-  if (nitPollCache) return nitPollCache;
+  const pct = d?.nacional && d.ranking?.length ? Object.fromEntries(Object.entries(d.tot || {}).map(([k, v]) => [k === "upn" ? "pp" : k, (v / d.valid) * 100])) : null;
+  const vot = !!pct && d.valid === 100000 && Object.keys(pct).length >= 5 && Object.values(pct).reduce((a, b) => a + b, 0) > 80;
+  const key = vot ? JSON.stringify(pct) : "enquestes";
+  if (nitPollCache && key === nitPollKey) return nitPollCache;
   const t = prdStart("2023");
+  if (vot) {
+    PRD_IDS.forEach((k) => { if (pct[k] != null) t[k] = Math.round(pct[k] * 10) / 10; });
+    prdAuto(t, true);
+    nitPollCache = prdCompute(t); nitPollCache.src = "vot"; nitPollKey = key;
+    return nitPollCache;
+  }
   POLL_PCT_KEYS.forEach((k, j) => {
     const kk = k === "upn" ? "pp" : k;
     if (!PRD_IDS.includes(kk)) return;
@@ -876,17 +891,87 @@ function nitPollRef() {
     if (xs.length) t[kk] = Math.round((xs.reduce((a, b) => a + b, 0) / xs.length) * 10) / 10;
   });
   prdAuto(t, true);
-  nitPollCache = prdCompute(t);
+  nitPollCache = prdCompute(t); nitPollCache.src = "enquestes"; nitPollKey = key;
   return nitPollCache;
 }
 function nitPollWatch(pr) {
   const watch = pr.ballen.slice(0, Nit.all ? 99 : 8);
   return `<section class="card nt-sec nt-joc" id="nt-joc">
       <div class="nt-sec-h"><h2 class="section-title sm">🎯 Escons a vigilar <span class="nt-count">${pr.ballen.length}</span></h2></div>
-      <p class="muted">Amb la mitjana de les enquestes publicades abans de la veda (${POLL_PCT.length} enquestes), repartida per circumscripcions, aquests serien els últims escons més ajustats: un 1 % dels vots o menys els fa canviar de mans. No és cap resultat ni cap estimació de Política en Joc, sinó on cal mirar quan arribin les dades de cada circumscripció.</p>
-      <div class="nt-duels">${watch.map((p) => nitDuel(p, { year: "enquestes", poll: true })).join("")}</div>
+      <p class="muted">${pr.src === "vot" ? "Aproximació: el vot de cada partit a tot Espanya, repartit per circumscripcions com es va repartir el 2023. Aquests serien els últims escons més ajustats (un 1 % dels vots o menys). No són els escons reals de cada circumscripció, que no tenim, sinó on és més probable que es decideixi l'últim escó." : `Amb la mitjana de les enquestes publicades abans de la veda (${POLL_PCT.length} enquestes), repartida per circumscripcions, aquests serien els últims escons més ajustats: un 1 % dels vots o menys els fa canviar de mans. No és cap resultat ni cap estimació de Política en Joc, sinó on cal mirar quan arribin les dades de cada circumscripció.`}</p>
+      <div class="nt-duels">${watch.map((p) => nitDuel(p, { year: pr.src === "vot" ? "aproximació" : "enquestes", poll: pr.src })).join("")}</div>
       ${pr.ballen.length > 8 ? `<button type="button" class="btn ghost nt-more" data-all>${Nit.all ? "Mostra'n menys" : `Mostra'ls tots (${pr.ballen.length})`}</button>` : ""}
     </section>`;
+}
+
+// ---------- El 2023 a fons: Espanya, comunitats i les 52 circumscripcions ----------
+const N23_NAMES = { fa: "Sumar", eb: "Escaños en Blanco", jm: "Jaén Merece Más", zs: "Zamora Sí", cpm: "Coalición por Melilla", evpcastc: "España Vaciada" };
+const n23Sig = (k) => N23_NAMES[k] || nitSig(k);
+const n23Dot = (k) => `<i class="n23-dot" style="--c:${nitParty(k === "fa" ? "fa" : k).color}"></i>`;
+// Taula de partits: escons, vots i % dels vots vàlids (el vot en blanc compta com a vàlid)
+function n23Table(vots, won, valid, blanc) {
+  const ks = Object.keys(vots).filter((k) => vots[k] > 0 && k !== "altres").sort((a, b) => (won[b] || 0) - (won[a] || 0) || vots[b] - vots[a]);
+  const row = (k, name, v, s) => `<tr><td>${k ? n23Dot(k) : ""}${esc(name)}</td><td>${s ?? ""}</td><td>${nitN(v)}</td><td>${nitPct(v / valid, 2)}</td></tr>`;
+  return `<div class="n23-tw"><table class="n23-t"><thead><tr><th>Partit</th><th>Escons</th><th>Vots</th><th>%</th></tr></thead><tbody>
+    ${ks.map((k) => row(k, n23Sig(k), vots[k], won[k] || 0)).join("")}
+    ${vots.altres ? row(null, "Altres candidatures", vots.altres, "") : ""}
+    ${blanc ? row(null, "Vot en blanc", blanc, "") : ""}
+  </tbody><tfoot><tr><td>Vots vàlids</td><td>${Object.values(won).reduce((a, b) => a + b, 0)}</td><td>${nitN(valid)}</td><td>100 %</td></tr></tfoot></table></div>`;
+}
+const n23Chips = (won) => Object.entries(won).filter(([, n]) => n).sort((a, b) => b[1] - a[1]).map(([k, n]) => `<span class="n23-chip" style="--c:${nitParty(k).color}">${esc(n23Sig(k))} <b>${n}</b></span>`).join("");
+function nit23Html(ref) {
+  Nit.o23 ||= new Set();
+  const B = (code) => NIT_2023[code]?.b || 0;
+  const blanc = ref.provs.reduce((a, p) => a + B(p.code), 0);
+  const nat = n23Table(ref.tot, ref.seats, ref.valid, blanc);
+  // Comunitats
+  const cc = {};
+  ref.provs.forEach((p) => {
+    const c = (cc[p.ccaa] ||= { name: p.ccaa, seats: 0, vots: {}, won: {}, valid: 0, blanc: 0, provs: [] });
+    c.seats += p.seats; c.valid += p.valid; c.blanc += B(p.code); c.provs.push(p);
+    Object.entries(p.vots).forEach(([k, n]) => { c.vots[k] = (c.vots[k] || 0) + n; });
+    Object.entries(p.won).forEach(([k, n]) => { c.won[k] = (c.won[k] || 0) + n; });
+  });
+  const ccs = Object.values(cc).sort((a, b) => b.seats - a.seats || a.name.localeCompare(b.name));
+  const q = (Nit.q23 || "").trim().toLowerCase();
+  const det = (key, sum, body, name) => `<details class="n23-d" data-k23="${esc(key)}" data-n23="${esc(name.toLowerCase())}"${Nit.o23.has(key) ? " open" : ""}${q && !name.toLowerCase().includes(q) ? " hidden" : ""}><summary>${sum}</summary><div class="n23-b">${body}</div></details>`;
+  const provBody = (p) => {
+    const a = p.an;
+    return `${n23Table(p.vots, p.won, p.valid, B(p.code))}
+      ${a.challenger ? `<p class="n23-last">Últim escó: <b>${esc(n23Sig(a.holder))}</b>. A ${esc(n23Sig(a.challenger))} li van faltar <b>${nitN(a.need)}</b> vots per prendre'l (${nitPct(a.margin, 2)} dels vàlids).${a.lvl ? ` <em class="nt-badge">${a.lvl === "fil" ? "Al fil" : "Ajustat"}</em>` : ""}</p>` : ""}`;
+  };
+  const winner = ref.ranking[0];
+  return `<section class="card nt-sec nt-23" id="nt-2023">
+    <div class="nt-sec-h"><h2 class="section-title sm">📚 Les eleccions del 2023, a fons</h2><span class="muted">23 de juliol de 2023</span></div>
+    <div class="n23-kpis">
+      <div><small>Participació</small><b>66,59 %</b><span>amb el vot de l'exterior</span></div>
+      <div><small>Vots vàlids</small><b>${nitN(ref.valid)}</b><span>${nitN(blanc)} en blanc</span></div>
+      <div><small>Primera força</small><b>${esc(n23Sig(winner))} ${ref.seats[winner]}</b><span>${nitPct(ref.tot[winner] / ref.valid, 2)} dels vots</span></div>
+      <div><small>Investidura</small><b>Sánchez</b><span>179 vots a favor (16-11-2023)</span></div>
+    </div>
+    <h3 class="nt-h3">Tot Espanya</h3>
+    ${nat}
+    <p class="muted n23-note">Sumar es mostra amb el color de Frente Amplio, el seu successor el 2026. El PP i UPN s'hi presentaven per separat a Navarra.</p>
+    <h3 class="nt-h3">Per comunitats</h3>
+    <div class="n23-list">${ccs.map((c) => det(`c:${c.name}`, `<span class="n23-sn">${esc(c.name)}</span><span class="n23-ss">${c.seats} escons</span><span class="n23-chips">${n23Chips(c.won)}</span>`, `${n23Table(c.vots, c.won, c.valid, c.blanc)}${c.provs.length > 1 ? `<p class="muted">Circumscripcions: ${c.provs.map((p) => esc(p.name)).join(", ")}. Les trobaràs a sota.</p>` : ""}`, c.name)).join("")}</div>
+    <h3 class="nt-h3">Per circumscripcions</h3>
+    <label class="n23-q"><span>🔎</span><input type="search" data-q23 placeholder="Busca una circumscripció (Barcelona, Lleida, Sevilla…)" value="${esc(Nit.q23 || "")}"></label>
+    <div class="n23-list" data-l23>${[...ref.provs].sort((a, b) => b.seats - a.seats || a.name.localeCompare(b.name)).map((p) => det(`p:${p.code}`, `<span class="n23-sn">${esc(p.name)}</span><span class="n23-ss">${p.seats} ${p.seats === 1 ? "escó" : "escons"} · ${esc(p.ccaa)}</span><span class="n23-chips">${n23Chips(p.won)}</span>`, provBody(p), `${p.name} ${p.ccaa}`)).join("")}</div>
+    <p class="muted n23-note">Font: Ministeri de l'Interior, resultats definitius del 23 de juliol de 2023. Els percentatges són sobre els vots vàlids (inclòs el vot en blanc).</p>
+  </section>`;
+}
+function nit23Bind(main, refocus) {
+  if (!main.dataset.b23) {
+    main.dataset.b23 = "1";
+    main.addEventListener("toggle", (e) => { const k = e.target.dataset?.k23; if (!k) return; e.target.open ? Nit.o23.add(k) : Nit.o23.delete(k); }, true);
+    main.addEventListener("input", (e) => {
+      if (!e.target.matches("[data-q23]")) return;
+      Nit.q23 = e.target.value;
+      const q = Nit.q23.trim().toLowerCase();
+      $$("[data-l23] .n23-d", main).forEach((x) => { x.hidden = !!q && !x.dataset.n23.includes(q); });
+    });
+  }
+  if (refocus) { const i = $("[data-q23]", main); if (i) { i.focus(); i.setSelectionRange(i.value.length, i.value.length); } }
 }
 
 // ---------- Contingut: el dia (i abans) ----------

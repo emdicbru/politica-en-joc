@@ -244,8 +244,34 @@ function espHemi(d) {
   if (rest > 0) list.push({ id: "pendent", seats: rest, color: "#ddd6c6" });
   return hemicycleSVG(list);
 }
+// Participació: els avanços del Ministeri arriben sols a data/participacio.json (tools/nit-electoral.js, de la taula de la
+// Viquipèdia); el que s'entri a mà a la Sala de control hi mana per sobre.
+Esp.part = store.get("r29n-part", null);
+async function espFetchPart() {
+  try {
+    const r = await fetch(`${window.PEJ_DATA || "../data/"}participacio.json?t=${Math.floor(Date.now() / 60000)}`, { cache: "no-cache" });
+    if (!r.ok) return false;
+    const p = await r.json(), ch = JSON.stringify(p) !== JSON.stringify(Esp.part);
+    Esp.part = p; store.set("r29n-part", p);
+    return ch;
+  } catch { return false; }
+}
+const espHas = (v) => v !== null && v !== "" && v !== undefined && Number.isFinite(Number(v));
+function espPartRows() {
+  const file = Esp.part?.avances || [], man = Esp.cfg.participacio || [];
+  return ["14:00", "18:00", "20:00"].map((h) => {
+    const m = man.find((x) => x.h === h), fl = file.find((x) => x.h === h), c = Esp.part?.cat?.find((x) => x.h === h);
+    const v = espHas(m?.v) ? Number(m.v) : espHas(fl?.v) ? Number(fl.v) : null;
+    return { h, v, ref: fl?.ref ?? m?.ref ?? null, cat: espHas(c?.v) ? Number(c.v) : null, catRef: c?.ref ?? null };
+  }).filter((x) => x.v !== null);
+}
+setInterval(() => {
+  if (document.hidden || !["dia", "nit", "despres"].includes(espFase()) || !["inici", "nit"].includes(espView())) return;
+  espFetchPart().then((ch) => { if (ch) espRefresh(); });
+}, 60000);
+setTimeout(() => espFetchPart().then((ch) => { if (ch && ["dia", "nit", "despres"].includes(espFase())) espRefresh(); }), 800);
 function espParticipacioHtml() {
-  const rows = (Esp.cfg.participacio || []).filter((x) => x.v !== null && x.v !== "" && x.v !== undefined);
+  const rows = espPartRows();
   if (!rows.length) return "";
   return `<div class="esp-part">${rows.map((x) => {
     const diff = x.ref ? Number(x.v) - Number(x.ref) : null;

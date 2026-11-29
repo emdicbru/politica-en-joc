@@ -8978,3 +8978,34 @@ h1, h2, h3 { text-wrap: balance; }
 .ctl-man-x label { display: grid; gap: 4px; font-size: .8rem; font-weight: 800; color: var(--muted); }
 .ctl-man-x input { width: 120px; font: 700 1rem var(--sans); border: 2px solid var(--ink); border-radius: 8px; padding: 6px; background: var(--card); color: var(--ink); }
 .ctl-man-sum { font-size: .9rem; }
+
+/* La nit electoral: el 2023 a fons */
+.n23-kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; margin: 10px 0 14px; }
+.n23-kpis > div { background: var(--paper); border-radius: 12px; padding: 10px 12px; display: grid; gap: 2px; }
+.n23-kpis small { font-size: .72rem; font-weight: 800; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+.n23-kpis b { font: 800 1.25rem var(--sans); }
+.n23-kpis span { font-size: .78rem; color: var(--muted); }
+.n23-tw { overflow-x: auto; margin: 6px 0 10px; }
+.n23-t { width: 100%; border-collapse: collapse; font-size: .9rem; }
+.n23-t th { text-align: right; font-size: .72rem; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); padding: 6px 8px; border-bottom: 2px solid var(--ink); }
+.n23-t th:first-child, .n23-t td:first-child { text-align: left; }
+.n23-t td { text-align: right; padding: 6px 8px; border-bottom: 1px solid rgba(127, 127, 127, .2); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.n23-t td:first-child { font-weight: 700; white-space: normal; }
+.n23-t td:nth-child(2) { font-weight: 800; }
+.n23-t tfoot td { font-weight: 800; border-bottom: 0; border-top: 2px solid var(--ink); }
+.n23-dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--c); margin-right: 7px; vertical-align: 0; }
+.n23-list { display: grid; gap: 6px; margin: 8px 0 14px; }
+.n23-d { border-radius: 12px; background: var(--paper); }
+.n23-d summary { cursor: pointer; list-style: none; display: grid; grid-template-columns: 1fr auto; gap: 4px 10px; align-items: center; padding: 10px 12px; }
+.n23-d summary::-webkit-details-marker { display: none; }
+.n23-d summary::after { content: "▾"; grid-column: 2; grid-row: 1; justify-self: end; transition: transform .2s; }
+.n23-d[open] summary::after { transform: rotate(180deg); }
+.n23-sn { font-weight: 800; }
+.n23-ss { grid-column: 1; font-size: .8rem; color: var(--muted); }
+.n23-chips { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 4px; }
+.n23-chip { font-size: .75rem; font-weight: 700; padding: 2px 7px; border-radius: 999px; border-left: 4px solid var(--c); background: var(--card); }
+.n23-b { padding: 0 12px 12px; }
+.n23-last { font-size: .88rem; margin: 4px 0 0; }
+.n23-q { display: flex; align-items: center; gap: 8px; border: 2px solid var(--ink); border-radius: 12px; padding: 6px 10px; background: var(--card); margin: 6px 0; }
+.n23-q input { flex: 1; border: 0; outline: 0; background: transparent; font: 600 1rem var(--sans); color: var(--ink); min-width: 0; }
+.n23-note { font-size: .8rem; }

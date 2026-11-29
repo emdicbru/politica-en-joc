@@ -203,6 +203,8 @@ async function volta() {
     darrer = clau;
     fs.writeFileSync(OUT, txt);
     console.log(new Date().toLocaleTimeString(), d.nacional ? `Viquipèdia (${new Date(d.actualitzat).toLocaleTimeString()}): ${Object.entries(d.nacional.seats).sort((a, b) => b[1] - a[1]).map(([k, n]) => `${k} ${n}`).join(" ")}${d.participacio ? ` · participació ${d.participacio} %` : ""}` : `escrutat ${d.escrutat} %`, `(${(txt.length / 1024).toFixed(1)} KB)`);
+    // No xafa dades més noves publicades d'una altra font (la premsa, recollida a mà)
+    if (d.nacional && !flag("sense-publicar")) { try { const cur = await (await fetch(`https://emdicbru.github.io/politica-en-joc/data/resultats.json?t=${Date.now()}`, { cache: "no-store" })).json(); if (cur?.actualitzat > d.actualitzat && cur.font !== d.font) { console.log("   hi ha dades més noves de", cur.font, "(no es publica)"); return; } } catch { /* encara no n'hi ha */ } }
     if (!flag("sense-publicar")) {
       await publica(txt, d.escrutat ?? "?");
       console.log("   publicat (a la web en menys d'un minut)");

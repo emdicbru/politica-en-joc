@@ -128,7 +128,7 @@ async function llegeixViquipedia() {
   const got = [];
   for (const [w, p] of fonts) { try { got.push(await llegeixEdicio(w, p)); } catch (e) { console.log("  ", e.message); } }
   // Amb almenys 300 escons ja es publica (els que falten surten com a pendents a l'hemicicle); es prefereix la més completa
-  const ok = got.filter((g) => g.total >= 300 && g.total <= 350).sort((a, b) => b.total - a.total || Object.keys(b.seats).length - Object.keys(a.seats).length || b.ts - a.ts);
+  const ok = got.filter((g) => g.total >= 20 && g.total <= 350 && Object.keys(g.seats).length >= 2).sort((a, b) => b.total - a.total || Object.keys(b.seats).length - Object.keys(a.seats).length || b.ts - a.ts);
   const best = ok[0];
   if (!best) throw new Error(`La Viquipèdia encara no té els resultats complets (${got.map((g) => `${g.wiki}: ${g.total} escons`).join(", ") || "sense dades"})`);
   if (best.unknown.length) console.log("   partits que no reconec (no compten):", best.unknown.join(" · "));

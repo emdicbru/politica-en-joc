@@ -1,7 +1,77 @@
 {
   "about": "Preguntes del quiz de l'actualitat (secció Notícies). Les genera cada dia tools/update-quiz.js (GitHub Models, capa gratuïta) amb verificació; també se n'hi poden afegir a mà. Han de ser sobre els fets, no sobre els mitjans. La primera resposta de 'a' és la correcta (l'app les barreja). Cada pregunta es fa servir durant 10 dies a partir de 'd'.",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "questions": [
+    {
+      "d": "2026-11-29",
+      "t": "politica",
+      "q": "Quina ha estat la taxa de participació a les eleccions generals del 29‑N segons els primers xifres publicades?",
+      "a": [
+        "45,7 % a les 14.00 hores",
+        "42,3 % a les 14.00 hores",
+        "48,1 % a les 14.00 hores",
+        "40,9 % a les 14.00 hores"
+      ],
+      "exp": "Els primers resultats de participació mostren un 45,7 % a les 14.00 hores, cinc punts més que l'any anterior.",
+      "u": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
+      "auto": true
+    },
+    {
+      "d": "2026-11-29",
+      "t": "territori",
+      "q": "Quin col·legi electoral ha estat el primer a constituir‑se a tota Espanya el dia 29‑N?",
+      "a": [
+        "Burriana (Castelló) a les 8.00 hores",
+        "Lugo a les 9.30 hores",
+        "Terrassa a les 7.45 hores",
+        "Alcobendas a les 8.15 hores"
+      ],
+      "exp": "Segons Europa Press i VilaWeb, la primera mesa electoral del país es va constituir a Burriana a les 8.00 hores.",
+      "u": "https://www.vilaweb.cat/noticies/una-mesa-electoral-borriana-primera-totes-estat-espanyol/",
+      "auto": true
+    },
+    {
+      "d": "2026-11-29",
+      "t": "politica",
+      "q": "Quina acció ha pres el PP davant una suposada ordre policial per retirar vots a Toledo?",
+      "a": [
+        "Ha denunciat la suposada ordre a la Junta Electoral Central",
+        "Ha sol·licitat la suspensió de les votacions a Toledo",
+        "Ha demanat la dimissió del jutge de la Junta Electoral",
+        "Ha organitzat una manifestació a la capital"
+      ],
+      "exp": "El Partit Popular ha presentat una denúncia formal a la Junta Electoral Central per una presumpta ordre policial que buscava retirar vots en cinc col·legis de Toledo.",
+      "u": "https://www.abc.es/espana/castilla-la-mancha/toledo/pp-denuncia-ante-junta-electoral-central-supuesta-20261129131715-nt.html",
+      "auto": true
+    },
+    {
+      "d": "2026-11-29",
+      "t": "politica",
+      "q": "Quina frase ha utilitzat Feijóo per incitar a la ciutadania a votar el 29‑N?",
+      "a": [
+        "Votau amb memòria i convicció",
+        "Votau amb por i incertesa",
+        "Votau només si us demanen",
+        "Votau sense cap motivació"
+      ],
+      "exp": "En diverses intervencions, Feijóo ha demanat als espanyols que vinguin a les urnes sense por, amb memòria i convicció.",
+      "u": "https://www.20minutos.es/nacional/feijoo-acude-votar-anima-hacerlo-sin-miedo-esta-noche-espana-va-tomar-una-decision-inapelable-que-todos-deben-aceptar_7067174_0.html",
+      "auto": true
+    },
+    {
+      "d": "2026-11-29",
+      "t": "politica",
+      "q": "Com ha definit Yolanda Díaz la jornada electoral del 29‑N?",
+      "a": [
+        "Un dia d'esperança i alegria",
+        "Un dia de confusió i incertesa",
+        "Un dia sense importància",
+        "Un dia de protestes i disturbis"
+      ],
+      "exp": "Yolanda Díaz ha qualificat la jornada com a un dia d'esperança i alegria en declaracions a 20minutos i Europa Press.",
+      "u": "https://www.20minutos.es/nacional/yolanda-diaz-vota-define-jornada-electoral-como-un-dia-esperanza_7067190_0.html",
+      "auto": true
+    },
     {
       "d": "2026-11-28",
       "t": "campanya",
@@ -491,35 +561,7 @@
       "exp": "Rufián, portaveu d'ERC, va declarar que Sánchez havia estat mal assessoritzat durant el debat, una opinió repetida en diversos informes mediàtics.",
       "u": "https://www.eldebate.com/espana/cataluna/20261120/rufian-senala-sanchez-estuvo-mal-asesorado-debate-reitera-feijoo-comio-presidente_483149.html",
       "auto": true
-    },
-    {
-      "d": "2026-11-19",
-      "t": "economia",
-      "q": "Quin import ofereix el bon jove d'esport anunciat per Pedro Sánchez per a joves de 18 a 25 anys?",
-      "a": [
-        "200 euros al any",
-        "150 euros al any",
-        "250 euros al any",
-        "100 euros al any"
-      ],
-      "exp": "El govern de Pedro Sánchez ha presentat un bon jove d'esport de 200 euros anuals per a joves entre 18 i 25 anys, tal com es indica en diversos titulars.",
-      "u": "https://www.elespanol.com/espana/politica/20261119/sanchez-anuncia-paga-euros-jovenes-hacer-deporte-reclamo-mundo-votando/1003744464626_0.html",
-      "auto": true
-    },
-    {
-      "d": "2026-11-19",
-      "t": "politica",
-      "q": "Quin partit ha utilitzat l'entrevista de Carles Puigdemont per acusar Pedro Sánchez de traïció?",
-      "a": [
-        "Partit Popular (PP)",
-        "Vox",
-        "Esquerra Republicana de Catalunya (ERC)",
-        "Ciutadans (Cs)"
-      ],
-      "exp": "Diversos mitjans informen que el PP ha compartit fragments de l'entrevista de Puigdemont i ha afirmat que demostra la 'traïció' de Sánchez.",
-      "u": "https://www.vilaweb.cat/noticies/el-pp-comparteix-a-xarxes-un-fragment-de-lentrevista-de-puigdemont-per-quan-sanchez-digui-que-es-mentida/",
-      "auto": true
     }
   ],
-  "updatedAuto": "2026-11-28"
+  "updatedAuto": "2026-11-29"
 }

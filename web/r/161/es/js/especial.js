@@ -178,7 +178,7 @@ function espNacional(raw) {
   const valid = Object.keys(pct).length ? 100000 : Object.values(tot).reduce((a, b) => a + b, 0) || 1;
   const totalSeats = Object.values(seats).reduce((a, b) => a + b, 0);
   const ranking = Object.keys(tot).sort((a, b) => (seats[b] || 0) - (seats[a] || 0) || tot[b] - tot[a]);
-  const d = { escrutat: raw.escrutat ?? (totalSeats >= 350 ? null : 0), participacio: raw.participacio ?? null, actualitzat: raw.actualitzat, simulacre: false, nacional: true, font: raw.font || "Wikipedia", tot, valid, seats, totalSeats, provs: [], ranking, ballen: [] };
+  const d = { zero: raw.nacional.zero || [], escrutat: raw.escrutat ?? (totalSeats >= 350 ? null : 0), participacio: raw.participacio ?? null, actualitzat: raw.actualitzat, simulacre: false, nacional: true, font: raw.font || "Wikipedia", tot, valid, seats, totalSeats, provs: [], ranking, ballen: [] };
   d.range = Object.fromEntries(Object.keys(seats).map((k) => [k, [seats[k], seats[k]]]));
   d.sums = nitSums(d);
   return d;

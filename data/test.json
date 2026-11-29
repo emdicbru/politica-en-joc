@@ -3542,8 +3542,186 @@
      ]
     }
    ]
+  },
+  "2026-11-29": {
+   "v": 2,
+   "n": 10,
+   "model": "claude",
+   "questions": [
+    {
+     "k": "actualitat",
+     "t": "campanya",
+     "q": "A quina ciutat autònoma va viatjar Feijóo durant la jornada de reflexió?",
+     "a": [
+      "Ceuta",
+      "Melilla",
+      "Cadis",
+      "Almeria"
+     ],
+     "exp": "Feijóo va passar la jornada de reflexió a Ceuta, al costat del president de la ciutat, Juan Vivas, com a mostra de suport i solidaritat.",
+     "u": "https://www.20minutos.es/nacional/feijoo-pasa-manana-dia-reflexion-ceuta-juan-jesus-vivas_7067041_0.html",
+     "s": [
+      "20minutos",
+      "El Español",
+      "eldiario.es"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "campanya",
+     "q": "Quin esport va practicar Pedro Sánchez en família durant la jornada de reflexió?",
+     "a": [
+      "Ciclisme de muntanya",
+      "Senderisme",
+      "Pàdel",
+      "Rem"
+     ],
+     "exp": "Sánchez va sortir a fer ciclisme de muntanya pel camp amb la seva dona en la jornada de reflexió.",
+     "u": "https://www.20minutos.es/nacional/pedro-sanchez-practica-ciclismo-montana-junto-su-mujer-begona-gomez-jornada-reflexion_7067059_0.html",
+     "s": [
+      "20minutos",
+      "Europa Press"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "politica",
+     "q": "Quina novetat en la documentació d'identitat s'estrena en unes eleccions generals el 29N?",
+     "a": [
+      "Votar amb el DNI digital",
+      "Votar amb el carnet de conduir",
+      "Votar amb el passaport digital",
+      "Votar només amb Cl@ve"
+     ],
+     "exp": "Per primera vegada es pot votar amb el DNI digital, sempre que la mesa pugui verificar-ne el codi QR, segons ha avisat la Junta Electoral Central.",
+     "u": "https://www.20minutos.es/nacional/asi-se-podra-votar-con-dni-digital-por-primera-vez-unas-elecciones-generales_7061340_0.html",
+     "s": [
+      "20minutos",
+      "Europa Press",
+      "ABC"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "territori",
+     "q": "A quin port ha ordenat el Govern remolcar el buc Med Emre, bolcat davant d'Eivissa?",
+     "a": [
+      "Cartagena",
+      "València",
+      "Palma",
+      "Barcelona"
+     ],
+     "exp": "El Govern ha ordenat remolcar el Med Emre fins a Cartagena per buidar-lo, una decisió a què s'oposa el Govern de Múrcia.",
+     "u": "https://www.abc.es/espana/baleares/gobierno-ordena-trasladar-buque-med-emre-cartagena-20261127185828-nt.html",
+     "s": [
+      "ABC",
+      "El Mundo",
+      "20minutos"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "campanya",
+     "q": "Quina d'aquestes candidates va participar al debat a quatre del 26 de novembre?",
+     "a": [
+      "Ada Colau",
+      "Irene Montero",
+      "Míriam Nogueras",
+      "Ana Pontón"
+     ],
+     "exp": "El debat va reunir Pedro Sánchez, Alberto Núñez Feijóo, Santiago Abascal i Ada Colau; Podemos no hi era present.",
+     "u": "https://www.abc.es/espana/debate-cuatro-elecciones-generales-cuanto-dura-20261126053000-nt.html",
+     "s": [
+      "ABC",
+      "La Vanguardia",
+      "20minutos"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "societat",
+     "q": "Quins professionals han tornat a manifestar-se a Barcelona per demanar menys alumnes per classe?",
+     "a": [
+      "Els docents",
+      "Els bombers",
+      "Els metges",
+      "Els jutges"
+     ],
+     "exp": "Uns cinc mil docents en vaga han tornat a manifestar-se per exigir més recursos i menys alumnes per aula.",
+     "u": "https://www.vilaweb.cat/noticies/les-columnes-de-docents-en-vaga-recorren-barcelona-abans-de-la-manifestacio-unitaria/",
+     "s": [
+      "VilaWeb",
+      "El Debate"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "internacional",
+     "q": "Com es diu el parlament de Gal·les, tema de debat territorial al Regne Unit?",
+     "a": [
+      "Senedd",
+      "Stormont",
+      "Holyrood",
+      "Dáil"
+     ],
+     "exp": "El Senedd és el parlament de Gal·les; Stormont és a Irlanda del Nord, Holyrood a Escòcia i el Dáil a Irlanda.",
+     "u": "https://www.vilaweb.cat/noticies/burnham-autogovern-galles-debat-territorial-regne-unit/",
+     "s": [
+      "VilaWeb"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "historia",
+     "q": "En quin any es va aprovar en referèndum la Constitució espanyola, que emmarca aquestes eleccions generals?",
+     "a": [
+      "1978",
+      "1975",
+      "1981",
+      "1982"
+     ],
+     "exp": "La Constitució espanyola es va aprovar en referèndum el 6 de desembre de 1978.",
+     "u": "https://www.lavanguardia.com/politica/20261128/11695652/elecciones-generales-2026-29n-jornada-de-reflexion-ultima-hora-hoy-en-directo.html",
+     "s": [
+      "La Vanguardia"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "historia",
+     "q": "Quin general cartaginès va fundar Cartagena, port de destinació del Med Emre, cap al 227 aC?",
+     "a": [
+      "Asdrúbal el Bell",
+      "Anníbal",
+      "Amílcar Barca",
+      "Magó"
+     ],
+     "exp": "Cartagena, antiga Qart Hadasht o Carthago Nova, la va fundar Asdrúbal el Bell cap al 227 aC.",
+     "u": "https://www.20minutos.es/nacional/murcia-pide-juez-med-emre-no-sea-remolcado-cartagena-decision-tecnica-ya-comenzado_7067014_0.html",
+     "s": [
+      "20minutos"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "geografia",
+     "q": "Còrdova, que va votar el 29N, és banyada per un riu: quin?",
+     "a": [
+      "El Guadalquivir",
+      "El Tajo",
+      "L'Ebre",
+      "El Segura"
+     ],
+     "exp": "Còrdova és a la riba del Guadalquivir, el principal riu d'Andalusia.",
+     "u": "https://www.eldebate.com/espana/la-voz-de-cordoba/actualidad/20261129/radiografia-domingo-electoral-cordoba-escrutinio-limite-648792-votantes_485756.html",
+     "s": [
+      "El Debate",
+      "ABC"
+     ]
+    }
+   ]
   }
  },
  "about": "Test d'actualitat del dia (secció Inici i Rànquing). El genera cada matí tools/update-test.js amb la IA de Cloudflare i una verificació. La primera resposta de 'a' és la correcta (l'app les barreja). 'k': actualitat o cultura.",
- "updated": 1795842292600
+ "updated": 1795928738327
 }

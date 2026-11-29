@@ -54,7 +54,7 @@ const PRON_M = [
   { id: "m11", e: "🗳️", q: "¿Sacará Alhora algún escaño?", hint: "Se presenta en Barcelona, Girona, Lleida y Tarragona", opts: [["si", "Sí"], ["no", "No"]], res: (d) => ((d.seats.alhora || 0) > 0 ? "si" : "no") },
   { id: "m12", e: "🗳️", q: "¿Sacará D21 (Democracia 21 con Ciudadanos) algún escaño?", hint: "Se presenta en Madrid y Barcelona", opts: [["si", "Sí"], ["no", "No"]], res: (d) => ((d.seats.d21 || 0) > 0 ? "si" : "no") },
   { id: "m13", e: "⚖️", q: "Junts o ERC: ¿quién sacará más escaños?", opts: [["junts", "Junts"], ["erc", "ERC"], ["empat", "Empatarán"]], res: (d) => { const j = d.seats.junts || 0, e = d.seats.erc || 0; return j > e ? "junts" : e > j ? "erc" : "empat"; } },
-  { id: "m14", e: "📍", q: "¿Qué partido será el más votado en Cataluña?", opts: [["psoe", "PSC"], ["junts", "Junts"], ["erc", "ERC"], ["pp", "PP"], ["altre", "Otro"]], res: (d) => { const k = epCatTop(d); return ["psoe", "junts", "erc", "pp"].includes(k) ? k : "altre"; } },
+  { id: "m14", e: "📍", q: "¿Qué partido será el más votado en Cataluña?", opts: [["psoe", "PSC"], ["junts", "Junts"], ["erc", "ERC"], ["pp", "PP"], ["altre", "Otro"]], res: (d) => { if (!d.provs?.length) return null; const k = epCatTop(d); return ["psoe", "junts", "erc", "pp"].includes(k) ? k : "altre"; } }, // sense circumscripcions, es resol a mà
   { id: "m5", e: "📈", q: "¿La participación será más alta o más baja que en 2023 (66,6 %)?", opts: [["alta", "Más alta"], ["baixa", "Más baja"]], res: (d) => (d.participacio == null ? null : d.participacio >= 66.6 ? "alta" : "baixa") },
 ];
 const EP_STEPS = [["congres", "🏛️", "Tu Congreso"], ["preguntes", "🎯", "Preguntas"], ["apostes", "✍️", "Tus apuestas"], ["grup", "👥", "Grupo"]];

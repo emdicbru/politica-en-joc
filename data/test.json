@@ -1,187 +1,5 @@
 {
  "days": {
-  "2026-11-08": {
-   "v": 2,
-   "n": 10,
-   "model": "revisat a mà",
-   "questions": [
-    {
-     "k": "actualitat",
-     "t": "politica",
-     "q": "Quina condició posa Míriam Nogueras (Junts) per negociar el pròxim govern espanyol?",
-     "a": [
-      "La recaptació dels impostos a Catalunya",
-      "Un referèndum d'independència pactat",
-      "El traspàs complet de Rodalies",
-      "La presidència del Congrés"
-     ],
-     "exp": "La cap de llista de Junts condiciona el suport al nou govern que la Generalitat reculli i gestioni els impostos a Catalunya.",
-     "u": "https://www.ara.cat/politica/eleccions-generals/nogueras-posa-recaptacio-dels-impostos-catalunya-condicio-negociar-govern-l_25_5903203.html",
-     "s": [
-      "Ara",
-      "VilaWeb",
-      "NacióDigital"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "habitatge",
-     "q": "Quina mesura d'habitatge ha promès Ada Colau, cap de llista de Frente Amplio?",
-     "a": [
-      "Expropiar els fons voltor",
-      "Abaixar l'IVA de la compra de pisos",
-      "Prohibir tots els pisos turístics",
-      "Una hipoteca pública al 0 %"
-     ],
-     "exp": "En la presentació del Frente Amplio, Colau va prometre expropiar els fons voltor i apujar els impostos a les grans fortunes.",
-     "u": "https://www.vilaweb.cat/noticies/colau-promet-expropiar-els-fons-voltor-dhabitatge/",
-     "s": [
-      "VilaWeb",
-      "eldiario.es",
-      "NacióDigital"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "economia",
-     "q": "Què ha promès Feijóo sobre el finançament de les comunitats autònomes?",
-     "a": [
-      "Que cap comunitat tindrà finançament singular",
-      "Un concert econòmic per a cada comunitat",
-      "Condonar tot el deute autonòmic",
-      "Que l'Estat reculli tots els impostos"
-     ],
-     "exp": "El líder del PP es compromet a una reforma en què cap comunitat tingui un finançament singular com el pactat per a Catalunya.",
-     "u": "https://www.abc.es/espana/andalucia/feijoo-promete-ninguna-comunidad-financiacion-singular-pactada-20261107112344-nts.html",
-     "s": [
-      "ABC",
-      "Europa Press",
-      "El Debate"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "politica",
-     "q": "Quin compromís ha pres Pedro Sánchez amb la família de Guillem Agulló?",
-     "a": [
-      "Reconèixer-lo com a víctima del terrorisme",
-      "Posar el seu nom a una llei",
-      "Fer-li un homenatge al Congrés",
-      "Declarar-lo fill predilecte del País Valencià"
-     ],
-     "exp": "Sánchez es va reunir a València amb la família del jove assassinat el 1993 i es va comprometre a reconèixer-lo com a víctima del terrorisme.",
-     "u": "https://naciodigital.cat/politica/pedro-sanchez-es-compromet-a-reconeixer-guillem-agullo-com-a-victima-de-terrorisme.html",
-     "s": [
-      "NacióDigital",
-      "VilaWeb",
-      "La Vanguardia"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "immigracio",
-     "q": "Què ha convocat el Govern per l'arribada de milers de migrants a l'illa d'El Hierro?",
-     "a": [
-      "La Comissió Interministerial d'Immigració",
-      "El Consell de Seguretat Nacional",
-      "Una Conferència de Presidents",
-      "Una sessió extraordinària del Senat"
-     ],
-     "exp": "Sánchez va convocar d'urgència la Comissió Interministerial d'Immigració per abordar el repunt d'arribades a les Canàries.",
-     "u": "https://www.elespanol.com/espana/politica/20261107/sanchez-reune-comision-inmigracion-abordar-crisis-migratoria-canarias-llegada-migrantes/1003744450211_0.html",
-     "s": [
-      "El Español",
-      "El Mundo"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "campanya",
-     "q": "Quins dos candidats fan campanya junts contra el «vot útil» al PSOE?",
-     "a": [
-      "Gabriel Rufián i Irene Montero",
-      "Ada Colau i Néstor Rego",
-      "Míriam Nogueras i Oskar Matute",
-      "Maribel Vaquero i Cristina Valido"
-     ],
-     "exp": "Els caps de llista d'ERC i de Podemos han fet un acte conjunt a Madrid per demanar el vot a l'esquerra del PSOE sense «vot útil».",
-     "u": "https://naciodigital.cat/politica/rufian-i-montero-rebutgen-el-vot-util-de-sanchez-cal-sotmetre-el-psoe-des-de-lesquerra.html",
-     "s": [
-      "NacióDigital",
-      "Ara",
-      "infoLibre"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "internacional",
-     "q": "A qui ha encarregat el president d'Israel de formar govern, en lloc de Netanyahu?",
-     "a": [
-      "Gadi Eisenkot",
-      "Benny Gantz",
-      "Yair Lapid",
-      "Naftali Bennett"
-     ],
-     "exp": "El president israelià ha encarregat a l'opositor Gadi Eisenkot de formar el nou govern i ha deixat de banda Benjamin Netanyahu.",
-     "u": "https://www.vilaweb.cat/noticies/el-president-disrael-encarrega-a-gadi-eisenkot-la-formacio-de-govern/",
-     "s": [
-      "VilaWeb",
-      "Ara"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "geografia",
-     "q": "Quina és l'illa més occidental de l'arxipèlag de les Canàries?",
-     "a": [
-      "El Hierro",
-      "La Palma",
-      "La Gomera",
-      "Lanzarote"
-     ],
-     "exp": "El Hierro és la més petita de les illes principals i la més occidental. Aquests dies hi han arribat milers de migrants en pocs dies.",
-     "u": "https://www.20minutos.es/nacional/abascal-dice-hierro-vive-otra-invasion_7058602_0.html",
-     "s": [
-      "20minutos",
-      "El Mundo"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "historia",
-     "q": "Quin any es va inaugurar la línia d'alta velocitat Madrid-Sevilla, la primera d'Espanya?",
-     "a": [
-      "1992",
-      "1986",
-      "1998",
-      "2002"
-     ],
-     "exp": "L'AVE Madrid-Sevilla es va inaugurar l'abril del 1992, coincidint amb l'Exposició Universal de Sevilla. Ara hi ha dues causes obertes sobre la línia.",
-     "u": "https://elpais.com/espana/2026-11-07/la-linea-madrid-sevilla-a-examen-dos-juzgados-y-dos-causas-de-la-fiscalia-europea-se-mantienen-activas.html",
-     "s": [
-      "El País",
-      "ABC"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "internacional",
-     "q": "Com es diu el parlament d'Israel, que ha de donar la confiança al nou govern?",
-     "a": [
-      "La Knesset",
-      "La Duma",
-      "El Sejm",
-      "El Majlis"
-     ],
-     "exp": "La Knesset és el parlament unicameral d'Israel, amb 120 diputats. El candidat encarregat de formar govern n'ha d'obtenir la confiança.",
-     "u": "https://www.vilaweb.cat/noticies/el-president-disrael-encarrega-a-gadi-eisenkot-la-formacio-de-govern/",
-     "s": [
-      "VilaWeb",
-      "Ara"
-     ]
-    }
-   ]
-  },
   "2026-11-10": {
    "v": 2,
    "n": 10,
@@ -3720,8 +3538,185 @@
      ]
     }
    ]
+  },
+  "2026-11-30": {
+   "v": 2,
+   "n": 10,
+   "model": "claude",
+   "questions": [
+    {
+     "k": "actualitat",
+     "t": "campanya",
+     "q": "Quin partit ha guanyat les eleccions generals del 29 de novembre?",
+     "a": [
+      "PP",
+      "PSOE",
+      "Vox",
+      "ERC"
+     ],
+     "exp": "El PP de Feijóo ha guanyat les eleccions generals del 29N i, amb el suport de Vox, podria governar.",
+     "u": "https://elpais.com/espana/elecciones-generales/2026-11-29/espana-entrega-el-poder-al-pp-y-vox-con-una-participacion-historica.html",
+     "s": [
+      "El País",
+      "La Vanguardia"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "politica",
+     "q": "Quin partit ha quedat com a quarta força al Congrés amb l'«efecte Rufián»?",
+     "a": [
+      "ERC",
+      "Junts",
+      "EH Bildu",
+      "PNV"
+     ],
+     "exp": "ERC s'ha disparat fins als 11 escons i és la quarta força al Congrés.",
+     "u": "https://www.lavanguardia.com/politica/20261129/11696421/rufian-celebrar-dispara-erc-11-escanos-logra-cuarta-fuerza-congreso.html",
+     "s": [
+      "La Vanguardia",
+      "20minutos"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "parlament",
+     "q": "Quin d'aquests partits ha perdut el grup parlamentari propi al Congrés?",
+     "a": [
+      "PNV",
+      "ERC",
+      "EH Bildu",
+      "Vox"
+     ],
+     "exp": "El PNV ha perdut dos diputats i no tindrà grup parlamentari propi al Congrés.",
+     "u": "https://www.abc.es/espana/pais-vasco/bildu-dobla-escanos-pnv-pierde-grupo-congreso-20261129213306-nt.html",
+     "s": [
+      "ABC",
+      "El Mundo"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "politica",
+     "q": "Quina exministra ha anunciat que deixa la política després de quedar-se sense escó?",
+     "a": [
+      "Irene Montero",
+      "Ada Colau",
+      "Ione Belarra",
+      "Mónica García"
+     ],
+     "exp": "Irene Montero, de Podemos, deixa la política institucional després de no obtenir escó.",
+     "u": "https://www.europapress.es/nacional/noticia-irene-montero-deja-politica-institucional-escano-europarlamento-malos-resultados-29n-20261129233720.html",
+     "s": [
+      "El Español",
+      "eldiario.es"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "politica",
+     "q": "Quin partit andalusista, escissió de Podemos, ha irromput al Congrés el 29N?",
+     "a": [
+      "Adelante Andalucía",
+      "Por Andalucía",
+      "Andalucía Primero",
+      "Partido Andalucista"
+     ],
+     "exp": "Adelante Andalucía, escissió de Podemos, entra al Congrés amb representació pròpia.",
+     "u": "https://www.20minutos.es/nacional/adelante-andalucia-andalucismo-entra-congreso-para-defender-cada-ataque-derecha-ultraderecha_7067350_0.html",
+     "s": [
+      "20minutos",
+      "El País"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "campanya",
+     "q": "La participació del 29N ha estat gairebé la rècord de quin any?",
+     "a": [
+      "1982",
+      "1977",
+      "1996",
+      "2008"
+     ],
+     "exp": "Amb un 79,6%, la participació ha estat a prop del rècord de 1982.",
+     "u": "https://www.20minutos.es/nacional/historica-movilizacion-las-urnas-participacion-escala-79-6-roza-record-1982_7067312_0.html",
+     "s": [
+      "20minutos",
+      "Europa Press"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "internacional",
+     "q": "Quin polític israelià ha rebutjat l'oferta de Netanyahu d'un govern de rotació?",
+     "a": [
+      "Gadi Eisenkot",
+      "Benny Gantz",
+      "Yair Lapid",
+      "Naftali Bennett"
+     ],
+     "exp": "Gadi Eisenkot va rebutjar l'oferta de Netanyahu per formar un govern de rotació.",
+     "u": "https://www.ara.cat/internacional/proxim-orient/netanyahu-ofereix-eisenkot-torn-d-govern-d-unitat_1_5926953.html",
+     "s": [
+      "Ara",
+      "VilaWeb"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "internacional",
+     "q": "Com es diu el parlament d'Israel, on es negocien aquests pactes de govern?",
+     "a": [
+      "Knesset",
+      "Sejm",
+      "Storting",
+      "Dáil"
+     ],
+     "exp": "El Knesset és el parlament unicameral d'Israel.",
+     "u": "https://www.vilaweb.cat/noticies/eisenkot-i-netanyahu-conclouen-sense-acord-les-negociacions-per-a-un-govern-dunitat/",
+     "s": [
+      "VilaWeb",
+      "Ara"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "politica",
+     "q": "Segons la Constitució, quina cambra és la «de representació territorial»?",
+     "a": [
+      "El Senat",
+      "El Congrés",
+      "El Consell d'Estat",
+      "El Tribunal Constitucional"
+     ],
+     "exp": "L'article 69 defineix el Senat com la cambra de representació territorial.",
+     "u": "https://elpais.com/espana/elecciones-generales/2026-11-30/el-pp-y-vox-mantienen-el-control-del-senado.html",
+     "s": [
+      "El País",
+      "El Mundo"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "geografia",
+     "q": "Ceuta, on ha guanyat el PP, és a la riba de quin estret?",
+     "a": [
+      "Estret de Gibraltar",
+      "Estret del Bòsfor",
+      "Estret d'Ormuz",
+      "Estret dels Dardanels"
+     ],
+     "exp": "Ceuta, ciutat autònoma, és a la riba africana de l'estret de Gibraltar.",
+     "u": "https://www.elespanol.com/espana/politica/20261130/ceuta-vuelca-pp-sube-puntos-empequenece-vox-amplia-distancia-psoe/1003744476993_0.html",
+     "s": [
+      "El Español",
+      "eldiario.es"
+     ]
+    }
+   ]
   }
  },
  "about": "Test d'actualitat del dia (secció Inici i Rànquing). El genera cada matí tools/update-test.js amb la IA de Cloudflare i una verificació. La primera resposta de 'a' és la correcta (l'app les barreja). 'k': actualitat o cultura.",
- "updated": 1795928738327
+ "updated": 1796015080975
 }

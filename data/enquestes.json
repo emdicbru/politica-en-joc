@@ -1,26 +1,8 @@
 {
  "about": "Enquestes del pactòmetre. Les actualitza tools/update-polls.js a partir de la Viquipèdia (recull d'enquestes). Escons: punt mitjà dels intervals; l'app els ajusta a 350.",
  "source": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_2026_Spanish_general_election",
- "revid": 1388726049,
+ "revid": 1388889477,
  "seats": [
-  {
-   "n": "Sigma Dos / El Mundo",
-   "d": "29 nov",
-   "s": {
-    "pp": 133.5,
-    "psoe": 121.5,
-    "vox": 46,
-    "fa": 11.5,
-    "altres": 8.5,
-    "erc": 9.5,
-    "junts": 4.5,
-    "bildu": 7.5,
-    "pnv": 2.5,
-    "bng": 2,
-    "cc": 1,
-    "podemos": 0
-   }
-  },
   {
    "n": "Demoscopia Servicios / ESdiario",
    "d": "29 nov",
@@ -42,7 +24,7 @@
   },
   {
    "n": "NC Report / La Razón",
-   "d": "29 nov",
+   "d": "28–29 nov",
    "s": {
     "pp": 134,
     "psoe": 114,
@@ -55,25 +37,6 @@
     "bng": 2,
     "cc": 1,
     "altres": 3,
-    "podemos": 0,
-    "salf": 0
-   }
-  },
-  {
-   "n": "SW Demoscopia / La Séptima",
-   "d": "28 nov",
-   "s": {
-    "pp": 126,
-    "psoe": 135,
-    "vox": 48,
-    "fa": 10.5,
-    "erc": 11,
-    "junts": 4,
-    "bildu": 6.5,
-    "pnv": 2.5,
-    "bng": 2,
-    "cc": 1,
-    "altres": 3.5,
     "podemos": 0,
     "salf": 0
    }
@@ -93,6 +56,43 @@
     "bng": 2,
     "cc": 0,
     "altres": 4.5,
+    "podemos": 0,
+    "salf": 0
+   }
+  },
+  {
+   "n": "Sigma Dos / El Mundo",
+   "d": "13–28 nov",
+   "s": {
+    "pp": 133.5,
+    "psoe": 121.5,
+    "vox": 46,
+    "fa": 11.5,
+    "altres": 8.5,
+    "erc": 9.5,
+    "junts": 4.5,
+    "bildu": 7.5,
+    "pnv": 2.5,
+    "bng": 2,
+    "cc": 1,
+    "podemos": 0
+   }
+  },
+  {
+   "n": "SW Demoscopia / La Séptima",
+   "d": "26 oct–28 nov",
+   "s": {
+    "pp": 126,
+    "psoe": 135,
+    "vox": 48,
+    "fa": 10.5,
+    "erc": 11,
+    "junts": 4,
+    "bildu": 6.5,
+    "pnv": 2.5,
+    "bng": 2,
+    "cc": 1,
+    "altres": 3.5,
     "podemos": 0,
     "salf": 0
    }
@@ -182,18 +182,6 @@
  ],
  "pct": [
   [
-   32.6,
-   28.8,
-   16.2,
-   6.1,
-   0.7,
-   2.6,
-   1.4,
-   1.6,
-   0.7,
-   null
-  ],
-  [
    33.2,
    30,
    16.4,
@@ -209,19 +197,7 @@
    32.9,
    29.1,
    19,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null
-  ],
-  [
-   30.4,
-   33,
-   15.3,
-   7,
+   5.9,
    null,
    null,
    null,
@@ -234,6 +210,30 @@
    29.6,
    15.7,
    9,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   32.6,
+   28.8,
+   16.2,
+   6.1,
+   0.7,
+   2.6,
+   1.4,
+   1.6,
+   0.7,
+   null
+  ],
+  [
+   30.4,
+   33,
+   15.3,
+   7,
    null,
    null,
    null,

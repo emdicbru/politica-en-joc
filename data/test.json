@@ -1,182 +1,5 @@
 {
  "days": {
-  "2026-11-10": {
-   "v": 2,
-   "n": 10,
-   "model": "claude",
-   "questions": [
-    {
-     "k": "actualitat",
-     "t": "campanya",
-     "q": "Quina entitat organitzarà els debats electorals del 29-N, segons l'acord entre PSOE i PP?",
-     "a": [
-      "L'Acadèmia de Televisió",
-      "La Junta Electoral Central",
-      "El Congrés dels Diputats",
-      "Corporació RTVE"
-     ],
-     "exp": "PSOE i PP van pactar que els debats es facin a l'Acadèmia de Televisió, un terreny neutral, després d'un mes de negociació.",
-     "u": "https://www.elespanol.com/espana/politica/20261109/pp-acepta-academia-television-organice-debates-electorales-veto-psoe-cadenas-privadas/1003744451834_0.html",
-     "s": [
-      "El Español",
-      "ABC",
-      "La Vanguardia"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "societat",
-     "q": "Quin nou títol oficial ha creat el Govern espanyol per facilitar l'accés a ajudes i prestacions?",
-     "a": [
-      "El de família monoparental",
-      "El de jove emancipat",
-      "El de llogater vulnerable",
-      "El de cuidador familiar"
-     ],
-     "exp": "El Consell de Ministres ha creat un títol oficial de família monoparental, que dona accés prioritari a ajudes i beneficis.",
-     "u": "https://www.elmundo.es/espana/2026/11/10/6af2d25621efa04a508b45a5.html",
-     "s": [
-      "El Mundo",
-      "20minutos",
-      "Ara"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "politica",
-     "q": "Quin dia de novembre han convocat els sindicats una vaga general que afecta també Rodalies?",
-     "a": [
-      "L'11 de novembre",
-      "El 13 de novembre",
-      "El 17 de novembre",
-      "El 20 de novembre"
-     ],
-     "exp": "La vaga general està convocada per a l'11-N, i el Govern ha avisat que actuarà si no es compleixen els serveis mínims a Rodalies.",
-     "u": "https://www.lavanguardia.com/politica/20261110/11680643/illa-promete-actuar-incumplimiento-servicios-minimos-rodalies.html",
-     "s": [
-      "La Vanguardia",
-      "VilaWeb",
-      "Europa Press"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "campanya",
-     "q": "En quin programa de TVE va ser entrevistat Santiago Abascal, amb una audiència molt alta?",
-     "a": [
-      "La Revuelta",
-      "Telediario",
-      "59 segundos",
-      "La noche en 24 horas"
-     ],
-     "exp": "Abascal va ser entrevistat per David Broncano a «La Revuelta», que va esdevenir l'edició més vista del programa.",
-     "u": "https://www.ara.cat/media/tv/programes/l-entrevista-d-abascal-revuelta-mes-vista-historia-programa-4-8-milions-d-espectadors_25_5905895.html",
-     "s": [
-      "Ara",
-      "La Vanguardia",
-      "El País"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "justicia",
-     "q": "Quin tribunal ha de resoldre el recurs del Govern central contra la «prioritat nacional» a la Comunitat Valenciana?",
-     "a": [
-      "El Tribunal Constitucional",
-      "El Tribunal Suprem",
-      "L'Audiència Nacional",
-      "El TSJ de la Comunitat Valenciana"
-     ],
-     "exp": "El Govern central ha portat al Tribunal Constitucional la norma de «prioritat nacional» aprovada pel PP i Vox al País Valencià.",
-     "u": "https://www.lavanguardia.com/local/valencia/20261110/11680732/gobierno-lleva-constitucional-prioridad-nacional-pp-vox-valencia.html",
-     "s": [
-      "La Vanguardia",
-      "El Debate"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "campanya",
-     "q": "Quina organització empresarial va organitzar un debat electoral al qual Rufián no va assistir?",
-     "a": [
-      "Pimec",
-      "Foment del Treball",
-      "Cecot",
-      "Cambra de Comerç de Barcelona"
-     ],
-     "exp": "Rufián va lamentar no haver anat al debat de Pimec, perquè el seu partit li va dir que no hi participés.",
-     "u": "https://www.ara.cat/politica/eleccions-generals/rufian-m-hagues-agradat-debat-pimec-partit-em-dir-no_1_5906052.html",
-     "s": [
-      "Ara",
-      "VilaWeb"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "societat",
-     "q": "De quin país és el papa Lleó XIV, que ha criticat l'austeritat del govern argentí?",
-     "a": [
-      "Dels Estats Units",
-      "D'Itàlia",
-      "D'Argentina",
-      "De Polònia"
-     ],
-     "exp": "Lleó XIV, primer papa nord-americà, ha visitat Argentina, terra del seu predecessor Francesc, i ha criticat l'austeritat de Milei.",
-     "u": "https://www.vilaweb.cat/noticies/papa-lleo-visita-argentina-milei-austeritat/",
-     "s": [
-      "VilaWeb"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "geografia",
-     "q": "Quin és l'únic estat sobirà africà que té l'espanyol com a llengua oficial?",
-     "a": [
-      "Guinea Equatorial",
-      "Guinea-Bissau",
-      "Gabon",
-      "Angola"
-     ],
-     "exp": "Guinea Equatorial, antiga colònia espanyola, és l'únic estat africà amb l'espanyol com a llengua oficial. El jutge Pedraz ha declarat en rebel·lia el fill d'Obiang.",
-     "u": "https://elpais.com/espana/2026-11-10/el-juez-pedraz-declara-en-rebeldia-al-hijo-de-obiang-y-cierra-el-sumario-por-secuestro-y-torturas-a-cuatro-opositores.html",
-     "s": [
-      "El País"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "geografia",
-     "q": "El riu Tajo, que dona nom al trasvasament Tajo-Segura, desemboca a l'Atlàntic a prop de quina ciutat?",
-     "a": [
-      "Lisboa",
-      "Porto",
-      "Setúbal",
-      "Faro"
-     ],
-     "exp": "El Tajo desemboca a l'oceà Atlàntic formant l'estuari de Lisboa, capital de Portugal.",
-     "u": "https://www.abc.es/espana/comunidad-valenciana/alicante/llorca-advierte-gobierno-bloqueo-trasvase-tajosegura-causa-20261110131705-nt.html",
-     "s": [
-      "ABC"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "cultura",
-     "q": "Quin gènere musical canta la portuguesa Carminho, que ha actuat al Liceu?",
-     "a": [
-      "Fado",
-      "Flamenc",
-      "Bossa nova",
-      "Tango"
-     ],
-     "exp": "Carminho és una de les veus més destacades del fado, gènere tradicional portuguès declarat Patrimoni Immaterial de la Humanitat.",
-     "u": "https://www.ara.cat/cultura/musica/carminho-ofereix-gran-nit-contrastos-emocionals-liceu_1_5905766.html",
-     "s": [
-      "Ara"
-     ]
-    }
-   ]
-  },
   "2026-11-11": {
    "v": 2,
    "n": 10,
@@ -3715,8 +3538,185 @@
      ]
     }
    ]
+  },
+  "2026-12-01": {
+   "v": 2,
+   "n": 10,
+   "model": "claude",
+   "questions": [
+    {
+     "k": "actualitat",
+     "t": "campanya",
+     "q": "Quin partit ha guanyat les eleccions generals del 29 de novembre de 2026?",
+     "a": [
+      "Partit Popular",
+      "PSOE",
+      "Vox",
+      "ERC"
+     ],
+     "exp": "El PP de Feijóo va ser el partit més votat a les eleccions generals del 29N.",
+     "u": "https://www.abc.es/espana/claves-explican-victoria-feijoo-20261130194046-nt.html",
+     "s": [
+      "ABC",
+      "El Español"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "politica",
+     "q": "Quin polític ha dimitit com a líder del PSOE després de les eleccions del 29N?",
+     "a": [
+      "Pedro Sánchez",
+      "Salvador Illa",
+      "Óscar López",
+      "María Jesús Montero"
+     ],
+     "exp": "Pedro Sánchez va anunciar la dimissió com a líder del PSOE després dels resultats electorals.",
+     "u": "https://www.abc.es/espana/sanchez-dimite-lider-psoe-20261130113604-nt.html",
+     "s": [
+      "ABC",
+      "El País"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "politica",
+     "q": "Quin òrgan dirigirà provisionalment el PSOE després de la dimissió de Sánchez?",
+     "a": [
+      "Una comissió gestora",
+      "Un comitè electoral",
+      "Un tribunal d'arbitratge",
+      "Una assemblea de militants"
+     ],
+     "exp": "El PSOE serà dirigit per una comissió gestora mentre no s'elegeixi un nou líder.",
+     "u": "https://www.abc.es/espana/comision-gestora-psoe-dirigira-partido-forma-dura-20261130184118-nt.html",
+     "s": [
+      "ABC",
+      "eldiario.es"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "internacional",
+     "q": "Quin país europeu ha reelegit Ulf Kristersson com a primer ministre?",
+     "a": [
+      "Suècia",
+      "Noruega",
+      "Dinamarca",
+      "Finlàndia"
+     ],
+     "exp": "Kristersson ha estat reelegit primer ministre de Suècia, amb govern conservador.",
+     "u": "https://www.ara.cat/internacional/europa/suecia-repeteix-govern-conservador-despres-esquerres-no-s-hagin-posat-d-acord_1_5928608.html",
+     "s": [
+      "Ara",
+      "VilaWeb"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "campanya",
+     "q": "En quin mes del 2027 estan previstes les eleccions municipals i autonòmiques?",
+     "a": [
+      "Maig",
+      "Març",
+      "Juny",
+      "Octubre"
+     ],
+     "exp": "Les municipals i autonòmiques estan previstes per al 23 de maig de 2027.",
+     "u": "https://www.vilaweb.cat/noticies/sis-mesos-eleccions-illes-vox-pp/",
+     "s": [
+      "VilaWeb",
+      "ABC"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "politica",
+     "q": "Quin expresident del Govern espanyol ha qualificat la dimissió de Sánchez de «lògica i coherent»?",
+     "a": [
+      "Felipe González",
+      "José María Aznar",
+      "José Luis Rodríguez Zapatero",
+      "Mariano Rajoy"
+     ],
+     "exp": "Felipe González va dir que la dimissió de Sánchez era «lògica i coherent» i va demanar «desbunkeritzar» el partit.",
+     "u": "https://www.eldiario.es/politica/felipe-gonzalez-describe-dimision-sanchez-logica-coherente-pide-salir-bunker_1_13706757.html",
+     "s": [
+      "El Mundo",
+      "eldiario.es"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "cultura",
+     "q": "Com es diu el parlament de Suècia?",
+     "a": [
+      "Riksdag",
+      "Storting",
+      "Folketing",
+      "Eduskunta"
+     ],
+     "exp": "El Riksdag és el parlament de Suècia; el Storting és el noruec i el Folketing, el danès.",
+     "u": "https://www.ara.cat/internacional/europa/suecia-repeteix-govern-conservador-despres-esquerres-no-s-hagin-posat-d-acord_1_5928608.html",
+     "s": [
+      "Ara",
+      "VilaWeb"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "historia",
+     "q": "Quin any es va aprovar en referèndum la Constitució espanyola vigent?",
+     "a": [
+      "1978",
+      "1975",
+      "1981",
+      "1982"
+     ],
+     "exp": "La Constitució espanyola es va aprovar en referèndum el 6 de desembre de 1978.",
+     "u": "https://www.20minutos.es/nacional/que-implica-partido-politico-tenga-propio-grupo-parlamentario-congreso_7067646_0.html",
+     "s": [
+      "20minutos",
+      "ABC"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "geografia",
+     "q": "En quin parc de Barcelona hi ha la seu del Parlament de Catalunya?",
+     "a": [
+      "Parc de la Ciutadella",
+      "Parc Güell",
+      "Parc de Montjuïc",
+      "Parc del Laberint d'Horta"
+     ],
+     "exp": "El Parlament de Catalunya té la seu al parc de la Ciutadella.",
+     "u": "https://www.ara.cat/politica/eleccions-generals/raquel-sans-erc-deixara-vicepresidencia-parlament-gener_25_5929016.html",
+     "s": [
+      "Ara",
+      "NacióDigital"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "cultura",
+     "q": "Quin pintor va crear el Guernica, obra relacionada amb la localitat basca de Gernika?",
+     "a": [
+      "Pablo Picasso",
+      "Salvador Dalí",
+      "Joan Miró",
+      "Francisco de Goya"
+     ],
+     "exp": "El Guernica és una obra de Pablo Picasso, pintada el 1937.",
+     "u": "https://www.vilaweb.cat/noticies/otegi-forces-sobiranistes-esquerres-gernika-estrategia-comuna/",
+     "s": [
+      "VilaWeb",
+      "NacióDigital"
+     ]
+    }
+   ]
   }
  },
  "about": "Test d'actualitat del dia (secció Inici i Rànquing). El genera cada matí tools/update-test.js amb la IA de Cloudflare i una verificació. La primera resposta de 'a' és la correcta (l'app les barreja). 'k': actualitat o cultura.",
- "updated": 1796015080975
+ "updated": 1796101500734
 }

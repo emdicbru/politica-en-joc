@@ -3715,8 +3715,178 @@
      ]
     }
    ]
+  },
+  "2026-12-02": {
+   "v": 2,
+   "n": 10,
+   "model": "claude",
+   "questions": [
+    {
+     "k": "actualitat",
+     "t": "politica",
+     "q": "A quina dirigent ha ofert el PSOE presidir la comissió gestora del partit?",
+     "a": [
+      "Francina Armengol",
+      "Diana Morant",
+      "Margarita Robles",
+      "Montserrat Mínguez"
+     ],
+     "exp": "Després de la dimissió de Pedro Sánchez, el PSOE ha ofert a Francina Armengol presidir la gestora fins al congrés extraordinari.",
+     "u": "https://www.abc.es/espana/psoe-ofrece-francina-armengol-presidir-nueva-gestoria-20261201224151-nt.html",
+     "s": [
+      "ABC",
+      "eldiario.es",
+      "Europa Press",
+      "VilaWeb"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "internacional",
+     "q": "Feijóo ha parlat amb Zelenski i li ha promès suport «inequívoc». Quin país representa Zelenski?",
+     "a": [
+      "Ucraïna",
+      "Polònia",
+      "Letònia",
+      "Moldàvia"
+     ],
+     "exp": "Alberto Núñez Feijóo ha mantingut una conversa amb el president ucraïnès, Volodímir Zelenski, i li ha traslladat el seu suport a Ucraïna.",
+     "u": "https://www.20minutos.es/nacional/feijoo-habla-con-zelenski-promete-su-apoyo-inequivoco-ucrania-mantener-las-relaciones-bilaterales_7068394_0.html",
+     "s": [
+      "20minutos",
+      "La Vanguardia",
+      "El Debate"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "politica",
+     "q": "Otegi proposa una cimera sobiranista oberta a Junts i PNB. A quina localitat basca se celebraria?",
+     "a": [
+      "Gernika",
+      "Bilbao",
+      "Donostia",
+      "Vitòria-Gasteiz"
+     ],
+     "exp": "EH Bildu, amb Arnaldo Otegi, ha proposat una trobada sobiranista a Gernika, a la qual ha convidat Junts i el PNB; ERC s'hi ha apuntat.",
+     "u": "https://naciodigital.cat/politica/otegi-obre-la-cimera-sobiranista-de-guernica-a-junts-i-pnb-pero-els-daitor-esteban-no-li-veuen-sentit.html",
+     "s": [
+      "NacióDigital",
+      "VilaWeb"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "politica",
+     "q": "A quin òrgan consultiu té previst incorporar-se Pedro Sánchez quan deixi la Moncloa?",
+     "a": [
+      "Consell d'Estat",
+      "Tribunal Constitucional",
+      "Tribunal de Comptes",
+      "Defensor del Poble"
+     ],
+     "exp": "Segons diversos mitjans, Sánchez té previst entrar al Consell d'Estat quan abandoni la Moncloa, i mantindria l'aforament.",
+     "u": "https://www.20minutos.es/nacional/sanchez-se-incorporaria-consejo-estado-una-vez-que-abandone-moncloa_7068179_0.html",
+     "s": [
+      "20minutos",
+      "El Debate"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "internacional",
+     "q": "Quin polític neerlandès, ara secretari general de l'OTAN, ha escrit a Feijóo per treballar-hi «estretament»?",
+     "a": [
+      "Mark Rutte",
+      "Jens Stoltenberg",
+      "Josep Borrell",
+      "Ursula von der Leyen"
+     ],
+     "exp": "Mark Rutte, secretari general de l'OTAN, ha mostrat la seva disposició a treballar estretament amb Feijóo.",
+     "u": "https://www.eldebate.com/espana/20261201/rutte-muestra-disposicion-trabajar-estrechamente-feijoo-no-oculta-cercania-sanchez_487324.html",
+     "s": [
+      "El Debate",
+      "Ara"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "politica",
+     "q": "Quin partit ha confirmat «converses» amb el PP però nega que s'hagin iniciat «negociacions» per a un futur Govern?",
+     "a": [
+      "Vox",
+      "Junts",
+      "PNB",
+      "Coalició Canària"
+     ],
+     "exp": "Vox ha reconegut contactes amb el PP, però ha negat que ja hi hagi negociacions formals per a un futur Govern.",
+     "u": "https://www.europapress.es/nacional/noticia-vox-confirma-conversaciones-pp-niega-hayan-comenzado-negociaciones-futuro-gobierno-20261201224356.html",
+     "s": [
+      "Europa Press",
+      "El Debate",
+      "eldiario.es"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "campanya",
+     "q": "Sira Rego ha deixat l'executiva d'una formació després del 29N. De quina?",
+     "a": [
+      "Izquierda Unida",
+      "Podemos",
+      "Comuns",
+      "Compromís"
+     ],
+     "exp": "Sira Rego ha dimitit de l'executiva d'Izquierda Unida i ha demanat responsabilitats a la direcció després del mal resultat electoral.",
+     "u": "https://www.eldiario.es/politica/sira-rego-deja-ejecutiva-iu-batacazo-electoral-pide-responsabilidades-direccion-maillo_1_13708246.html",
+     "s": [
+      "eldiario.es",
+      "La Vanguardia",
+      "Europa Press"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "geografia",
+     "q": "Quina és la capital d'Ucraïna, país del president Zelenski?",
+     "a": [
+      "Kíiv",
+      "Khàrkiv",
+      "Odessa",
+      "Lviv"
+     ],
+     "exp": "Kíiv és la capital i la ciutat més gran d'Ucraïna.",
+     "u": "https://www.20minutos.es/nacional/feijoo-habla-con-zelenski-promete-su-apoyo-inequivoco-ucrania-mantener-las-relaciones-bilaterales_7068394_0.html"
+    },
+    {
+     "k": "cultura",
+     "t": "geografia",
+     "q": "En quina ciutat té la seu principal l'OTAN, l'organització que dirigeix Mark Rutte?",
+     "a": [
+      "Brussel·les",
+      "Estrasburg",
+      "Luxemburg",
+      "Ginebra"
+     ],
+     "exp": "La seu de l'OTAN és a Brussel·les.",
+     "u": "https://www.eldebate.com/espana/20261201/rutte-muestra-disposicion-trabajar-estrechamente-feijoo-no-oculta-cercania-sanchez_487324.html"
+    },
+    {
+     "k": "cultura",
+     "t": "historia",
+     "q": "En quin any va ingressar Espanya a la Comunitat Econòmica Europea, antecessora de la UE?",
+     "a": [
+      "1986",
+      "1975",
+      "1982",
+      "1992"
+     ],
+     "exp": "Espanya (amb Portugal) va ingressar a la CEE l'1 de gener de 1986.",
+     "u": "https://www.20minutos.es/nacional/sanchez-se-incorporaria-consejo-estado-una-vez-que-abandone-moncloa_7068179_0.html"
+    }
+   ]
   }
  },
  "about": "Test d'actualitat del dia (secció Inici i Rànquing). El genera cada matí tools/update-test.js amb la IA de Cloudflare i una verificació. La primera resposta de 'a' és la correcta (l'app les barreja). 'k': actualitat o cultura.",
- "updated": 1796101500734
+ "updated": 1796187888999
 }

@@ -1,7 +1,105 @@
 {
   "about": "Preguntes del quiz de l'actualitat (secció Notícies). Les genera cada dia tools/update-quiz.js (GitHub Models, capa gratuïta) amb verificació; també se n'hi poden afegir a mà. Han de ser sobre els fets, no sobre els mitjans. La primera resposta de 'a' és la correcta (l'app les barreja). Cada pregunta es fa servir durant 10 dies a partir de 'd'.",
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "questions": [
+    {
+      "d": "2026-12-02",
+      "t": "politica",
+      "q": "Quin partit ha ofert a Francina Armengol presidir la gestora del PSOE després de la dimissió de Pedro Sánchez?",
+      "a": [
+        "El PSOE",
+        "Vox",
+        "PP",
+        "ERC"
+      ],
+      "exp": "Diversos mitjans informen que el PSOE ha proposat a la presidenta de les Illes Balears, Francina Armengol, encapçalar la gestora del partit fins al proper congrés extraordinari.",
+      "u": "https://www.abc.es/espana/psoe-ofrece-francina-armengol-presidir-nueva-gestoria-20261201224151-nt.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-02",
+      "t": "politica",
+      "q": "Quina promesa ha fet Alberto Núñez Feijóo respecte a la formació d’un govern estable després de la dimissió de Sánchez?",
+      "a": [
+        "Ha prometut un govern estable i demanat leialtat al Govern en funcions",
+        "Ha anunciat una coalició amb ERC",
+        "Ha declarat que no hi haurà govern",
+        "Ha proposat una monarquia parlamentària"
+      ],
+      "exp": "Feijóo ha declarat que el seu objectiu és formar un govern estable i ha sol·licitat leialtat al Govern en funcions, segons diversos informes.",
+      "u": "https://www.abc.es/espana/feijoo-pide-lealtad-gobierno-funciones-mira-vox-20261201134040-nt.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-02",
+      "t": "internacional",
+      "q": "Quina posició ha adoptat Feijóo respecte a Ucraïna en les seves declaracions internacionals?",
+      "a": [
+        "Ha promès suport inequívoc a Ucraïna",
+        "Ha defensat la neutralitat espanyola",
+        "Ha criticat les sancions a Rússia",
+        "Ha proposat una mediació entre Rússia i Ucraïna"
+      ],
+      "exp": "Feijóo ha mantingut converses amb el president ucraïnès Zelenski i ha assegurat el seu suport clar a Ucraïna, segons diversos mitjans.",
+      "u": "https://www.20minutos.es/nacional/feijoo-habla-con-zelenski-promete-su-apoyo-inequivoco-ucrania-mantener-las-relaciones-bilaterales_7068394_0.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-02",
+      "t": "politica",
+      "q": "Quina opinió ha expressat Begoña Gómez sobre la possible retirada del seu passaport després de la dimissió de Sánchez?",
+      "a": [
+        "La considera un \"sinsentit\"",
+        "La veu com una mesura necessària",
+        "La considera una amenaça",
+        "La considera una oportunitat"
+      ],
+      "exp": "Gómez ha qualificat com a \"sinsentit\" la proposta de retirar-li el passaport, argumentant que el seu arraigament a Madrid la protegeix.",
+      "u": "https://www.20minutos.es/nacional/begona-gomez-ve-sinsentido-que-pidan-quitarle-pasaporte-por-dimision-sanchez_7068423_0.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-02",
+      "t": "politica",
+      "q": "Quina relació ha mantingut el PP amb Vox segons diversos mitjans?",
+      "a": [
+        "Vox confirma \"conversaciones\" amb el PP però nega negociacions",
+        "El PP ha descartat qualsevol contacte amb Vox",
+        "Vox ha anunciat una aliança formal amb el PP",
+        "El PP ha denunciat a Vox per conspiració"
+      ],
+      "exp": "Vox ha reconegut que hi ha converses amb el PP, tot i negar que s'hagin iniciat negociacions formals per a un futur govern.",
+      "u": "https://www.europapress.es/nacional/noticia-vox-confirma-conversaciones-pp-niega-hayan-comenzado-negociaciones-futuro-gobierno-20261201224356.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-02",
+      "t": "politica",
+      "q": "Quin pla té el PP per a la negociació amb Vox segons diversos mitjans?",
+      "a": [
+        "Vol replicar la fórmula de negociació de les comunitats i vincular la estabilitat del Govern a l’aprovació del pressupost",
+        "Vol formar una coalició immediata",
+        "Vol excloure Vox de qualsevol acord",
+        "Vol mantenir una postura neutral"
+      ],
+      "exp": "El PP pretén aplicar la mateixa dinàmica de negociació que s’ha utilitzat a les comunitats autònomes i vincular la continuïtat del govern a l’aprovació dels pressupostos, segons diversos informes.",
+      "u": "https://www.eldiario.es/politica/pp-quiere-replicar-vox-formula-negociacion-comunidades_1_13709336.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-02",
+      "t": "politica",
+      "q": "Quina acció ha pres el PP amb el Govern en funcions per iniciar el traspàs de poders?",
+      "a": [
+        "Ha mantingut un primer contacte per al traspàs de poders",
+        "Ha denegat qualsevol contacte",
+        "Ha sol·licitat una moció de confiança",
+        "Ha organitzat una manifestació"
+      ],
+      "exp": "Diversos mitjans informen que el PP ha establert un primer contacte amb el Govern en funcions per començar el procés de traspàs de poders.",
+      "u": "https://www.eldebate.com/espana/20261201/gobierno-funciones-pp-mantienen-primer-contacto-traspaso-poderes_487524.html",
+      "auto": true
+    },
     {
       "d": "2026-11-30",
       "t": "politica",
@@ -477,119 +575,7 @@
       "exp": "El líder del PP, Alberto Núñez Feijóo, ha qualificat RTVE de \"televisió norcoreana\" per la manca d'equitat amb el govern de Sánchez.",
       "u": "https://www.lavanguardia.com/politica/20261123/11690976/feijoo-define-rtve-television-norcoreana-falta-equidad-sanchez.html",
       "auto": true
-    },
-    {
-      "d": "2026-11-22",
-      "t": "enquestes",
-      "q": "Quants escons es preveu que tingui la coalició de dreta (PP‑Vox) una setmana abans del 29‑N?",
-      "a": [
-        "194 escons",
-        "180 escons",
-        "210 escons",
-        "165 escons"
-      ],
-      "exp": "Els informes de l’ABC indiquen que la dreta manté una holgada majoria de 194 escons a una setmana de les eleccions.",
-      "u": "https://www.abc.es/espana/derecha-mantiene-holgada-mayoria-194-escanos-semana-20261122023225-nt.html",
-      "auto": true
-    },
-    {
-      "d": "2026-11-22",
-      "t": "immigracio",
-      "q": "Quin líder polític ha defensat la proposta de \"remigració\" a Alacant?",
-      "a": [
-        "Santiago Abascal",
-        "Alberto Núñez Feijóo",
-        "Pedro Sánchez",
-        "Inés Arrimadas"
-      ],
-      "exp": "Abascal, líder de Vox, ha manifestat en diverses intervencions a Alacant que la \"remigració\" li sona a música celestial i la defensa com a política d’immigració.",
-      "u": "https://www.20minutos.es/nacional/abascal-defiende-alicante-remigracion-suena-musica-celestial_7064159_0.html",
-      "auto": true
-    },
-    {
-      "d": "2026-11-22",
-      "t": "politica",
-      "q": "Quina percentatge de participació electoral afirma que cal superar per tal que el PSOE guanyi les eleccions, segons les declaracions de Pedro Sánchez?",
-      "a": [
-        "Més del 75 %",
-        "Més del 60 %",
-        "Més del 50 %",
-        "Més del 80 %"
-      ],
-      "exp": "En una intervenció, Sánchez ha indicat que amb una participació superior al 75 % el PSOE tindria la victòria assegurada.",
-      "u": "https://www.eldebate.com/espana/20261122/participacion-alta-beneficia-izquierda-sanchez-dice-75-ganan-elecciones_482850.html",
-      "auto": true
-    },
-    {
-      "d": "2026-11-21",
-      "t": "campanya",
-      "q": "Què va afirmar Pedro Sánchez sobre la manera com Feijóo es va comportar al debat?",
-      "a": [
-        "Que Feijóo es va retratar perquè només ofereix insultos",
-        "Que Feijóo va guanyar el debat amb arguments sòlids",
-        "Que Feijóo va quedar neutral i sense polèmica",
-        "Que Feijóo va demostrar una gran capacitat de lideratge"
-      ],
-      "exp": "Sánchez va dir que Feijóo es va retratar al debat, ja que només va oferir insultos i no va aportar solucions concretes.",
-      "u": "https://www.20minutos.es/nacional/pedro-sanchez-dice-que-feijoo-acabo-retratandose-debate-porque-no-tiene-nada-que-ofrecer-mas-que-los-insultos_7063935_0.html",
-      "auto": true
-    },
-    {
-      "d": "2026-11-21",
-      "t": "campanya",
-      "q": "Quina afirmació va fer Feijóo respecte al resultat del debat amb Sánchez?",
-      "a": [
-        "Va reivindicar que havia guanyat el debat",
-        "Va admetre la derrota i la necessitat de millorar",
-        "Va dir que el debat havia estat empat",
-        "Va afirmar que el debat no havia influït en l'electorat"
-      ],
-      "exp": "Feijóo ha declarat que va guanyar el debat, tot i que altres anàlisis indiquen resultats més equilibrats.",
-      "u": "https://www.eldebate.com/espana/20261120/feijoo-reivindica-gano-cara-cara-sanchez-exhibio-desgana-mentira-silencios_483496.html",
-      "auto": true
-    },
-    {
-      "d": "2026-11-21",
-      "t": "campanya",
-      "q": "En quina regió va afirmar Sánchez haver aconseguit una 'revenja' després del debat?",
-      "a": [
-        "Galícia",
-        "Andalusia",
-        "Catalunya",
-        "Comunitat Valenciana"
-      ],
-      "exp": "Segons diversos informes, Sánchez va dir que havia cobrat la revanxa i guanyat a Feijóo a Galícia després del debat.",
-      "u": "https://elpais.com/espana/elecciones-generales/2026-11-20/sanchez-se-toma-la-revancha-en-galicia-y-esgrime-contra-feijoo-el-derecho-a-la-eutanasia-votemos-en-homenaje-a-ramon-sampedro.html",
-      "auto": true
-    },
-    {
-      "d": "2026-11-21",
-      "t": "campanya",
-      "q": "Quina acció va prendre Pedro Sánchez després del debat amb Feijóo, segons diversos mitjans?",
-      "a": [
-        "Va llançar un atac i va tornar a ballar en un mitin",
-        "Va retirar-se de la campanya electoral",
-        "Va demanar una revisió del debat per part del tribunal",
-        "Va anunciar la seva jubilació política"
-      ],
-      "exp": "Després del debat, Sánchez va intensificar la seva campanya, llançant un atac i celebrant amb un ball en un esdeveniment posterior.",
-      "u": "https://elpais.com/espana/elecciones-generales/2026-11-21/sanchez-vuelve-al-ataque-para-dejar-atras-el-debate-mientras-feijoo-intenta-explotarlo-al-maximo.html",
-      "auto": true
-    },
-    {
-      "d": "2026-11-21",
-      "t": "campanya",
-      "q": "Quina iniciativa va presentar el PP a València després del debat amb Sánchez?",
-      "a": [
-        "Un gran bany de masses com a celebració",
-        "Una proposta de reducció d'impostos",
-        "Un acord de coalició amb Vox",
-        "Una campanya de sensibilització ambiental"
-      ],
-      "exp": "El PP va organitzar un gran bany de masses a la Plaça de Toros de València com a mostra d'entusiasme després del debat.",
-      "u": "https://www.lavanguardia.com/local/valencia/20261121/11688927/pp-mide-euforia-cara-cara-plaza-toros-valencia-icono-electoral.html",
-      "auto": true
     }
   ],
-  "updatedAuto": "2026-11-30"
+  "updatedAuto": "2026-12-02"
 }

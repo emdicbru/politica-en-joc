@@ -1,7 +1,63 @@
 {
   "about": "Preguntes del quiz de l'actualitat (secció Notícies). Les genera cada dia tools/update-quiz.js (GitHub Models, capa gratuïta) amb verificació; també se n'hi poden afegir a mà. Han de ser sobre els fets, no sobre els mitjans. La primera resposta de 'a' és la correcta (l'app les barreja). Cada pregunta es fa servir durant 10 dies a partir de 'd'.",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "questions": [
+    {
+      "d": "2026-12-03",
+      "t": "politica",
+      "q": "Quin dia ha anunciat Vox que vol culminar les negociacions per formar govern amb el PP?",
+      "a": [
+        "Desembre",
+        "Octubre",
+        "Novembre",
+        "Gener"
+      ],
+      "exp": "Vox ha indicat que pretén acabar les negociacions amb el PP al mes de desembre, segons diversos mitjans.",
+      "u": "https://naciodigital.cat/politica/vox-planteja-enllestir-la-negociacio-amb-el-pp-al-desembre.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-03",
+      "t": "justicia",
+      "q": "Quina ha estat la resposta del PP a la petició d’investigació de la UCO sobre Pedro Sánchez?",
+      "a": [
+        "Ha avisat que no hi haurà amnistia ni indult per a Sánchez",
+        "Ha acceptat col·laborar amb la investigació",
+        "Ha demanat la dimissió de Sánchez",
+        "Ha ignorat la petició"
+      ],
+      "exp": "El PP ha declarat que, davant la investigació de la UCO, no es concediran amnisties ni indult per a Sánchez.",
+      "u": "https://www.abc.es/espana/pp-avisa-sanchez-tras-peticion-investigacion-uco-20261202143632-nt.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-03",
+      "t": "justicia",
+      "q": "Quina ha estat la postura de la UCO respecte al paper de Pedro Sánchez en el cas Leire Díez?",
+      "a": [
+        "Ha qualificat el seu paper com a rellevant i de responsabilitat",
+        "Ha exonerat completament Sánchez",
+        "No ha trobat cap evidència",
+        "Ha suggerit una possible absolució"
+      ],
+      "exp": "Diversos informes de la UCO assenyalen que Pedro Sánchez té un paper rellevant i de responsabilitat en la trama del cas Leire Díez.",
+      "u": "https://www.abc.es/espana/uco-responsabilidad-directa-sanchez-cloacas-pide-juez-20261202135248-nt.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-03",
+      "t": "politica",
+      "q": "Quin esdeveniment ha organitzat Vox per al Dia de la Constitució després de la sortida de Sánchez?",
+      "a": [
+        "Participació per primera vegada en actes institucionals",
+        "Un manifest a Madrid",
+        "Una campanya de recollida de signatures",
+        "Un debat televisat"
+      ],
+      "exp": "Vox ha anunciat que participaria per primera vegada en actes institucionals el Dia de la Constitució després de la dimissió de Sánchez.",
+      "u": "https://www.europapress.es/nacional/noticia-vox-pone-fin-ausencia-actos-institucionales-acudira-actos-dia-constitucion-20261202172042.html",
+      "auto": true
+    },
     {
       "d": "2026-12-02",
       "t": "politica",
@@ -505,77 +561,7 @@
       "exp": "Puigdemont ha declarat que està preparant el seu retorn imminent a Espanya, segons dues fonts diferents.",
       "u": "https://www.eldebate.com/espana/cataluna/20261124/profugo-puigdemont-prepara-regreso-inminente-espana-comienzo-mis-ultimos-dias-exilio_484479.html",
       "auto": true
-    },
-    {
-      "d": "2026-11-23",
-      "t": "enquestes",
-      "q": "Quin partit lidera les últimes enquestes del CIS sis dies abans del 29‑N?",
-      "a": [
-        "PSOE",
-        "PP",
-        "Vox",
-        "ERC"
-      ],
-      "exp": "Les enquestes del Centre d'Investigació Sociològica (CIS) publicades sis dies abans de les eleccions mostren el PSOE per davant del PP per aproximadament deu punts.",
-      "u": "https://www.vilaweb.cat/noticies/cis-situa-psoe-deu-punts-sobre-pp-eleccions-espanyoles/",
-      "auto": true
-    },
-    {
-      "d": "2026-11-23",
-      "t": "enquestes",
-      "q": "Quina diferència en punts indica el CIS entre el PSOE i el PP sis dies abans del 29‑N?",
-      "a": [
-        "Gairebé deu punts a favor del PSOE",
-        "5 punts a favor del PSOE",
-        "10 punts a favor del PP",
-        "2 punts a favor del PP"
-      ],
-      "exp": "El baròmetre del CIS situa el PSOE gairebé deu punts per sobre del PP sis dies abans de les votacions.",
-      "u": "https://www.vilaweb.cat/noticies/cis-situa-psoe-deu-punts-sobre-pp-eleccions-espanyoles/",
-      "auto": true
-    },
-    {
-      "d": "2026-11-23",
-      "t": "economia",
-      "q": "Quin import pretén recaptar el nou impost proposat per Sánchez a les grans fortunes?",
-      "a": [
-        "2.000 milions d'euros",
-        "1.000 milions d'euros",
-        "500 milions d'euros",
-        "3.000 milions d'euros"
-      ],
-      "exp": "El govern ha anunciat un impost a les grans fortunes que hauria de recaptar uns 2.000 milions d'euros per finançar habitatge, pensions i criança.",
-      "u": "https://www.vilaweb.cat/noticies/sanchez-anuncia-un-nou-impost-a-les-grans-fortunes-per-a-recaptar-2-000-milions-destinats-a-habitatge-pensions-i-crianca/",
-      "auto": true
-    },
-    {
-      "d": "2026-11-23",
-      "t": "economia",
-      "q": "Quina proposta fiscal ha presentat el govern per a les fortaleses superiors a 100 milions d'euros?",
-      "a": [
-        "Un impost a les grans fortunes",
-        "Una reducció de l'IVA",
-        "Un augment de l'IRPF",
-        "Una nova taxa sobre les herències"
-      ],
-      "exp": "Segons diversos mitjans, el govern ha proposat un impost específic per a patrimoni superior a 100 milions d'euros, anomenat impost a les grans fortunes.",
-      "u": "https://naciodigital.cat/politica/el-psoe-proposa-un-impost-als-patrimonis-superiors-a-100-milions-deuros.html",
-      "auto": true
-    },
-    {
-      "d": "2026-11-23",
-      "t": "politica",
-      "q": "Qui ha definit RTVE com una \"televisió norcoreana\"?",
-      "a": [
-        "Alberto Núñez Feijóo",
-        "Pedro Sánchez",
-        "Santiago Abascal",
-        "Inés Arrimadas"
-      ],
-      "exp": "El líder del PP, Alberto Núñez Feijóo, ha qualificat RTVE de \"televisió norcoreana\" per la manca d'equitat amb el govern de Sánchez.",
-      "u": "https://www.lavanguardia.com/politica/20261123/11690976/feijoo-define-rtve-television-norcoreana-falta-equidad-sanchez.html",
-      "auto": true
     }
   ],
-  "updatedAuto": "2026-12-02"
+  "updatedAuto": "2026-12-03"
 }

@@ -1,182 +1,5 @@
 {
  "days": {
-  "2026-11-11": {
-   "v": 2,
-   "n": 10,
-   "model": "claude",
-   "questions": [
-    {
-     "k": "actualitat",
-     "t": "politica",
-     "q": "Per a què ha autoritzat el Govern espanyol uns 11.800 milions d'euros en contractes?",
-     "a": [
-      "Modernitzar les Forces Armades",
-      "Renovar la xarxa ferroviària",
-      "Ampliar l'escola pública",
-      "Ajudes al lloguer"
-     ],
-     "exp": "El Consell de Ministres ha autoritzat més de 11.800 milions d'euros per a la modernització de les Forces Armades.",
-     "u": "https://www.lavanguardia.com/politica/20261110/11681168/gobierno-autoriza-mas-11-800-millones-modernizacion-fuerzas-armadas.html",
-     "s": [
-      "La Vanguardia",
-      "ABC"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "societat",
-     "q": "Quina xarxa social ha demanat el Govern que l'Agència de Protecció de Dades paralitzi a Espanya?",
-     "a": [
-      "TikTok",
-      "Instagram",
-      "X",
-      "Telegram"
-     ],
-     "exp": "El Govern ha demanat a l'Agència de Protecció de Dades que paralitzi l'activitat de TikTok a Espanya.",
-     "u": "https://www.20minutos.es/nacional/feijoo-se-reune-con-los-responsables-maldita-es-tras-destaparse-mas-mil-videos-abuso-sexual-infantil-tiktok_7059491_0.html",
-     "s": [
-      "20minutos",
-      "Ara"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "campanya",
-     "q": "Quin lema fa servir el PP per al seu programa electoral de 249 mesures?",
-     "a": [
-      "Reconstrucció nacional",
-      "Espanya endavant",
-      "Canvi tranquil",
-      "Orgull de país"
-     ],
-     "exp": "El PP presenta el seu programa del 29-N, de 249 mesures, sota el concepte de «reconstrucció nacional».",
-     "u": "https://www.20minutos.es/nacional/programa-electoral-pp-consulta-medidas-reconstruccion-nacional_7059504_0.html",
-     "s": [
-      "20minutos",
-      "El Español"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "justicia",
-     "q": "Quin tribunal ha rebutjat suspendre d'urgència el DNI digital per votar el 29-N, però ho estudiarà?",
-     "a": [
-      "Tribunal Suprem",
-      "Tribunal Constitucional",
-      "Audiència Nacional",
-      "Tribunal de Comptes"
-     ],
-     "exp": "El Tribunal Suprem ha rebutjat suspendre cautelarment l'ús del DNI digital per votar, però n'estudiarà el fons.",
-     "u": "https://www.eldebate.com/espana/20261110/supremo-rechaza-suspender-urgencia-dni-digital-29n-estudiara_479349.html",
-     "s": [
-      "El Debate",
-      "Ara"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "campanya",
-     "q": "De quina ciutat és alcalde Louis Aliot, que ha participat a Girona en un acte de Vox?",
-     "a": [
-      "Perpinyà",
-      "Tolosa",
-      "Montpeller",
-      "Carcassona"
-     ],
-     "exp": "Louis Aliot, alcalde de Perpinyà, s'ha desplaçat a Girona per donar suport a Vox.",
-     "u": "https://www.vilaweb.cat/noticies/aliot-es-desplaca-a-girona-per-donar-suport-a-vox/",
-     "s": [
-      "VilaWeb",
-      "Ara"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "campanya",
-     "q": "Quin presentador va admetre que es va equivocar en l'entrevista a Santiago Abascal?",
-     "a": [
-      "David Broncano",
-      "Jordi Évole",
-      "Andreu Buenafuente",
-      "Berto Romero"
-     ],
-     "exp": "David Broncano va reconèixer que no va estar bé en l'entrevista a Abascal a La Revuelta.",
-     "u": "https://www.elespanol.com/espana/politica/20261110/broncano-admite-equivoco-marron-entrevista-abascal-no-bien-ambicioso-vanidoso/1003744453124_0.html",
-     "s": [
-      "El Español",
-      "20minutos"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "historia",
-     "q": "A quina aliança militar pertany Espanya des de 1982?",
-     "a": [
-      "OTAN",
-      "Pacte de Varsòvia",
-      "UEO",
-      "OSCE"
-     ],
-     "exp": "Espanya va ingressar a l'OTAN el 1982, sota el govern de Leopoldo Calvo-Sotelo.",
-     "u": "https://www.lavanguardia.com/politica/20261110/11681168/gobierno-autoriza-mas-11-800-millones-modernizacion-fuerzas-armadas.html",
-     "s": [
-      "La Vanguardia",
-      "ABC"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "historia",
-     "q": "Quin any es va aprovar en referèndum la Constitució espanyola vigent?",
-     "a": [
-      "1978",
-      "1975",
-      "1981",
-      "1986"
-     ],
-     "exp": "La Constitució espanyola va ser ratificada en referèndum el 6 de desembre de 1978.",
-     "u": "https://www.eldebate.com/espana/20261110/supremo-rechaza-suspender-urgencia-dni-digital-29n-estudiara_479349.html",
-     "s": [
-      "El Debate",
-      "20minutos"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "historia",
-     "q": "Quin dia es commemora internacionalment el Dia del Treball?",
-     "a": [
-      "1 de maig",
-      "8 de març",
-      "11 de novembre",
-      "1 de desembre"
-     ],
-     "exp": "El Dia Internacional del Treball se celebra l'1 de maig, en record de les lluites obreres.",
-     "u": "https://www.eldebate.com/espana/20261111/bolanos-respalda-huelga-general-defiende-broncano-llama-franquista-abascal_479481.html",
-     "s": [
-      "El País",
-      "El Español"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "geografia",
-     "q": "En quin país té la seu ByteDance, l'empresa propietària de TikTok?",
-     "a": [
-      "Xina",
-      "Estats Units",
-      "Corea del Sud",
-      "Singapur"
-     ],
-     "exp": "ByteDance, propietària de TikTok, té la seu a Pequín, a la Xina.",
-     "u": "https://www.20minutos.es/nacional/feijoo-se-reune-con-los-responsables-maldita-es-tras-destaparse-mas-mil-videos-abuso-sexual-infantil-tiktok_7059491_0.html",
-     "s": [
-      "20minutos",
-      "Ara"
-     ]
-    }
-   ]
-  },
   "2026-11-12": {
    "v": 2,
    "n": 10,
@@ -3885,8 +3708,182 @@
      "u": "https://www.20minutos.es/nacional/sanchez-se-incorporaria-consejo-estado-una-vez-que-abandone-moncloa_7068179_0.html"
     }
    ]
+  },
+  "2026-12-03": {
+   "v": 2,
+   "n": 10,
+   "model": "claude",
+   "questions": [
+    {
+     "k": "actualitat",
+     "t": "politica",
+     "q": "De quin organisme públic ha presentat la dimissió José Félix Tezanos?",
+     "a": [
+      "Centre d'Investigacions Sociològiques (CIS)",
+      "Institut Nacional d'Estadística (INE)",
+      "Tribunal de Comptes",
+      "Banc d'Espanya"
+     ],
+     "exp": "Tezanos ha presentat la dimissió com a president del CIS, tot i que continuarà en funcions fins que es formi nou Govern.",
+     "u": "https://www.eldiario.es/politica/jose-felix-tezanos-dimite-presidente-cis_1_13710708.html",
+     "s": [
+      "eldiario.es",
+      "El País"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "politica",
+     "q": "Vox ha anunciat que participarà per primer cop en molts anys en els actes institucionals de quina celebració?",
+     "a": [
+      "Dia de la Constitució",
+      "Dia de la Hispanitat",
+      "Dia de les Forces Armades",
+      "Dia d'Europa"
+     ],
+     "exp": "Vox acudirà als actes del Dia de la Constitució, posant fi a sis anys d'absència en aquests actes institucionals.",
+     "u": "https://www.europapress.es/nacional/noticia-vox-pone-fin-ausencia-actos-institucionales-acudira-actos-dia-constitucion-20261202172042.html",
+     "s": [
+      "Europa Press",
+      "El Debate"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "immigracio",
+     "q": "Quina organització empresarial presideix Antonio Garamendi, que s'ha pronunciat sobre la immigració i el creixement econòmic?",
+     "a": [
+      "CEOE",
+      "Foment del Treball",
+      "Pimec",
+      "Cambra de Comerç d'Espanya"
+     ],
+     "exp": "Antonio Garamendi, president de la CEOE, ha defensat que la immigració és una part important del creixement, cosa que ha motivat una rèplica de Vox.",
+     "u": "https://www.lavanguardia.com/politica/20261202/11699277/vox-reprocha-garamendi-quiera-inmigrantes-salarios-suban.html",
+     "s": [
+      "La Vanguardia",
+      "infoLibre"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "justicia",
+     "q": "La Fiscalia demana imputar la número dos d'Interior per la gestió de la crisi migratòria a quina ciutat autònoma?",
+     "a": [
+      "Ceuta",
+      "Melilla",
+      "Algesires",
+      "Tànger"
+     ],
+     "exp": "La Fiscalia ha demanat la imputació de la secretària d'Estat de Seguretat per la gestió de l'entrada massiva de migrants a Ceuta.",
+     "u": "https://www.europapress.es/nacional/noticia-fiscalia-pide-imputar-numero-dos-interior-gestion-crisis-migratoria-ceuta-20261202150235.html",
+     "s": [
+      "Europa Press",
+      "eldiario.es"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "politica",
+     "q": "Per a quin mes ha plantejat Vox enllestir la negociació amb el PP per formar govern?",
+     "a": [
+      "Desembre",
+      "Gener",
+      "Febrer",
+      "Març"
+     ],
+     "exp": "Vox vol culminar les negociacions amb el PP al desembre, començant per un acord programàtic abans de parlar de càrrecs.",
+     "u": "https://www.europapress.es/nacional/noticia-vox-espera-culminar-negociaciones-formar-gobierno-pp-diciembre-20261202151116.html",
+     "s": [
+      "Europa Press",
+      "NacióDigital",
+      "La Vanguardia"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "parlament",
+     "q": "A quina institució catalana ha anunciat Carles Puigdemont que anirà directament en tornar de l'exili el 12 de desembre?",
+     "a": [
+      "Parlament de Catalunya",
+      "Palau de la Generalitat",
+      "Ajuntament de Girona",
+      "Palau de Pedralbes"
+     ],
+     "exp": "Puigdemont tornarà el 12 de desembre i, segons el seu anunci, anirà al Parlament, que farà una recepció institucional.",
+     "u": "https://naciodigital.cat/politica/aixi-sera-la-rebuda-del-parlament-a-puigdemont-pel-seu-retorn-a-catalunya.html",
+     "s": [
+      "VilaWeb",
+      "NacióDigital"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "geografia",
+     "q": "A quina comarca catalana pertany Amer, el poble on es crià Carles Puigdemont?",
+     "a": [
+      "La Selva",
+      "El Gironès",
+      "La Garrotxa",
+      "El Pla de l'Estany"
+     ],
+     "exp": "Amer és un municipi de la comarca de la Selva, a la província de Girona.",
+     "u": "https://www.vilaweb.cat/noticies/puigdemont-tornara-amer12-de-desembre-tarda-despres-nou-anys-exili/",
+     "s": [
+      "VilaWeb"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "geografia",
+     "q": "Quina és la capital del Marroc, país veí de Ceuta i Melilla?",
+     "a": [
+      "Rabat",
+      "Casablanca",
+      "Marràqueix",
+      "Tànger"
+     ],
+     "exp": "Rabat és la capital del Marroc, que fa frontera terrestre amb Ceuta i Melilla.",
+     "u": "https://www.europapress.es/nacional/noticia-fiscalia-pide-imputar-numero-dos-interior-gestion-crisis-migratoria-ceuta-20261202150235.html",
+     "s": [
+      "Europa Press"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "politica",
+     "q": "Com es diu la cambra baixa de les Corts Generals, on s'han de constituir les noves Corts?",
+     "a": [
+      "Congrés dels Diputats",
+      "Senat",
+      "Consell d'Estat",
+      "Tribunal Constitucional"
+     ],
+     "exp": "El Congrés dels Diputats és la cambra baixa de les Corts Generals; el Senat n'és la cambra alta.",
+     "u": "https://www.20minutos.es/nacional/nuevos-rostros-congreso-quienes-llegan-quienes-se-quedan-fuera_7068521_0.html",
+     "s": [
+      "20minutos"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "cultura",
+     "q": "Quina agència de l'ONU atorga les declaracions de Patrimoni Mundial i de Patrimoni Immaterial?",
+     "a": [
+      "UNESCO",
+      "UNICEF",
+      "FAO",
+      "OMS"
+     ],
+     "exp": "La UNESCO, l'agència de l'ONU per a l'educació, la ciència i la cultura, reconeix el patrimoni cultural, com la cultura de l'espart.",
+     "u": "https://www.abc.es/espana/castilla-la-mancha/castillala-mancha-celebra-reconocimiento-cultura-esparto-unesco-20261201221032-nt.html",
+     "s": [
+      "ABC"
+     ]
+    }
+   ]
   }
  },
  "about": "Test d'actualitat del dia (secció Inici i Rànquing). El genera cada matí tools/update-test.js amb la IA de Cloudflare i una verificació. La primera resposta de 'a' és la correcta (l'app les barreja). 'k': actualitat o cultura.",
- "updated": 1796187888999
+ "updated": 1796274300582
 }

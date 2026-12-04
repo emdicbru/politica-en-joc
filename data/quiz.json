@@ -1,7 +1,49 @@
 {
   "about": "Preguntes del quiz de l'actualitat (secció Notícies). Les genera cada dia tools/update-quiz.js (GitHub Models, capa gratuïta) amb verificació; també se n'hi poden afegir a mà. Han de ser sobre els fets, no sobre els mitjans. La primera resposta de 'a' és la correcta (l'app les barreja). Cada pregunta es fa servir durant 10 dies a partir de 'd'.",
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "questions": [
+    {
+      "d": "2026-12-04",
+      "t": "politica",
+      "q": "Quin partit ha afirmat que les negociacions amb Vox seran ràpides i que hi podria haver govern a gener?",
+      "a": [
+        "El PP",
+        "Vox",
+        "PSOE",
+        "Ciudadanos"
+      ],
+      "exp": "Diversos mitjans informen que el Partit Popular ha indicat que les negociacions amb Vox avançaran amb rapidesa i que és probable que hi hagi govern a gener.",
+      "u": "https://www.eldebate.com/espana/20261204/pp-dice-dar-prisa-negociaciones-vox-probablemente-enero-haya-gobierno_488506.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-04",
+      "t": "economia",
+      "q": "Quina institució ha rebutjat validar les comptes de Vox per limitacions d’informació?",
+      "a": [
+        "El Tribunal de Comptes",
+        "El Tribunal Suprem",
+        "El Tribunal Constitucional",
+        "El Consell d’Administració Financera"
+      ],
+      "exp": "Segons diversos titulars, el Tribunal de Comptes ha declinat validar les comptes del partit Vox a causa de limitacions que impedeixen veure la seva situació financera.",
+      "u": "https://www.abc.es/espana/tribunal-cuentas-rechaza-validar-cuentas-vox-limitaciones-20261204080853-nt.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-04",
+      "t": "justicia",
+      "q": "Quina decisió ha pres una jutgessa respecte a la denúncia de Begoña Gómez contra el PP per un vídeo generat amb IA?",
+      "a": [
+        "Ha rebutjat la denúncia",
+        "Ha admès la denúncia",
+        "Ha posat la denúncia en suspensió",
+        "Ha derivat la denúncia al Tribunal Suprem"
+      ],
+      "exp": "Dos mitjans informen que una jutgessa ha rebutjat la denúncia presentada per Begoña Gómez contra el PP per l’ús d’un vídeo creat amb intel·ligència artificial, considerant-lo una expressió de llibertat d’expressió.",
+      "u": "https://www.eldebate.com/espana/20261204/jueza-rechaza-denuncia-begona-gomez-pp-videos-ia-libertad-expresion_488497.html",
+      "auto": true
+    },
     {
       "d": "2026-12-03",
       "t": "politica",
@@ -463,105 +505,7 @@
       "exp": "Ayuso ha anunciat que interposarà recurs davant el Tribunal Constitucional contra el decret de Maricarmen, considerant-lo una invasió de competències autonòmiques.",
       "u": "https://www.eldebate.com/espana/madrid/20261125/ayuso-recurrira-ante-tribunal-constitucional-decreto-maricarmen-aprobado-diputacion-permanente_485035.html",
       "auto": true
-    },
-    {
-      "d": "2026-11-24",
-      "t": "politica",
-      "q": "Què ha afirmat Pedro Sánchez respecte a la disposició del PP i Vox d'acceptar el resultat electoral?",
-      "a": [
-        "Que el PP i Vox no acceptaran el resultat electoral",
-        "Que el PP i Vox acceptaran qualsevol resultat",
-        "Que el PP i Vox demanaran una segona volta",
-        "Que el PP i Vox no participaran en la formació de govern"
-      ],
-      "exp": "Sánchez ha repetit que el Partit Popular i Vox no acceptaran el resultat de les eleccions, segons diversos declaracions recents.",
-      "u": "https://www.eldebate.com/espana/20261124/sanchez-vuelve-insistir-preocupante-pronostico-pp-vox-no-aceptaran-resultado-electoral_484470.html",
-      "auto": true
-    },
-    {
-      "d": "2026-11-24",
-      "t": "politica",
-      "q": "Quina preocupació ha expressat Feijóo sobre les \"urnas de cartó\"?",
-      "a": [
-        "Ha manifestat inquietud per la seva utilització en el vot exterior",
-        "Ha elogiat la seva eficàcia per augmentar la participació",
-        "Ha suggerit que són una solució permanent",
-        "Ha demanat la seva eliminació total del procés electoral"
-      ],
-      "exp": "Feijóo ha indicat que les urnes de cartó per al vot a l'estranger li generen inquietud, segons diverses declaracions mediàtiques.",
-      "u": "https://www.elespanol.com/espana/politica/20261124/feijoo-dice-urnas-voto-exterior-provocan-inquietud-confia-supervision-consules/1003744469634_0.html",
-      "auto": true
-    },
-    {
-      "d": "2026-11-24",
-      "t": "politica",
-      "q": "Quina alerta ha fet Isabel Díaz Ayuso sobre les \"circumstàncies anòmalas\" relacionades amb el cens electoral?",
-      "a": [
-        "Ha avisat que hi ha circumstàncies anòmalas i falta de confiança en el cens",
-        "Ha assegurat que el cens és totalment fiable",
-        "Ha indicat que no hi ha cap problema amb el cens",
-        "Ha proposat una revisió completa del cens sense especificar problemes"
-      ],
-      "exp": "Ayuso ha denunciat la presència de circumstàncies anòmalas i una manca de confiança en el cens electoral, segons dues fonts.",
-      "u": "https://www.eldebate.com/espana/madrid/20261124/ayuso-avisa-circunstancias-anomalas-votar-29n-no-sabe-cual-censo_484429.html",
-      "auto": true
-    },
-    {
-      "d": "2026-11-24",
-      "t": "habitatge",
-      "q": "Quina ampliació ha aprovat el govern d'Espanya respecte al permís per naixement?",
-      "a": [
-        "L'ha ampliat a 20 setmanes",
-        "L'ha reduït a 12 setmanes",
-        "L'ha mantingut en 16 setmanes",
-        "L'ha augmentat a 24 setmanes"
-      ],
-      "exp": "El govern ha anunciat que el permís per naixement s'amplia a 20 setmanes, segons diversos mitjans.",
-      "u": "https://www.20minutos.es/nacional/gobierno-amplia-20-semanas-permiso-por-nacimiento_7064962_0.html",
-      "auto": true
-    },
-    {
-      "d": "2026-11-24",
-      "t": "justicia",
-      "q": "Quina acció ha pres el govern contra la llei del concebut no nascut d'Ayuso?",
-      "a": [
-        "Ha interposat recurs davant del Tribunal Constitucional",
-        "Ha aprovat la llei sense modificacions",
-        "Ha proposat una nova llei per substituir-la",
-        "Ha abandonat la qüestió sense acció legal"
-      ],
-      "exp": "El govern ha recursat la llei del concebut no nascut d'Ayuso davant del Tribunal Constitucional, segons dues fonts.",
-      "u": "https://www.20minutos.es/nacional/gobierno-recurre-tribunal-constitucional-ley-concebido-no-nacido-comunidad-madrid_7064930_0.html",
-      "auto": true
-    },
-    {
-      "d": "2026-11-24",
-      "t": "campanya",
-      "q": "En quina ciutat tancarà Feijóo la campanya electoral el divendres abans del 29‑N?",
-      "a": [
-        "Sevilla",
-        "València",
-        "Barcelona",
-        "Madrid"
-      ],
-      "exp": "Feijóo ha anunciat que tancarà la campanya a Sevilla el divendres previ al 29‑N, confirmat per dues cobertures mediàtiques.",
-      "u": "https://www.abc.es/espana/andalucia/feijoo-cerrara-campana-electoral-viernes-sevilla-acompanado-20261124091600-nts.html",
-      "auto": true
-    },
-    {
-      "d": "2026-11-24",
-      "t": "internacional",
-      "q": "Què ha anunciat Carles Puigdemont respecte al seu retorn a Espanya?",
-      "a": [
-        "Que prepara el seu retorn imminent al país",
-        "Que es quedarà a l'exili indefinidament",
-        "Que abandonarà la política espanyola",
-        "Que es traslladarà a un altre continent"
-      ],
-      "exp": "Puigdemont ha declarat que està preparant el seu retorn imminent a Espanya, segons dues fonts diferents.",
-      "u": "https://www.eldebate.com/espana/cataluna/20261124/profugo-puigdemont-prepara-regreso-inminente-espana-comienzo-mis-ultimos-dias-exilio_484479.html",
-      "auto": true
     }
   ],
-  "updatedAuto": "2026-12-03"
+  "updatedAuto": "2026-12-04"
 }

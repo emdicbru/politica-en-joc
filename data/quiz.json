@@ -1,7 +1,63 @@
 {
   "about": "Preguntes del quiz de l'actualitat (secció Notícies). Les genera cada dia tools/update-quiz.js (GitHub Models, capa gratuïta) amb verificació; també se n'hi poden afegir a mà. Han de ser sobre els fets, no sobre els mitjans. La primera resposta de 'a' és la correcta (l'app les barreja). Cada pregunta es fa servir durant 10 dies a partir de 'd'.",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "questions": [
+    {
+      "d": "2026-12-05",
+      "t": "politica",
+      "q": "Quin partit ha ofert a Vox quatre ministeris i una vicepresidència dins del projecte de govern?",
+      "a": [
+        "El Partit Popular",
+        "Vox",
+        "El PSOE",
+        "Junts per Catalunya"
+      ],
+      "exp": "Segons diversos mitjans, el PP ha proposat a Vox ocupar quatre carteres ministerials i una vicepresidència en les negociacions per formar govern.",
+      "u": "https://www.eldebate.com/espana/20261205/pp-ofrece-vox-cuatro-ministerios-abascal-ocuparia-vicepresidencia-nuevo-gobierno_488668.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-05",
+      "t": "politica",
+      "q": "Quina acció ha pres el Partit Popular a Melilla per investigar una possible compra de vots?",
+      "a": [
+        "Ha presentat un escrit a la Junta Electoral i ha considerat recórrer per la via penal",
+        "Ha organitzat una manifestació a la capital",
+        "Ha sol·licitat la dimissió del president de la Junta Electoral",
+        "Ha demanat la suspensió del procés electoral"
+      ],
+      "exp": "El PP ha interposat un escrit davant la Junta Electoral de Melilla i ha valorat acudir a la via penal per la suposta compra de vots.",
+      "u": "https://www.elespanol.com/espana/politica/20261205/pp-melilla-presenta-escrito-junta-electoral-esclarecer-todas-anomalias-detectadas/1003744484390_0.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-05",
+      "t": "politica",
+      "q": "Quina gestora ha aprovat el Comitè Federal del PSOE per dirigir la transició després de la dimissió de Sánchez?",
+      "a": [
+        "Una gestora presidida per Francina Armengol",
+        "Una gestora presidida per Ione Belarra",
+        "Una gestora presidida per Pedro Sánchez",
+        "Una gestora presidida per Pablo Iglesias"
+      ],
+      "exp": "El Comitè Federal del PSOE ha aprovat una gestora de consens liderada per Francina Armengol per conduir la transició del partit.",
+      "u": "https://www.vilaweb.cat/noticies/comite-federal-psoe-aprova-gestora-dirigira-francina-armengo/",
+      "auto": true
+    },
+    {
+      "d": "2026-12-05",
+      "t": "parlament",
+      "q": "Quina ha estat la posició del PP respecte a la negociació de la Mesa del Congrés amb Vox?",
+      "a": [
+        "Han iniciat les negociacions per establir la Mesa del Congrés",
+        "Han rebutjat qualsevol negociació sobre la Mesa",
+        "Han deixat la decisió a la Comissió d'Ètica",
+        "Han delegat la negociació a una comissió mixta"
+      ],
+      "exp": "El PP i Vox han començat les negociacions per definir la composició i el funcionament de la Mesa del Congrés, considerant-ho una prioritat per al calendari parlamentari.",
+      "u": "https://www.eldebate.com/espana/20261205/pp-vox-negocian-tambien-mesa-congreso-vox-no-entro-2023-primero-calendario_488620.html",
+      "auto": true
+    },
     {
       "d": "2026-12-04",
       "t": "politica",
@@ -463,49 +519,7 @@
       "exp": "La Diputació Permanent del Congrés ha aprovat i convalidat els cinc últims decrets del Govern, una acció realitzada a pocs dies de les eleccions generals.",
       "u": "https://www.20minutos.es/nacional/diputacion-permanente-convalida-sus-ultimos-cinco-decretos-antes-29n-entre-criticas-oposicion-ausencia-vox_7066199_0.html",
       "auto": true
-    },
-    {
-      "d": "2026-11-25",
-      "t": "internacional",
-      "q": "Quina data ha anunciat Carles Puigdemont per al seu retorn a Espanya?",
-      "a": [
-        "12 de desembre",
-        "25 de novembre",
-        "1 de gener",
-        "15 de setembre"
-      ],
-      "exp": "Diversos mitjans confirmen que Puigdemont tornarà a Catalunya el 12 de desembre, després de nou anys d'exili.",
-      "u": "https://www.europapress.es/nacional/noticia-puigdemont-anuncia-regresara-cataluna-12-diciembre-despues-anos-belgica-20261125111810.html",
-      "auto": true
-    },
-    {
-      "d": "2026-11-25",
-      "t": "politica",
-      "q": "Què ha afirmat Sémper respecte al compromís del PP amb el resultat electoral?",
-      "a": [
-        "Que el PP respectarà qualsevol resultat electoral",
-        "Que el PP impugnarà el recompte si perd",
-        "Que el PP només acceptarà resultats favorables",
-        "Que el PP buscarà una coalició amb Vox independentment del resultat"
-      ],
-      "exp": "Sémper ha declarat que el Partit Popular respectarà qualsevol resultat electoral, tot i que confia en la seva victòria.",
-      "u": "https://www.eldebate.com/espana/20261125/semper-subraya-pp-respetara-resultado-electoral-aunque-urnas-cartonno-proyectan-seguridad_484949.html",
-      "auto": true
-    },
-    {
-      "d": "2026-11-25",
-      "t": "territori",
-      "q": "Quina acció ha decidit prendre la presidenta de la Comunitat de Madrid, Isabel Díaz Ayuso, davant el decret de Maricarmen aprovat per la Diputació Permanent?",
-      "a": [
-        "Recórrer-lo davant el Tribunal Constitucional",
-        "Acceptar-lo i aplicar-lo immediatament",
-        "Modificar-lo i presentar una nova proposta",
-        "Renunciar al seu càrrec"
-      ],
-      "exp": "Ayuso ha anunciat que interposarà recurs davant el Tribunal Constitucional contra el decret de Maricarmen, considerant-lo una invasió de competències autonòmiques.",
-      "u": "https://www.eldebate.com/espana/madrid/20261125/ayuso-recurrira-ante-tribunal-constitucional-decreto-maricarmen-aprobado-diputacion-permanente_485035.html",
-      "auto": true
     }
   ],
-  "updatedAuto": "2026-12-04"
+  "updatedAuto": "2026-12-05"
 }

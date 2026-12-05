@@ -531,7 +531,6 @@ function showResult(game, result) {
   body.innerHTML = "";
   body.appendChild(h(`
     <div class="card result">
-      <div class="stamp-result" aria-hidden="true">${ratio === null ? "VOT" : ratio >= .75 ? "APROVAT" : ratio >= .5 ? "ESCRUTAT" : "RECOMPTE"}</div>
       <div class="result-score">${result.display ? esc(result.display) : "0"}</div>
       <p class="result-sub">${result.max ? `de ${fmt(result.max)} punts possibles` : result.unit || "punts"}</p>
       <p class="result-verdict">${verdict}</p>

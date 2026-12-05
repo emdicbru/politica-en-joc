@@ -131,8 +131,8 @@ const QUESTIONS = [
 
   // --- Eleccions del 2026 ---
   { cat: "29n", q: "Quin partit va guanyar les eleccions generals del 29 de novembre de 2026?",
-    opts: ["El PP, amb 134 escons", "El PSOE, amb 116 escons", "El PP, amb 176 escons", "Vox, amb 52 escons"],
-    exp: "El PP va treure 134 escons; el PSOE, 116, i Vox, 52. PP i Vox sumen 186, per sobre de la majoria absoluta (176)." },
+    opts: ["El PP, amb 134 escons", "El PSOE, amb 117 escons", "El PP, amb 176 escons", "Vox, amb 52 escons"],
+    exp: "El PP va treure 134 escons; el PSOE, 117, i Vox, 52 (després de sumar el vot de l’estranger). PP i Vox sumen 186, per sobre de la majoria absoluta (176)." },
   { cat: "29n", q: "Quants escons va treure Vox a les eleccions generals del 2026?",
     opts: ["52", "33", "64", "24"], exp: "Va passar de 33 escons (2023) a 52." },
   { cat: "29n", q: "Quin Reial decret va convocar les eleccions generals del 29 de novembre de 2026?",
@@ -348,10 +348,10 @@ const FITXES = [
     "Tens dret a una dieta i a una reducció de 5 hores de la jornada laboral l'endemà.",
   ]},
   { tag: "Arxiu", title: "Les eleccions del 2026 en xifres", items: [
-    "<strong>Resultat:</strong> PP 134, PSOE 116, Vox 52, Frente Amplio 13, ERC 11, EH Bildu 7, Junts 5, Adelante Andalucía 4, BNG 3, PNV 3 i CC 2.",
+    "<strong>Resultat:</strong> PP 134, PSOE 117, Vox 52, Frente Amplio 13, ERC 11, EH Bildu 7, Junts 5, Adelante Andalucía 4, PNV 3, BNG 2 i CC 2 (escrutini amb el vot de l’estranger).",
     "<strong>38.728.356</strong> electors, <strong>2.769.645</strong> d'ells residents a l'estranger.",
     "<strong>1.615.127</strong> persones residents a Espanya podien votar per primer cop a unes generals.",
-    "Escrutini provisional del 29 de novembre de 2026.",
+    "Escrutini general, amb el vot de l’estranger (CERA): un escó de la Corunya va passar del BNG al PSOE.",
   ]},
 ];
 

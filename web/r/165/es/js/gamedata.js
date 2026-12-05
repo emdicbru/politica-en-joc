@@ -46,11 +46,11 @@ const CONGRESS = {
     label: "Congreso de las elecciones de 2026",
     parties: [
       { id: "bildu", name: "EH Bildu", seats: 7, color: "#0f9a83" },
-      { id: "bng", name: "BNG", seats: 3, color: "#7bb6e0" },
+      { id: "bng", name: "BNG", seats: 2, color: "#7bb6e0" },
       { id: "erc", name: "ERC", seats: 11, color: "#f59f24" },
       { id: "adelante", name: "Adelante Andalucía", seats: 4, color: "#3aa655" },
       { id: "fa", name: "Frente Amplio", seats: 13, color: "#e0306f" },
-      { id: "psoe", name: "PSOE", seats: 116, color: "#e3101f" },
+      { id: "psoe", name: "PSOE", seats: 117, color: "#e3101f" },
       { id: "pnv", name: "PNV", seats: 3, color: "#3f8f45" },
       { id: "junts", name: "Junts", seats: 5, color: "#20b8c8" },
       { id: "cc", name: "CC", seats: 2, color: "#f2d21b" },
@@ -171,7 +171,7 @@ const EVENTS = [
   { y: 2023, t: "Elecciones generales del 23-J", d: "El PP obtiene 137 escaños y el PSOE 121. Sánchez es investido en noviembre con 179 votos." },
   { y: 2024, t: "Se aprueba la ley de amnistía", d: "El mismo año se reforma el artículo 49 de la Constitución." },
   { y: 2026, t: "Se convocan elecciones generales para el 29 de noviembre", d: "El BOE del 6 de octubre publica el Real Decreto 806/2026." },
-  { y: 2026, t: "Elecciones generales: el PP gana con 134 escaños", d: "PSOE 116, Vox 52, Frente Amplio 13, ERC 11, EH Bildu 7 y Junts 5. PP y Vox suman mayoría absoluta." },
+  { y: 2026, t: "Elecciones generales: el PP gana con 134 escaños", d: "PSOE 117, Vox 52, Frente Amplio 13, ERC 11, EH Bildu 7 y Junts 5. PP y Vox suman mayoría absoluta. El voto exterior (CERA) pasó un escaño de A Coruña del BNG al PSOE." },
 ];
 
 // ---------- Articles de la Constitució ----------

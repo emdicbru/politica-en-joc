@@ -148,7 +148,7 @@ const AP_CHAPTERS = [
           "Ha d'autoritzar l'aplicació de l'article 155.",
         ] } },
       { t: "h", h: "El Congrés que es renova" },
-      { t: "p", h: "Així va quedar el Congrés el 23 de juliol del 2023. Cap partit no tenia la [[majoria absoluta]], per això calia pactar. El 29 de novembre de 2026 es van tornar a repartir els 350 escons: el PP en va treure 134, el PSOE 116 i Vox 52. Comença la legislatura XVI." },
+      { t: "p", h: "Així va quedar el Congrés el 23 de juliol del 2023. Cap partit no tenia la [[majoria absoluta]], per això calia pactar. El 29 de novembre de 2026 es van tornar a repartir els 350 escons: el PP en va treure 134, el PSOE 117 i Vox 52. Comença la legislatura XVI." },
       { t: "widget", w: "hemicycle" },
     ],
     quiz: [

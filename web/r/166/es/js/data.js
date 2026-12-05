@@ -131,8 +131,8 @@ const QUESTIONS = [
 
   // --- Eleccions del 2026 ---
   { cat: "29n", q: "¿Qué partido ganó las elecciones generales del 29 de noviembre de 2026?",
-    opts: ["El PP, con 134 escaños", "El PSOE, con 116 escaños", "El PP, con 176 escaños", "Vox, con 52 escaños"],
-    exp: "El PP obtuvo 134 escaños; el PSOE, 116, y Vox, 52. PP y Vox suman 186, por encima de la mayoría absoluta (176)." },
+    opts: ["El PP, con 134 escaños", "El PSOE, con 117 escaños", "El PP, con 176 escaños", "Vox, con 52 escaños"],
+    exp: "El PP obtuvo 134 escaños; el PSOE, 117, y Vox, 52 (tras sumar el voto exterior). PP y Vox suman 186, por encima de la mayoría absoluta (176)." },
   { cat: "29n", q: "¿Cuántos escaños obtuvo Vox en las elecciones generales de 2026?",
     opts: ["52", "33", "64", "24"], exp: "Pasó de 33 escaños (2023) a 52." },
   { cat: "29n", q: "¿Qué Real decreto convocó las elecciones generales del 29 de noviembre de 2026?",
@@ -348,10 +348,10 @@ const FITXES = [
     "Tienes derecho a una dieta y a una reducción de 5 horas de la jornada laboral al día siguiente.",
   ]},
   { tag: "Archivo", title: "Las elecciones de 2026 en cifras", items: [
-    "<strong>Resultado:</strong> PP 134, PSOE 116, Vox 52, Frente Amplio 13, ERC 11, EH Bildu 7, Junts 5, Adelante Andalucía 4, BNG 3, PNV 3 y CC 2.",
+    "<strong>Resultado:</strong> PP 134, PSOE 117, Vox 52, Frente Amplio 13, ERC 11, EH Bildu 7, Junts 5, Adelante Andalucía 4, PNV 3, BNG 2 y CC 2 (escrutinio con el voto exterior).",
     "<strong>38.728.356</strong> electors, <strong>2.769.645</strong> de ellos residentes en el extranjero.",
     "<strong>1.615.127</strong> personas residentes en España podían votar por primera vez en unas generales.",
-    "Escrutinio provisional del 29 de noviembre de 2026.",
+    "Escrutinio general, con el voto exterior (CERA): un escaño de A Coruña pasó del BNG al PSOE.",
   ]},
 ];
 

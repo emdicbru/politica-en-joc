@@ -148,7 +148,7 @@ const AP_CHAPTERS = [
           "Debe autorizar la aplicación del artículo 155.",
         ] } },
       { t: "h", h: "El Congreso que se renueva" },
-      { t: "p", h: "Así quedó el Congreso el 23 de julio de 2023. Ningún partido tenía la [[mayoría absoluta]], por eso había que pactar. El 29 de noviembre de 2026 se volvieron a repartir los 350 escaños: el PP obtuvo 134, el PSOE 116 y Vox 52. Empieza la legislatura XVI." },
+      { t: "p", h: "Así quedó el Congreso el 23 de julio de 2023. Ningún partido tenía la [[mayoría absoluta]], por eso había que pactar. El 29 de noviembre de 2026 se volvieron a repartir los 350 escaños: el PP obtuvo 134, el PSOE 117 y Vox 52. Empieza la legislatura XVI." },
       { t: "widget", w: "hemicycle" },
     ],
     quiz: [

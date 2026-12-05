@@ -5,6 +5,7 @@
 
 const DAILY_CAT_FROM = "2026-12-03";
 const CAT_PER_DIA = 4;
+const CAT_WD_V = 2; // puja-ho quan es regeneri js/categories-wd.js
 // Quin repte toca un dia: "cat" (categories) o "classic" (les 10 proves de sempre)
 function dailyFormat(key = todayKey()) {
   if (typeof featPreview === "function" && featPreview("diaricat")) return "cat";
@@ -191,6 +192,10 @@ const CatRepte = (() => {
   }
   const CAPAUT = ["Barcelona|Madrid|Sevilla|València", "Santiago de Compostel·la/Santiago|Vitòria/Gasteiz/Vitòria-Gasteiz|Palma|Saragossa/Zaragoza|Toledo", "Oviedo|Santander|Pamplona/Iruña|Valladolid|Múrcia|Logronyo/Logroño", "Mèrida/Mérida|Las Palmas de Gran Canària/Las Palmas|Santa Cruz de Tenerife", "Ceuta|Melilla"];
 
+  const UNIO = {
+    politicesp: ["presgov", "presgen", "ministre", "conseller", "diputat", "senador", "parlcat", "eurodip", "alcmad", "prescongres", "presparlcat", "lehendakari", "andalusia", "galicia", "pval", "cmadrid", "pbalears", "parago", "pnavarra"],
+    partit: ["partitesp"],
+  };
   const cache = {};
   function respostes(id) {
     if (cache[id]) return cache[id];
@@ -207,6 +212,8 @@ const CatRepte = (() => {
     for (const t of fonts) t.forEach((niv, i) => niv.split("|").forEach((x) => { if (x.trim()) afegeix(x.split("/"), i + 1); }));
     const w = typeof CAT_WD !== "undefined" && CAT_WD[id];
     if (w) { const fet = rs.length > 0; for (const e of w) afegeix(e.slice(1).split("/"), fet ? Math.max(3, +e[0]) : +e[0]); }
+    // Algunes categories també accepten les respostes d'altres (un diputat també és un polític)
+    if (typeof CAT_WD !== "undefined") for (const o of UNIO[id] || []) for (const e of CAT_WD[o] || []) afegeix(e.slice(1).split("/"), Math.max(3, +e[0]));
     return (cache[id] = { rs, ix });
   }
   const nResp = (id) => respostes(id).rs.length;
@@ -222,6 +229,12 @@ const CatRepte = (() => {
       const r = ix.get(sub); if (r) { best = r; bl = sub.length; }
     }
     if (best) return best;
+    // La resposta és un tros sencer d'una de les nostres («successions» → «impost de successions», «Jordi Turull» →
+    // «Jordi Turull i Negre»). Si n'hi ha diverses, només si és prou concreta, i es tria la més coneguda.
+    if (vs[0].length >= 3) {
+      const tros = ` ${vs[0]} `, c = rs.filter((r) => r.claus.some((k) => ` ${k} `.includes(tros)));
+      if (c.length && (c.length <= 3 || vs[0].includes(" "))) return c.reduce((a, b) => (b.nivell < a.nivell ? b : a));
+    }
     if (vs[0].length >= 5) { const c = rs.filter((r) => r.claus.some((k) => k.startsWith(vs[0] + " "))); if (c.length === 1) return c[0]; }
     let bd = 9;
     for (const v of vs) for (const r of rs) for (const c of r.claus) { const d = lev(v, c); if (d <= marge(c.length) && d < bd) { bd = d; best = r; } }
@@ -230,7 +243,23 @@ const CatRepte = (() => {
 
   // ---------- Les categories de cada dia ----------
   // Es recorren totes en un ordre fix abans de repetir-ne cap. La 2a i la 3a partida del dia en tenen d'altres.
-  const disponibles = () => CATS.filter((c) => nResp(c.id) >= 6);
+  // La llista de categories en joc és fixa (no depèn de quantes respostes té cadascuna), perquè les dades grans de
+  // Wikidata es carreguen només quan es juga i perquè ampliar respostes no canviï les categories de cap dia.
+  const FORA = ["ministre", "russia"];
+  const disponibles = () => CATS.filter((c) => !FORA.includes(c.id));
+  // categories-wd.js pesa força: només es baixa quan algú juga
+  let carregant = null;
+  function carregaDades() {
+    if (typeof CAT_WD !== "undefined") return Promise.resolve();
+    if (!carregant) carregant = new Promise((ok) => {
+      const sc = document.createElement("script");
+      sc.src = new URL("js/categories-wd.js?v=" + CAT_WD_V, window.PEJ_CDN || document.baseURI).href;
+      sc.onload = () => { for (const k in cache) delete cache[k]; ok(); };
+      sc.onerror = () => { carregant = null; ok(); };
+      document.head.appendChild(sc);
+    });
+    return carregant;
+  }
   function delDia(key, attempt = 1) {
     const llista = disponibles().sort((a, b) => (a.id < b.id ? -1 : 1));
     const ordre = shuffle(llista, seededRng(hashString("cat-ordre")));
@@ -247,108 +276,159 @@ const CatRepte = (() => {
   }
 
   // ---------- La partida (dins del repte diari, reptes.js) ----------
+  // El món (js/nit/campanya.js): el globus de la campanya puja més com més rara és la resposta.
+  const METRES = [0, 150, 350, 600, 900, 1300];
+  const ETIQ = ["Sin respuesta", "Típica", "Previsible", "Curiosa", "Rara", "Rarísima"];
+  const COL = ["#55505f", "#b07a50", "#8f98a3", "#2a8fc7", "#7a3fd0", "#c99a00"];
+  const fm = (n) => Math.round(n).toLocaleString("es-ES").replace(/\s/g, ".");
   function start(ctx, key, attempt, preview) {
     const cats = delDia(key, attempt), N = cats.length;
-    let i = 0, ended = false, t0 = 0, paused = 0, pauseAt = 0, bonus = 0, penal = 0, rares = 0, tCat = 0;
+    let i = 0, ended = false, t0 = 0, paused = 0, pauseAt = 0, bonus = 0, penal = 0, rares = 0, tCat = 0, metres = 0;
     const fets = [], recap = [];
-    // Escena 3D (js/nit/cat3d.js): l'hemicicle i l'urna. Si no es pot, el repte es juga igual.
-    const ESC = [0, 14, 32, 52, 76, 100];
-    let s3d = null, escons = 0;
-    const escena = h(`<div class="cat3d"><div class="cat3d-hud"><b>0</b> escaños <small>Mayoría absoluta: 176</small></div></div>`);
-    const pintaEscons = (n) => { escons = n; const b = $(".cat3d-hud b", escena); if (b) b.textContent = n; escena.classList.toggle("majoria", n >= 176); };
-    import(new URL("js/nit/cat3d.js?v=1", window.PEJ_CDN || document.baseURI).href)
-      .then((m) => { if (m.can3d() && !ended && ctx.alive()) { s3d = m.mount(escena); escena.classList.add("on"); } })
-      .catch(() => {});
     const elapsed = () => (pauseAt || performance.now()) - t0 - paused + penal - bonus;
-    ctx.hud([["q", "Categoría", `1/${N}`], ["t", "Tiempo", "0,0"], ["e", "Raras", "0"]]);
-    ctx.countIn(() => {
+    // L'escenari ocupa tota la pantalla, darrere de la partida
+    document.body.classList.add("cw-on");
+    const mon = h(`<div class="cw-mon" aria-hidden="true">
+      <div class="cw-alt"><span>La plaza del pueblo</span><em>Mayoría absoluta a 4.800 m</em></div>
+      <div class="cw-avis"></div>
+    </div>`);
+    document.body.appendChild(mon);
+    let g3 = null;
+    const avis = (k, b, s) => { const el = $(".cw-avis", mon); el.innerHTML = `<small>${esc(k)}</small><b>${esc(b)}</b>${s ? `<span>${esc(s)}</span>` : ""}`; el.classList.remove("on"); void el.offsetWidth; el.classList.add("on"); };
+    import(new URL("js/nit/campanya.js?v=1", window.PEJ_CDN || document.baseURI).href).then((m) => {
+      if (ended && !preview) return;
+      g3 = m.mount(mon, {
+        onCapa: (nom, k) => { if (k) { avis("Nueva altura", nom); Sfx.play("ok"); } },
+        onTroballa: (T) => avis("Hallazgo", T.nom, T.txt),
+        onFrame: (alt, capa) => { ctx.setHud("e", `${fm(alt)} m`); const s = $(".cw-alt span", mon); if (s) s.textContent = m.CAPES[capa].nom; const e = $(".cw-alt em", mon); if (e) e.textContent = alt >= m.ALT_MAJORIA ? "¡Mayoría absoluta!" : `Mayoría absoluta a ${fm(m.ALT_MAJORIA)} m`; },
+      });
+    }).catch(() => {});
+    const neteja = () => { document.body.classList.remove("cw-on"); if (g3) g3.destroy(); mon.remove(); };
+    const vigila = setInterval(() => { if (!ctx.alive()) { clearInterval(vigila); neteja(); } }, 1000);
+
+    ctx.hud([["q", "Categoría", `1/${N}`], ["t", "Tiempo", "0,0"], ["e", "Altitud", "0 m"]]);
+    // El primer cop, una explicació curta abans de començar (mentre es baixen les respostes)
+    const dades = carregaDades();
+    const comença = () => dades.then(() => { if (ctx.alive()) ctx.countIn(arrenca); });
+    if (store.get("pej-cat-intro", false)) comença();
+    else {
+      ctx.body.innerHTML = "";
+      const card = h(`<div class="cw-card cw-intro">
+        <div class="cw-cap"><span>Cómo se juega</span><span>4 categorías</span></div>
+        <p class="cw-q">Di respuestas que no diría nadie</p>
+        <ol class="cw-passos">
+          <li><b>Escribe una respuesta</b> para cada categoría. Vale cualquier respuesta correcta, aunque no la digas exacta.</li>
+          <li><b>Cuanto más rara, más arriba.</b> Una respuesta poco dicha hace subir el globo de la campaña y resta tiempo al cronómetro.</li>
+          <li><b>Si no sabes ninguna,</b> pasa con «No lo sé», pero suma 30 segundos.</li>
+          <li><b>Gana quien acaba antes</b>, con el tiempo ya descontado. El objetivo: llegar a la mayoría absoluta, a 4.800 m.</li>
+        </ol>
+        <button class="cw-bt gran" type="button">Vamos</button>
+      </div>`);
+      ctx.body.appendChild(card);
+      $(".cw-bt", card).addEventListener("click", () => { store.set("pej-cat-intro", true); Sfx.play("pick"); card.remove(); comença(); });
+    }
+    function arrenca() {
       t0 = performance.now();
       ctx.every(100, () => {
         if (ended) return;
         const t = fmtTime(Math.max(0, elapsed()));
         ctx.setHud("t", t);
-        const big = $(".daily-clock", ctx.body);
+        const big = $(".cw-rellotge", ctx.body);
         if (big) big.textContent = t;
       });
       pregunta();
-    });
-    const punts = () => `<div class="cat-dots">${cats.map((_, k) => `<i class="${k < fets.length ? "n" + fets[k].nivell : k === i ? "on" : ""}">${k < fets.length ? NIV[fets[k].nivell].e : k + 1}</i>`).join("")}</div>`;
+    }
+    const tram = () => `<div class="cw-tram">${cats.map((_, k) => `<i style="${k < fets.length ? `background:${COL[fets[k].nivell]}` : ""}" class="${k === i && k >= fets.length ? "ahora" : ""}"></i>`).join("")}</div>`;
 
     function pregunta() {
       if (pauseAt) { paused += performance.now() - pauseAt; pauseAt = 0; }
-      if (i >= N) return end();
+      if (i >= N) return cimera();
       const c = cats[i], intents = [];
       tCat = performance.now();
       ctx.setHud("q", `${i + 1}/${N}`);
       ctx.body.innerHTML = "";
-      const card = h(`<div class="card qcard daily-card cat-card">
-        ${punts()}
-        <div class="q-head"><div class="q-label">Categoría ${i + 1} de ${N}</div><span class="daily-clock">${fmtTime(Math.max(0, elapsed()))}</span></div>
-        <div class="q-text">${esc(c.q)}</div>
-        <p class="dmec-hint">Vale cualquier respuesta correcta. Si es rara, solo cuenta una parte del tiempo que has tardado.</p>
-        <form class="cat-form" autocomplete="off"><input class="cat-in" type="text" placeholder="Escribe tu respuesta" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="send" aria-label="Tu respuesta"><button class="btn primary" type="submit">Responde</button></form>
-        <div class="cat-intents" aria-live="polite"></div>
-        <button class="btn ghost cat-passa" type="button">No lo sé (+30 s)</button>
-      </div>`);
-      ctx.body.appendChild(escena);
+      const card = h(`<section class="cw-card">
+        ${tram()}
+        <header class="cw-cap"><span>Categoría ${i + 1} de ${N}</span><span class="cw-rellotge">${fmtTime(Math.max(0, elapsed()))}</span></header>
+        <h2 class="cw-q">${esc(c.q)}</h2>
+        <form class="cw-form" autocomplete="off"><input class="cw-in" type="text" placeholder="Escribe tu respuesta" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="send" aria-label="Tu respuesta"><button class="cw-bt" type="submit">Responde</button></form>
+        <p class="cw-pista">Cuanto más rara la respuesta, más sube el globo y menos tiempo cuenta.</p>
+        <p class="cw-intents" aria-live="polite"></p>
+        <button class="cw-passa" type="button">No lo sé (+30 s)</button>
+      </section>`);
       ctx.body.appendChild(card);
-      const inp = $(".cat-in", card);
+      const inp = $(".cw-in", card);
       setTimeout(() => inp.focus({ preventScroll: true }), 50);
-      $(".cat-form", card).addEventListener("submit", (e) => {
+      $(".cw-form", card).addEventListener("submit", (e) => {
         e.preventDefault();
         const text = inp.value.trim(); inp.value = "";
         if (!text || ended) return;
         const r = busca(c.id, text);
-        if (r) return resol(c, card, r, intents);
+        if (r) return resol(c, card, r);
         intents.push(text);
         Sfx.play("ko");
-        $(".cat-intents", card).innerHTML = intents.map((t) => `<span>${esc(t)}</span>`).join("") + `<p>No la tenemos en la lista. ¡Prueba otra!</p>`;
+        $(".cw-intents", card).innerHTML = `<span>No la tenemos:</span> ${intents.map((t) => `<s>${esc(t)}</s>`).join(" / ")}. Prueba otra.`;
         inp.classList.remove("shake"); void inp.offsetWidth; inp.classList.add("shake");
       });
-      $(".cat-passa", card).addEventListener("click", () => resol(c, card, null, intents));
+      $(".cw-passa", card).addEventListener("click", () => resol(c, card, null));
     }
 
-    function resol(c, card, r, intents) {
+    function resol(c, card, r) {
       if (ended || !ctx.alive()) return;
       pauseAt = performance.now();
       const n = r ? r.nivell : 0;
       const estalvi = r ? Math.round((pauseAt - tCat) * (1 - NIV[n].f)) : 0;
       if (r) { bonus += estalvi; if (n >= 4) rares++; Sfx.play("ok"); } else { penal += RENDICIO; Sfx.play("ko"); }
-      const seg = (x) => (x / 1000).toLocaleString("es-ES", { maximumFractionDigits: 1 });
-      ctx.setHud("e", rares);
       fets.push({ nivell: n, resposta: r ? r.nom : null });
-      const nous = escons + ESC[n];
-      if (s3d) s3d.vot(n, (e) => pintaEscons(e)); else pintaEscons(Math.min(350, nous));
+      metres += METRES[n];
+      const seg = (x) => (x / 1000).toLocaleString("es-ES", { maximumFractionDigits: 1 });
       const { rs } = respostes(c.id);
       const topics = rs.filter((x) => x.nivell === 1).slice(0, 4).map((x) => x.nom);
       const rarissimes = shuffle(rs.filter((x) => x.nivell === 5 && (!r || x.nom !== r.nom)), Math.random).slice(0, 3).map((x) => x.nom);
-      recap.push({ q: c.q, a: r ? `${r.nom} (${NIV[n].nom.toLowerCase()})` : "Sin respuesta", note: `Lo dice mucha gente: ${topics.join(", ")}.${rarissimes.length ? ` Raras: ${rarissimes.join(", ")}.` : ""}` });
-      card.innerHTML = `${punts()}
-        <div class="q-head"><div class="q-label">Categoría ${i + 1} de ${N}</div><span class="daily-clock">${fmtTime(Math.max(0, elapsed()))}</span></div>
-        <div class="q-text">${esc(c.q)}</div>
-        <div class="cat-ver n${n}">
-          <span class="cat-e">${NIV[n].e}</span>
-          <div><small>${r ? NIV[n].nom : "Sin respuesta"}</small><b>${r ? esc(r.nom) : "No lo sabías"}</b>${r ? `<em>Lo diría ${QUANTS[n]} (estimación)</em>` : ""}</div>
-          <strong>${r ? (estalvi ? `−${seg(estalvi)} s` : "✓") : "+30 s"}</strong>
+      recap.push({ q: c.q, a: r ? `${r.nom} (${ETIQ[n].toLowerCase()})` : "Sin respuesta", note: `Lo dice mucha gente: ${topics.join(", ")}.${rarissimes.length ? ` Raras: ${rarissimes.join(", ")}.` : ""}` });
+      card.innerHTML = `${tram()}
+        <header class="cw-cap"><span>Categoría ${i + 1} de ${N}</span><span class="cw-rellotge">${fmtTime(Math.max(0, elapsed()))}</span></header>
+        <p class="cw-q petita">${esc(c.q)}</p>
+        <div class="cw-ver" style="--c:${COL[n]}">
+          <div class="cw-ver-et">${esc(ETIQ[n])}${r ? ` · lo diría ${QUANTS[n]}` : ""}</div>
+          <div class="cw-ver-r">${r ? esc(r.nom) : "No lo sabías"}</div>
+          <div class="cw-ver-n"><span><b>+${fm(METRES[n])}</b> m de altitud</span><span><b>${r ? (estalvi ? `−${seg(estalvi)}` : "0") : "+30"}</b> s</span></div>
         </div>
-        <p class="cat-info"><b>Lo que dice todo el mundo:</b> ${topics.map(esc).join(", ")}${rarissimes.length ? `<br><b>Casi nadie dice:</b> ${rarissimes.map(esc).join(", ")}` : ""}</p>
-        <button class="btn primary cat-seg" type="button">${i + 1 < N ? "Siguiente categoría" : "Termina"}</button>`;
-      if (r) floatPoints(card, estalvi ? `−${seg(estalvi)} s` : "✓"); else floatPoints(card, "+30 s", true);
-      const bt = $(".cat-seg", card);
-      bt.focus({ preventScroll: true });
+        <dl class="cw-info"><dt>Lo que dice todo el mundo</dt><dd>${topics.map(esc).join(", ")}</dd>${rarissimes.length ? `<dt>Casi nadie dice</dt><dd>${rarissimes.map(esc).join(", ")}</dd>` : ""}</dl>
+        <button class="cw-bt gran cw-seg" type="button" disabled>${r ? "El globo sube…" : "…"}</button>`;
+      const bt = $(".cw-seg", card);
+      const llest = () => { if (!bt.isConnected) return; bt.disabled = false; bt.textContent = i + 1 < N ? "Siguiente categoría" : "Mira hasta dónde has llegado"; bt.focus({ preventScroll: true }); };
+      if (g3) g3.puja(METRES[n], n, llest); else setTimeout(llest, 400);
       bt.addEventListener("click", () => { i++; pregunta(); });
     }
+
+    // Abans del resultat: la càmera s'allunya i es veu tot el viatge
+    function cimera() {
+      pauseAt = pauseAt || performance.now();
+      if (g3) g3.final();
+      const arriba = metres >= 4800;
+      ctx.body.innerHTML = "";
+      ctx.body.appendChild(h(`<section class="cw-card cw-fi">
+        <header class="cw-cap"><span>${arriba ? "Mayoría absoluta" : "Final del viaje"}</span><span>${fets.filter((f) => f.nivell >= 4).length} raras</span></header>
+        <div class="cw-fi-n">${fm(metres)}<small> m</small></div>
+        <p class="cw-fi-t">${arriba ? "¡Has llegado a la mayoría absoluta!" : `Hasta ${esc(nomCapa(metres))}`}</p>
+        <div class="cw-tram gran">${fets.map((f) => `<i style="background:${COL[f.nivell]}" title="${esc(ETIQ[f.nivell])}"></i>`).join("")}</div>
+        <button class="cw-bt gran" type="button">Ver el resultado</button>
+      </section>`));
+      $(".cw-fi .cw-bt", ctx.body).addEventListener("click", end);
+    }
+    const nomCapa = (m) => [[0, "la plaza del pueblo"], [200, "los tejados"], [900, "las nubes de propaganda"], [1800, "el cielo de las encuestas"], [2800, "la tormenta del debate"], [3800, "la estratosfera del escrutinio"], [4800, "la mayoría absoluta"]].filter(([d]) => m >= d).pop()[1];
 
     function end() {
       if (ended) return;
       ended = true;
+      clearInterval(vigila); neteja();
       const ms = Math.max(3000, Math.round(elapsed()));
       const hits = fets.filter((f) => f.nivell > 0).length, errors = N - hits;
       const grid = fets.map((f) => NIV[f.nivell].e).join("");
-      const totEscons = Math.min(350, fets.reduce((a, f) => a + ESC[f.nivell], 0));
-      const unit = `${hits}/${N} categorías · ${totEscons} escaños${totEscons >= 176 ? " (¡mayoría absoluta!)" : ""}`;
-      setTimeout(() => { if (s3d) { s3d.destroy(); s3d = null; } }, 0);
-      if (preview) return ctx.finish({ score: hits, noRecord: true, xp: 0, display: fmtTime(ms), ratio: hits / N, unit, verdict: "Vista previa del reto de categorías: esta partida no cuenta para nada.", extraHtml: `<div class="daily-share"><div class="share-grid">${grid}</div></div>`, recap });
+      const quadres = `<div class="cw-tram gran">${fets.map((f) => `<i style="background:${COL[f.nivell]}"></i>`).join("")}</div>`;
+      const unit = `${hits}/${N} categorías · ${fm(metres)} m de altitud${metres >= 4800 ? " (¡mayoría absoluta!)" : ""}`;
+      if (preview) return ctx.finish({ score: hits, noRecord: true, xp: 0, display: fmtTime(ms), ratio: hits / N, unit, verdict: "Vista previa del reto de categorías: esta partida no cuenta para nada.", extraHtml: `<div class="daily-share">${quadres}</div>`, recap });
       const d = Progress.data.daily;
       const prev = dailyResult(key), first = !prev;
       const counts = attempt <= DAILY_MAX, better = counts && (!prev || ms < prev.ms);
@@ -361,17 +441,17 @@ const CatRepte = (() => {
         xp = 40 + hits * 20 + rares * 15 + Math.max(0, 90 - Math.round(ms / 1000));
       } else xp = hits * 8;
       if (better) {
-        d.scores[key] = { ms, hits, errors, grid, n: attempt, tot: N };
+        d.scores[key] = { ms, hits, errors, grid, n: attempt, tot: N, m: metres };
         sub = window.Online?.submitDaily?.(key, { ms, hits, errors, n: attempt });
       }
       Progress.save();
       Progress.record("diari", hits, xp);
       ctx.finish({
         score: hits, noRecord: true, xp, display: fmtTime(ms), ratio: hits / N, unit,
-        verdict: !first ? dailyPracticeVerdict(attempt, better, prev) : rares >= 3 ? "¡Qué mente más rara! Compártelo y reta a tus amigos." : hits === N ? "¡Todas las categorías! Ahora prueba a decir respuestas más raras." : "¡Mañana, más! Cuanto más rara la respuesta, más tiempo te resta.",
+        verdict: !first ? dailyPracticeVerdict(attempt, better, prev) : metres >= 4800 ? "Mayoría absoluta. Compártelo y reta a tus amigos." : hits === N ? "¡Todas las categorías! Ahora prueba a decir respuestas más raras." : "¡Mañana, más! Cuanto más rara la respuesta, más arriba llegas.",
         extraHtml: `<div class="daily-share">
-            <div class="share-grid">${grid}</div>
-            ${first ? `<p class="daily-streak-res">🔥 <b>${d.streak} ${d.streak === 1 ? "día" : "días"} de racha</b>${saved ? " · el comodín 🧊 de esta semana la ha salvado" : ""}</p>` : ""}
+            ${quadres}
+            ${first ? `<p class="daily-streak-res"><b>${d.streak} ${d.streak === 1 ? "día" : "días"} de racha</b>${saved ? " · el comodín de esta semana la ha salvado" : ""}</p>` : ""}
             <div class="daily-share-btns"><button class="btn primary" data-share-img>Comparte la imagen</button><button class="btn" data-share-daily>Comparte el texto</button></div>
             <a class="btn ghost" href="#ranking">Ver el ranking</a>
           </div>

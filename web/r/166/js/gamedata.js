@@ -46,11 +46,11 @@ const CONGRESS = {
     label: "Congrés de les eleccions del 2026",
     parties: [
       { id: "bildu", name: "EH Bildu", seats: 7, color: "#0f9a83" },
-      { id: "bng", name: "BNG", seats: 3, color: "#7bb6e0" },
+      { id: "bng", name: "BNG", seats: 2, color: "#7bb6e0" },
       { id: "erc", name: "ERC", seats: 11, color: "#f59f24" },
       { id: "adelante", name: "Adelante Andalucía", seats: 4, color: "#3aa655" },
       { id: "fa", name: "Frente Amplio", seats: 13, color: "#e0306f" },
-      { id: "psoe", name: "PSOE", seats: 116, color: "#e3101f" },
+      { id: "psoe", name: "PSOE", seats: 117, color: "#e3101f" },
       { id: "pnv", name: "PNV", seats: 3, color: "#3f8f45" },
       { id: "junts", name: "Junts", seats: 5, color: "#20b8c8" },
       { id: "cc", name: "CC", seats: 2, color: "#f2d21b" },
@@ -171,7 +171,7 @@ const EVENTS = [
   { y: 2023, t: "Eleccions generals del 23-J", d: "El PP obté 137 escons i el PSOE 121. Sánchez és investit al novembre amb 179 vots." },
   { y: 2024, t: "S'aprova la llei d'amnistia", d: "El mateix any es reforma l'article 49 de la Constitució." },
   { y: 2026, t: "Es convoquen eleccions generals per al 29 de novembre", d: "El BOE del 6 d'octubre publica el Reial decret 806/2026." },
-  { y: 2026, t: "Eleccions generals: el PP guanya amb 134 escons", d: "PSOE 116, Vox 52, Frente Amplio 13, ERC 11, EH Bildu 7 i Junts 5. PP i Vox sumen majoria absoluta." },
+  { y: 2026, t: "Eleccions generals: el PP guanya amb 134 escons", d: "PSOE 117, Vox 52, Frente Amplio 13, ERC 11, EH Bildu 7 i Junts 5. PP i Vox sumen majoria absoluta. El vot de l’estranger (CERA) va passar un escó de la Corunya del BNG al PSOE." },
 ];
 
 // ---------- Articles de la Constitució ----------

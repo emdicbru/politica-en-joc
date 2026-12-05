@@ -3699,8 +3699,187 @@
      ]
     }
    ]
+  },
+  "2026-12-05": {
+   "v": 2,
+   "n": 10,
+   "model": "claude",
+   "questions": [
+    {
+     "k": "actualitat",
+     "t": "politica",
+     "q": "Per a quin mes ha convocat Podem una assemblea extraordinària després que Ione Belarra anunciés que deixa el lideratge?",
+     "a": [
+      "Març",
+      "Gener",
+      "Febrer",
+      "Juny"
+     ],
+     "exp": "Ione Belarra ha anunciat que deixarà la direcció de Podem i ha convocat una assemblea extraordinària al març per escollir-ne una de nova.",
+     "u": "https://elpais.com/espana/elecciones-generales/2026-12-04/belarra-anuncia-la-convocatoria-de-una-asamblea-extraordinaria-de-podemos-en-marzo-y-dejara-la-direccion.html",
+     "s": [
+      "El País",
+      "Europa Press",
+      "La Vanguardia"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "politica",
+     "q": "Qui presidirà la gestora que pilotarà el PSOE després de la sortida de Pedro Sánchez?",
+     "a": [
+      "Francina Armengol",
+      "Adriana Lastra",
+      "Jordi Hereu",
+      "Ángel Víctor Torró"
+     ],
+     "exp": "La gestora del PSOE estarà presidida per Francina Armengol; Ángel Víctor Torró la coordinarà.",
+     "u": "https://www.europapress.es/nacional/noticia-torro-coordinara-gestora-psoe-presidida-armengol-representantes-todas-federaciones-20261204112117.html",
+     "s": [
+      "Europa Press",
+      "VilaWeb"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "justicia",
+     "q": "Quin tribunal ha rebutjat tramitar la querella de Vox contra Sánchez i Bolaños pel cas de les «clavegueres»?",
+     "a": [
+      "El Tribunal Suprem",
+      "L'Audiència Nacional",
+      "El Tribunal Constitucional",
+      "El TSJ de Madrid"
+     ],
+     "exp": "El Tribunal Suprem ha rebutjat tramitar la querella de Vox contra Pedro Sánchez i Félix Bolaños arran de l'informe de la UCO.",
+     "u": "https://www.europapress.es/nacional/noticia-supremo-rechaza-querella-vox-contra-sanchez-bolanos-informe-uco-les-vincula-caso-leire-20261204135935.html",
+     "s": [
+      "Europa Press",
+      "20minutos",
+      "El Mundo"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "politica",
+     "q": "En quina localitat belga s'ha reunit Josep Rull amb Carles Puigdemont abans del seu retorn de l'exili?",
+     "a": [
+      "Waterloo",
+      "Lieja",
+      "Gant",
+      "Lovaina"
+     ],
+     "exp": "Josep Rull ha visitat Puigdemont a Waterloo en la que ha descrit com la seva «darrera reunió» abans del retorn.",
+     "u": "https://naciodigital.cat/politica/rull-visita-puigdemont-a-waterloo-en-la-seva-darrera-reunio-abans-del-retorn.html",
+     "s": [
+      "VilaWeb",
+      "NacióDigital",
+      "Ara"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "economia",
+     "q": "Quin instrument econòmic busquen pactar PP i Vox per a tota la legislatura, a més de formar govern?",
+     "a": [
+      "Tots els pressupostos",
+      "Una reforma fiscal",
+      "Un pacte de rendes",
+      "Un pla de pensions"
+     ],
+     "exp": "PP i Vox negocien un acord que inclogui aprovar els pressupostos de tota la legislatura, de quatre anys.",
+     "u": "https://www.lavanguardia.com/politica/20261204/11700765/pp-vox-negocian-acuerdo-aprobar-todos-presupuestos-legislatura.html",
+     "s": [
+      "La Vanguardia",
+      "El Debate"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "politica",
+     "q": "En quina ciutat ha convocat EH Bildu una trobada de forces d'esquerra a la qual assistiran Comuns i CUP?",
+     "a": [
+      "Gernika",
+      "Bilbao",
+      "Pamplona",
+      "Vitòria"
+     ],
+     "exp": "Otegi ha convocat la reunió a Gernika, a la qual han confirmat que assistiran els Comuns i la CUP.",
+     "u": "https://www.vilaweb.cat/noticies/la-cup-confirma-que-participara-en-la-trobada-convocada-per-eh-bildu-a-gernika/",
+     "s": [
+      "VilaWeb",
+      "El Mundo"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "historia",
+     "q": "Quin pintor va immortalitzar el bombardeig de Gernika en una de les obres més famoses del segle XX?",
+     "a": [
+      "Pablo Picasso",
+      "Salvador Dalí",
+      "Joan Miró",
+      "Francisco de Goya"
+     ],
+     "exp": "El Guernica és l'obra de Pablo Picasso, pintada el 1937 arran del bombardeig de la vila basca.",
+     "u": "https://www.vilaweb.cat/noticies/la-cup-confirma-que-participara-en-la-trobada-convocada-per-eh-bildu-a-gernika/",
+     "s": [
+      "VilaWeb",
+      "El Mundo"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "historia",
+     "q": "Quin general va ser derrotat a la batalla de Waterloo, localitat on s'ha reunit Rull amb Puigdemont?",
+     "a": [
+      "Napoleó Bonaparte",
+      "Duc de Wellington",
+      "Otto von Bismarck",
+      "Garibaldi"
+     ],
+     "exp": "Napoleó Bonaparte va ser derrotat a Waterloo (Bèlgica) per les tropes aliades el 1815.",
+     "u": "https://naciodigital.cat/politica/rull-visita-puigdemont-a-waterloo-en-la-seva-darrera-reunio-abans-del-retorn.html",
+     "s": [
+      "VilaWeb",
+      "NacióDigital"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "historia",
+     "q": "Quin sobrenom va rebre la Constitució espanyola de 1812, aprovada a Cadis?",
+     "a": [
+      "La Pepa",
+      "La Gloriosa",
+      "La Bonita",
+      "La Niña"
+     ],
+     "exp": "La Constitució de 1812 es coneix com «La Pepa» perquè es va proclamar el dia de Sant Josep.",
+     "u": "https://www.eldebate.com/espana/20261204/abascal-cambia-idea-no-ira-actos-constitucion-no-coincidir-sanchez_488861.html",
+     "s": [
+      "El Debate",
+      "20minutos"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "politica",
+     "q": "Com es diu la cambra baixa del Parlament francès, país de Marine Le Pen?",
+     "a": [
+      "Assemblea Nacional",
+      "Senat",
+      "Consell d'Estat",
+      "Convent Nacional"
+     ],
+     "exp": "L'Assemblea Nacional és la cambra baixa del Parlament de França.",
+     "u": "https://www.eldebate.com/internacional/20261204/santiago-abascal-marine-le-pen-intervendran-foro-anual-partido-giorgia-meloni_487966.html",
+     "s": [
+      "El Debate"
+     ]
+    }
+   ]
   }
  },
  "about": "Test d'actualitat del dia (secció Inici i Rànquing). El genera cada matí tools/update-test.js amb la IA de Cloudflare i una verificació. La primera resposta de 'a' és la correcta (l'app les barreja). 'k': actualitat o cultura.",
- "updated": 1796360673500
+ "updated": 1796447072515
 }

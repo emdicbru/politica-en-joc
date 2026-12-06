@@ -1,180 +1,5 @@
 {
  "days": {
-  "2026-11-14": {
-   "v": 2,
-   "n": 10,
-   "model": "claude",
-   "questions": [
-    {
-     "k": "actualitat",
-     "t": "campanya",
-     "q": "Quina periodista moderarà el cara a cara entre Sánchez i Feijóo del 19 de novembre?",
-     "a": [
-      "María Casado",
-      "Ana Pastor",
-      "Silvia Intxaurrondo",
-      "Cristina Pardo"
-     ],
-     "exp": "El cara a cara es farà el dijous 19 de novembre, organitzat per l'Acadèmia de la Televisió i moderat per María Casado.",
-     "u": "https://www.lavanguardia.com/politica/20261113/11683641/cara-cara-sanchez-feijoo-sera-jueves-moderado-maria-casado.html",
-     "s": [
-      "La Vanguardia",
-      "20minutos"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "economia",
-     "q": "Quin producte agrari ha decidit retirar del mercat un 12% de la producció el Govern per evitar un excés d'oferta?",
-     "a": [
-      "Oli d'oliva",
-      "Vi",
-      "Arròs",
-      "Taronja"
-     ],
-     "exp": "El Govern aplica la retirada del 12% de l'oli d'oliva, prevista per la normativa europea quan hi ha sobreproducció, segons el ministre Planas.",
-     "u": "https://www.abc.es/espana/castilla-la-mancha/toledo/pueblos/planas-acusa-pp-vox-pura-ignorancia-rechazar-20261113154637-nt.html",
-     "s": [
-      "ABC",
-      "Ministeri d'Agricultura"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "politica",
-     "q": "Quines dues empreses públiques ferroviàries ha renovat de presidència el Govern espanyol?",
-     "a": [
-      "Renfe i Adif",
-      "Renfe i Ouigo",
-      "Adif i FGC",
-      "Rodalies i Iryo"
-     ],
-     "exp": "El Govern ha cessat els presidents de Renfe i Adif i els ha substituït per dos perfils tècnics.",
-     "u": "https://www.ara.cat/societat/mobilitat/sacsejada-renfe-adif-govern-espanyol-canvia-presidents_1_5909425.html",
-     "s": [
-      "Ara",
-      "La Vanguardia"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "campanya",
-     "q": "En quina cadena s'ha emès el primer debat electoral a quatre de la campanya del 29-N?",
-     "a": [
-      "La Sexta",
-      "TV3",
-      "Telecinco",
-      "La 1"
-     ],
-     "exp": "El primer debat de la campanya, amb representants del PSOE, PP, Vox i Frente Amplio, es va emetre a La Sexta.",
-     "u": "https://www.20minutos.es/nacional/horario-primer-debate-electoral-cuatro-las-elecciones-generales-29n-donde-ver-online-por-tv-directo_7060679_0.html",
-     "s": [
-      "20minutos",
-      "ABC"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "campanya",
-     "q": "En quina plaça de Madrid ha fet Vox el primer gran acte de la campanya del 29-N?",
-     "a": [
-      "Plaça de Colón",
-      "Plaça de Cibeles",
-      "Plaça de Callao",
-      "Plaça de Espanya"
-     ],
-     "exp": "Santiago Abascal va obrir la campanya de Vox amb un acte a la plaça de Colón de Madrid.",
-     "u": "https://www.ara.cat/politica/entrada-santiago-abascal-placa-colon-madrid-gran-acte-campanya_8_5909989.html",
-     "s": [
-      "Ara",
-      "Vozpópuli"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "campanya",
-     "q": "Quin percentatge de participació ha demanat Pedro Sánchez per al 29-N?",
-     "a": [
-      "75%",
-      "60%",
-      "65%",
-      "85%"
-     ],
-     "exp": "Sánchez ha demanat una participació del 75% per al 29-N, en l'arrencada de la campanya.",
-     "u": "https://www.20minutos.es/nacional/sanchez-pide-participacion-mayoria-progresista-mofa-feijoo-jordi-wild_7060966_0.html",
-     "s": [
-      "20minutos",
-      "El País"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "geografia",
-     "q": "Quina província és la principal productora d'oli d'oliva d'Espanya?",
-     "a": [
-      "Jaén",
-      "Lleida",
-      "Badajoz",
-      "Tarragona"
-     ],
-     "exp": "Jaén és, amb diferència, la principal província productora d'oli d'oliva d'Espanya.",
-     "u": "https://www.abc.es/espana/castilla-la-mancha/toledo/pueblos/planas-acusa-pp-vox-pura-ignorancia-rechazar-20261113154637-nt.html",
-     "s": [
-      "ABC"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "historia",
-     "q": "Quin va ser el primer ferrocarril de la península Ibèrica, inaugurat el 1848?",
-     "a": [
-      "Barcelona–Mataró",
-      "Madrid–Aranjuez",
-      "València–Xàtiva",
-      "Sevilla–Còrdova"
-     ],
-     "exp": "La línia Barcelona–Mataró, de 1848, va ser el primer tren de passatgers de la península Ibèrica.",
-     "u": "https://www.ara.cat/societat/mobilitat/sacsejada-renfe-adif-govern-espanyol-canvia-presidents_1_5909425.html",
-     "s": [
-      "Ara"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "politica",
-     "q": "Quina empresa pública gestiona a Espanya el vot per correu?",
-     "a": [
-      "Correos",
-      "Renfe",
-      "Aena",
-      "Telefónica"
-     ],
-     "exp": "El vot per correu es tramita a través de Correos, l'operador postal públic.",
-     "u": "https://www.vilaweb.cat/noticies/eleccions-espanyoles-29-novembre-vot-correu-terminis/",
-     "s": [
-      "VilaWeb",
-      "El Debate"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "geografia",
-     "q": "Cartagena, on Aznar ha obert la campanya, pertany a quina comunitat autònoma?",
-     "a": [
-      "Regió de Múrcia",
-      "Andalusia",
-      "País Valencià",
-      "Aragó"
-     ],
-     "exp": "Cartagena és un dels principals ports de la Regió de Múrcia, al Mediterrani.",
-     "u": "https://www.elmundo.es/murcia/2026/11/13/6af7082efc6c836b0f8b459e.html",
-     "s": [
-      "El Mundo",
-      "El Debate"
-     ]
-    }
-   ]
-  },
   "2026-11-15": {
    "v": 2,
    "n": 10,
@@ -3878,8 +3703,167 @@
      ]
     }
    ]
+  },
+  "2026-12-06": {
+   "v": 2,
+   "n": 10,
+   "model": "claude",
+   "questions": [
+    {
+     "k": "actualitat",
+     "t": "campanya",
+     "q": "Quin partit va perdre un escó a la Corunya després d'escrutar el vot dels residents a l'estranger?",
+     "a": [
+      "BNG",
+      "PP",
+      "Vox",
+      "Sumar"
+     ],
+     "exp": "El vot CERA va donar al PSdeG el vuitè diputat per A Coruña, escó que va perdre el BNG.",
+     "u": "https://www.infolibre.es/politica/psdeg-arrebata-bng-ultimo-escano-provincia-coruna_1_2242147.html",
+     "s": [
+      "infoLibre",
+      "El Mundo",
+      "ABC"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "politica",
+     "q": "En quin territori ha admès la Junta Electoral de Zona una reclamació del PP per anomalies el 29-N?",
+     "a": [
+      "Melilla",
+      "Ceuta",
+      "Almeria",
+      "Alacant"
+     ],
+     "exp": "La Junta Electoral de Zona de Melilla ha admès la protesta del PP per anomalies durant el procés electoral.",
+     "u": "https://www.abc.es/espana/junta-electoral-zona-melilla-admite-protesta-pp-20261205194115-nt.html",
+     "s": [
+      "ABC",
+      "El Debate"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "politica",
+     "q": "A quin diari belga ha concedit Puigdemont una entrevista abans del seu retorn de l'exili?",
+     "a": [
+      "Le Soir",
+      "La Libre Belgique",
+      "De Standaard",
+      "Le Monde"
+     ],
+     "exp": "Puigdemont va declarar a Le Soir que la seva victòria és no haver estat empresonat per la justícia espanyola.",
+     "u": "https://www.ara.cat/politica/proces/puigdemont-le-soir-meva-victoria-no-empresonat-justicia-espanyola_25_5934815.html",
+     "s": [
+      "Ara",
+      "VilaWeb"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "politica",
+     "q": "Quin termini s'ha donat el PSOE per fixar la data del relleu de Pedro Sánchez?",
+     "a": [
+      "Dues setmanes",
+      "Una setmana",
+      "Un mes",
+      "Tres mesos"
+     ],
+     "exp": "Després del Comitè Federal, el PSOE es dona dues setmanes per fixar la data del relleu de Sánchez.",
+     "u": "https://www.abc.es/espana/psoe-dos-semanas-fijar-fecha-relevo-sanchez-20261205155520-nt.html",
+     "s": [
+      "ABC",
+      "20minutos"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "politica",
+     "q": "Què ha reclamat el PP al Govern en funcions en el primer contacte per al traspàs de poders?",
+     "a": [
+      "Neutralitat institucional",
+      "Un pacte de pressupostos",
+      "Eleccions anticipades",
+      "Un canvi de ministres"
+     ],
+     "exp": "L'equip de Feijóo ha demanat neutralitat i informació detallada al Govern en funcions durant el traspàs de poders.",
+     "u": "https://www.vilaweb.cat/noticies/pp-reclama-neutralitat-institucional-govern-funcions-traspas-poders/",
+     "s": [
+      "VilaWeb",
+      "20minutos",
+      "La Vanguardia"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "parlament",
+     "q": "A quins actes al Congrés ha decidit Abascal no assistir per no coincidir amb Pedro Sánchez?",
+     "a": [
+      "Als del Dia de la Constitució",
+      "Als de la Festa Nacional",
+      "A la jura de nous diputats",
+      "Al ple de pressupostos"
+     ],
+     "exp": "Santiago Abascal no anirà als actes del Dia de la Constitució al Congrés per no coincidir amb Sánchez.",
+     "u": "https://www.eldebate.com/espana/20261204/abascal-cambia-idea-no-ira-actos-constitucion-no-coincidir-sanchez_488861.html",
+     "s": [
+      "20minutos",
+      "El Debate"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "historia",
+     "q": "En quin any es va aprovar en referèndum la Constitució espanyola actualment vigent?",
+     "a": [
+      "1978",
+      "1975",
+      "1981",
+      "1982"
+     ],
+     "exp": "La Constitució es va aprovar en referèndum el 6 de desembre de 1978, data que se celebra com el Dia de la Constitució."
+    },
+    {
+     "k": "cultura",
+     "t": "politica",
+     "q": "Com es diu la cambra alta de les Corts Generals d'Espanya?",
+     "a": [
+      "Senat",
+      "Consell d'Estat",
+      "Tribunal Constitucional",
+      "Consell General"
+     ],
+     "exp": "Les Corts Generals estan formades pel Congrés dels Diputats i el Senat, que n'és la cambra alta."
+    },
+    {
+     "k": "cultura",
+     "t": "geografia",
+     "q": "Quina és la capital de Galícia, comunitat on el BNG ha perdut un escó pel vot exterior?",
+     "a": [
+      "Santiago de Compostel·la",
+      "A Corunya",
+      "Vigo",
+      "Lugo"
+     ],
+     "exp": "Santiago de Compostel·la és la capital de Galícia i seu de la Xunta i del Parlament gallec."
+    },
+    {
+     "k": "cultura",
+     "t": "cultura",
+     "q": "Quin arquitecte va projectar la Sagrada Família de Barcelona?",
+     "a": [
+      "Antoni Gaudí",
+      "Lluís Domènech i Montaner",
+      "Josep Puig i Cadafalch",
+      "Josep Maria Jujol"
+     ],
+     "exp": "Antoni Gaudí es va fer càrrec del projecte del temple de la Sagrada Família el 1883 i hi va dedicar gran part de la seva vida."
+    }
+   ]
   }
  },
  "about": "Test d'actualitat del dia (secció Inici i Rànquing). El genera cada matí tools/update-test.js amb la IA de Cloudflare i una verificació. La primera resposta de 'a' és la correcta (l'app les barreja). 'k': actualitat o cultura.",
- "updated": 1796447072515
+ "updated": 1796533463856
 }

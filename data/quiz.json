@@ -1,7 +1,63 @@
 {
   "about": "Preguntes del quiz de l'actualitat (secció Notícies). Les genera cada dia tools/update-quiz.js (GitHub Models, capa gratuïta) amb verificació; també se n'hi poden afegir a mà. Han de ser sobre els fets, no sobre els mitjans. La primera resposta de 'a' és la correcta (l'app les barreja). Cada pregunta es fa servir durant 10 dies a partir de 'd'.",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "questions": [
+    {
+      "d": "2026-12-06",
+      "t": "politica",
+      "q": "Què ha fet el Partit Popular a Melilla per respondre les acusacions de compra de vots?",
+      "a": [
+        "Ha iniciat una acció legal per denunciar la compra de vots",
+        "Ha acceptat les acusacions i demanat una investigació interna",
+        "Ha ignorat les denúncies i continuat la campanya",
+        "Ha sol·licitat una revisió de les resultats electorals"
+      ],
+      "exp": "El PP ha presentat una demanda per la via penal contra la presumpta compra de vots a Melilla i, alhora, la Junta Electoral ha admès la seva reclamació per irregularitats, mostrant la intenció del partit d’actuar judicialment.",
+      "u": "https://www.abc.es/espana/pp-baraja-recurrir-via-penal-compra-voto-20261204012837-nt.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-06",
+      "t": "territori",
+      "q": "Com ha participat Vox en les activitats del Dia de la Constitució segons diversos mitjans?",
+      "a": [
+        "Ha assistit als actes sense la presència del seu líder",
+        "Ha organitzat una manifestació independent liderada per Abascal",
+        "Ha cancel·lat totalment la seva presència",
+        "Ha pres part només a través de missatges en xarxes socials"
+      ],
+      "exp": "Diversos mitjans informen que Vox va tornar a presenciar els actes del Dia de la Constitució, però el líder Santiago Abascal no hi va assistir.",
+      "u": "https://www.elespanol.com/espana/politica/20261206/ultima-hora-politica-directo-vox-regresa-actos-dia-constitucion-sin-presencia-lider-santiago-abascal/1003744485540_10.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-06",
+      "t": "politica",
+      "q": "Quina sol·licitud ha fet el PP al Govern en funcions durant el període de traspàs de poders?",
+      "a": [
+        "Que no prengui decisions ni faci nomenaments",
+        "Que acceleri la promulgació de noves lleis",
+        "Que augmenti el pressupost per la seguretat",
+        "Que delegui les seves competències al Congrés"
+      ],
+      "exp": "El PP ha demanat al govern en funcions que es mantingui inactiu en matèria de despesa i nomenaments fins al final del procés de transició.",
+      "u": "https://www.abc.es/espana/pp-pide-gobierno-funciones-comprometa-gasto-haga-20261205143146-nt.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-06",
+      "t": "politica",
+      "q": "Quina demanda ha presentat Vox a la Junta Electoral de Melilla respecte a les eleccions del 29‑N?",
+      "a": [
+        "Anul·lar els vots de cinc mesas en barris de majoria musulmana",
+        "Recomanar la revisió de totes les votacions a nivell nacional",
+        "Exigir la dimissió del president de la Junta Electoral",
+        "Solicitar la repetició de les eleccions a tot Melilla"
+      ],
+      "exp": "Vox ha sol·licitat a la Junta Electoral de Melilla que anul·li els vots emesos en cinc taules situades en barris amb majoria musulmana, considerant-les irregulars.",
+      "u": "https://www.eldebate.com/espana/20261205/vox-pide-junta-electoral-melilla-anular-votos-cinco-mesas-barrios-mayoria-musulmana_489069.html",
+      "auto": true
+    },
     {
       "d": "2026-12-05",
       "t": "politica",
@@ -477,49 +533,7 @@
       "exp": "Feijóo va declarar que el CNI havia informat del perill d'una invasió a Ceuta, però que el govern progressista no va actuar en conseqüència.",
       "u": "https://www.eldebate.com/espana/20261127/feijoo-sobre-invasion-ceuta-cni-aviso-gobierno-progresista-miro-otro-lado_485715.html",
       "auto": true
-    },
-    {
-      "d": "2026-11-26",
-      "t": "justicia",
-      "q": "Quina decisió ha pres el Tribunal Suprem respecte al vot dels «nietos» residents a Espanya?",
-      "a": [
-        "Ordenar mantenir fora de les urnes els vots dels «nietos»",
-        "Autoritzar el seu vot amb requisits addicionals",
-        "Anul·lar la llei de ciutadania per a ells",
-        "Posar una data límit per a la inscripció"
-      ],
-      "exp": "El Tribunal Suprem ha ordenat que els vots dels ciutadans nascuts a l'estranger i que es consideren «nietos» no es comptin a les eleccions, mantenint la suspensió del seu dret a vot a tres dies de les eleccions.",
-      "u": "https://www.eldebate.com/espana/20261126/supremo-arremete-contra-gobierno-ordena-mantener-fuera-urnas-votos-11283-nietos-residentes-espana_485575.html",
-      "auto": true
-    },
-    {
-      "d": "2026-11-26",
-      "t": "politica",
-      "q": "Quina promesa ha fet Feijóo respecte a la immersió lingüística a les escoles catalanes?",
-      "a": [
-        "Eliminar la immersió i imposar un mínim del 25 % de classes en castellà",
-        "Ampliar la immersió al 75 % en castellà",
-        "Mantenir la immersió tal com està",
-        "Crear una nova normativa d’immersió dual"
-      ],
-      "exp": "Feijóo ha reiterat la promesa d'esborrar la immersió lingüística a les escoles catalanes, establint un percentatge mínim del 25 % de les classes en castellà.",
-      "u": "https://naciodigital.cat/politica/feijoo-reitera-la-promesa-desborrar-la-immersio-lingistica-de-lescola-catalana.html",
-      "auto": true
-    },
-    {
-      "d": "2026-11-26",
-      "t": "politica",
-      "q": "Què ha aprovat la Diputació Permanent del Congrés respecte als últims decrets del Govern abans del 29‑N?",
-      "a": [
-        "Ha donat llum verda a cinc decrets finals del Govern",
-        "Ha rebutjat tots els decrets presentats",
-        "Ha posat en suspensió dos decrets clau",
-        "Ha sol·licitat una revisió judicial dels decrets"
-      ],
-      "exp": "La Diputació Permanent del Congrés ha aprovat i convalidat els cinc últims decrets del Govern, una acció realitzada a pocs dies de les eleccions generals.",
-      "u": "https://www.20minutos.es/nacional/diputacion-permanente-convalida-sus-ultimos-cinco-decretos-antes-29n-entre-criticas-oposicion-ausencia-vox_7066199_0.html",
-      "auto": true
     }
   ],
-  "updatedAuto": "2026-12-05"
+  "updatedAuto": "2026-12-06"
 }

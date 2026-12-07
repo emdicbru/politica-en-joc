@@ -1,7 +1,105 @@
 {
   "about": "Preguntes del quiz de l'actualitat (secció Notícies). Les genera cada dia tools/update-quiz.js (GitHub Models, capa gratuïta) amb verificació; també se n'hi poden afegir a mà. Han de ser sobre els fets, no sobre els mitjans. La primera resposta de 'a' és la correcta (l'app les barreja). Cada pregunta es fa servir durant 10 dies a partir de 'd'.",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "questions": [
+    {
+      "d": "2026-12-07",
+      "t": "politica",
+      "q": "Quin document ha publicat el Partit Popular amb les seves exigències per al traspàs de poders?",
+      "a": [
+        "Un document amb 93 exigències enviat al Govern",
+        "Un informe sobre la situació econòmica de les comunitats autònomes",
+        "Una proposta de reforma constitucional",
+        "Un pla de reducció de despeses en defensa"
+      ],
+      "exp": "El PP ha difós un document que recull 93 peticions dirigides a Sánchez per al traspàs de poders, incloent límits a nomenaments i indultos. La publicació es confirma en diversos mitjans.",
+      "u": "https://www.abc.es/espana/pp-publica-documento-integro-exigencias-traspaso-poderes-20261207132008-nt.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-07",
+      "t": "politica",
+      "q": "Quantes peticions ha enviat Feijóo al Govern per al traspàs de poders?",
+      "a": [
+        "93 peticions",
+        "57 peticions",
+        "112 peticions",
+        "45 peticions"
+      ],
+      "exp": "Feijóo ha presentat un llistat de 93 exigències al Govern, entre les quals es troben la prohibició d’indultos i la revisió de les comptes. La xifra apareix en diversos informes.",
+      "u": "https://www.20minutos.es/nacional/feijoo-hace-93-peticiones-sanchez-para-un-traspaso-eficaz-no-mas-nombramientos-ni-indultos-examinar-fondo-las-cuentas_7070496_0.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-07",
+      "t": "politica",
+      "q": "Quina acció han acordat el PP i Vox respecte al resultat de les eleccions a Melilla?",
+      "a": [
+        "Impugnar el resultat i crear una comissió d’investigació electoral",
+        "Acceptar el resultat i felicitar el guanyador",
+        "Solicitar una nova votació amb més representació",
+        "Demanar la suspensió de la legislatura melillenca"
+      ],
+      "exp": "El PP i Vox han anunciat que impugnaran el resultat de Melilla i impulsaran una comissió per investigar les garanties del sistema electoral, segons diversos mitjans.",
+      "u": "https://www.abc.es/espana/pp-vox-impugnaran-ante-jec-resultado-melilla-20261207102735-nt.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-07",
+      "t": "politica",
+      "q": "Quina comissió pretenen crear el PP i Vox al Congrés?",
+      "a": [
+        "Una comissió d’investigació sobre les garanties del sistema electoral",
+        "Una comissió per reformar la Constitució",
+        "Una comissió d’estudis sobre la política energètica",
+        "Una comissió per a la reforma del sistema judicial"
+      ],
+      "exp": "Ambdues forces han pactat crear una comissió al Congrés destinada a investigar possibles irregularitats del sistema electoral, tal com es recull en diversos informes.",
+      "u": "https://www.lavanguardia.com/politica/20261207/11702564/pp-vox-acuerdan-impulsar-investigacion-sobre-irregularidades-electorales-censo.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-07",
+      "t": "politica",
+      "q": "Quina líder regional ha elogiat les negociacions entre el PP i Vox per formar govern?",
+      "a": [
+        "Isabel Díaz Ayuso",
+        "Ada Colau",
+        "Ximo Puig",
+        "Carles Puigdemont"
+      ],
+      "exp": "La presidenta de la Comunitat de Madrid, Isabel Díaz Ayuso, ha elogiat les negociacions «sense mals entesos» entre PP i Vox per a la formació d’un govern, segons diversos mitjans.",
+      "u": "https://www.eldebate.com/espana/madrid/20261207/ayuso-elogia-negociaciones-malos-entendidos-entre-pp-vox-formar-gobierno_489421.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-07",
+      "t": "politica",
+      "q": "Quina cosa ha demanat el PP que el Govern en funcions no faci durant el període de transició?",
+      "a": [
+        "No concedir indultos",
+        "No aprovar noves lleis d’immigració",
+        "No augmentar el salari mínim",
+        "No crear noves comissions parlamentàries"
+      ],
+      "exp": "Entre les 93 exigències, el PP ha sol·licitat que el Govern en funcions no concedeixi indultos durant el període de transició, tal com es detalla en diversos mitjans.",
+      "u": "https://www.20minutos.es/nacional/feijoo-hace-93-peticiones-sanchez-para-un-traspaso-eficaz-no-mas-nombramientos-ni-indultos-examinar-fondo-las-cuentas_7070496_0.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-07",
+      "t": "politica",
+      "q": "Quina proposta ha presentat el PP per limitar les competències del Govern en funcions?",
+      "a": [
+        "Demanar que no es concedeixin indultos ni nomenaments i que es revisin les comptes",
+        "Proposar una nova reforma fiscal",
+        "Solicitar la suspensió de les eleccions autonòmiques",
+        "Exigir la reducció del nombre de diputats al Congrés"
+      ],
+      "exp": "El PP ha enviat al Govern un document amb 93 peticions que inclouen la prohibició d’indultos, la limitació de nomenaments i una revisió exhaustiva de les comptes durant la interinència.",
+      "u": "https://www.abc.es/espana/pp-publica-documento-integro-exigencias-traspaso-poderes-20261207132008-nt.html",
+      "auto": true
+    },
     {
       "d": "2026-12-06",
       "t": "politica",
@@ -477,63 +575,7 @@
       "exp": "Diversos mitjans informen que Vox va omplir la Plaça de Bous de València amb els seus simpatitzants en un acte de campanya, mostrant la seva presència a la ciutat.",
       "u": "https://www.ara.cat/politica/vox-omple-placa-bous-valencia-tanca-campanya-miting-ple-d-insults-sanchez_1_5925602.html",
       "auto": true
-    },
-    {
-      "d": "2026-11-27",
-      "t": "campanya",
-      "q": "Quina acció ha pres Moncloa respecte a una foto de Pedro Sánchez jurant la bandera a la mili?",
-      "a": [
-        "Ha difós la foto a les xarxes socials",
-        "Ha demanat la retirada de la foto per part del ministre",
-        "Ha publicat una declaració negant que la foto fos autèntica",
-        "Ha organitzat una manifestació a favor de la foto"
-      ],
-      "exp": "Moncloa ha difós una fotografia on Sánchez jura la bandera a la milícia, com a resposta a les crítiques de Feijóo i Abascal. La difusió es va publicar en diversos mitjans.",
-      "u": "https://www.elespanol.com/espana/politica/20261127/moncloa-difunde-foto-sanchez-jurando-bandera-mili-reprochar-feijoo-abascal-no-hicieran/1003744474381_0.html",
-      "auto": true
-    },
-    {
-      "d": "2026-11-27",
-      "t": "campanya",
-      "q": "Quins dos líders van formar un tancament per contrarestar Feijóo i Abascal al debat?",
-      "a": [
-        "Pedro Sánchez i Ada Colau",
-        "Alberto Núñez Feijóo i Santiago Abascal",
-        "Pablo Casado i Inés Arrimadas",
-        "Juan Carlos Monedero i Carles Puigdemont"
-      ],
-      "exp": "Al debat, el líder del PSOE, Pedro Sánchez, i la alcaldessa de Barcelona, Ada Colau, van actuar com a tancament per enfrontar les posicions de Feijóo i Abascal.",
-      "u": "https://www.eldiario.es/politica/sanchez-colau-lanzan-tandem-bulos-recortes-pp-vox-feijoo-abascal-ignoran_1_13697623.html",
-      "auto": true
-    },
-    {
-      "d": "2026-11-27",
-      "t": "campanya",
-      "q": "Quina acusació va fer Santiago Abascal contra Pedro Sánchez durant el debat?",
-      "a": [
-        "Que era un \"candidato marroquí\"",
-        "Que havia comès corrupció a Madrid",
-        "Que havia abandonat la milícia",
-        "Que era responsable de la crisi energètica"
-      ],
-      "exp": "Abascal va etiquetar Sánchez com a \"candidato marroquí\", una acusació que va ser citada en diversos mitjans durant el debat.",
-      "u": "https://www.abc.es/espana/abascal-acusa-sanchez-candidato-marroqui-agita-crisis-20261126000221-nt.html",
-      "auto": true
-    },
-    {
-      "d": "2026-11-27",
-      "t": "internacional",
-      "q": "Què va afirmar Alberto Núñez Feijóo sobre la invasió de Ceuta?",
-      "a": [
-        "Que el CNI va avisar i el govern progressista va mirar a l'altre costat",
-        "Que la invasió mai va ocórrer",
-        "Que el govern ja havia resolt la situació",
-        "Que la invasió era una operació de l'OTAN"
-      ],
-      "exp": "Feijóo va declarar que el CNI havia informat del perill d'una invasió a Ceuta, però que el govern progressista no va actuar en conseqüència.",
-      "u": "https://www.eldebate.com/espana/20261127/feijoo-sobre-invasion-ceuta-cni-aviso-gobierno-progresista-miro-otro-lado_485715.html",
-      "auto": true
     }
   ],
-  "updatedAuto": "2026-12-06"
+  "updatedAuto": "2026-12-07"
 }

@@ -1,357 +1,5 @@
 {
  "days": {
-  "2026-11-15": {
-   "v": 2,
-   "n": 10,
-   "model": "claude",
-   "questions": [
-    {
-     "k": "actualitat",
-     "t": "campanya",
-     "q": "Per quin motiu ha cancel·lat el PSOE l'acte de Sánchez amb Lula a Madrid?",
-     "a": [
-      "Una afonia del president brasiler",
-      "Un canvi d'agenda de Sánchez",
-      "Problemes amb l'aforament",
-      "Una indisposició de Sánchez"
-     ],
-     "exp": "El PSOE va cancel·lar l'acte conjunt de Sánchez i Lula da Silva a Madrid perquè el president del Brasil tenia afonia.",
-     "u": "https://www.20minutos.es/nacional/psoe-cancela-acto-campana-sanchez-con-lula-por-una-afonia-lider-brasileno_7061175_0.html",
-     "s": [
-      "Europa Press",
-      "20minutos",
-      "infoLibre"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "campanya",
-     "q": "En quin municipi guipuscoà van llançar pedres i petards contra el candidat del PP Jon Echeverría?",
-     "a": [
-      "Hernani",
-      "Irun",
-      "Errenteria",
-      "Tolosa"
-     ],
-     "exp": "L'acte del PP a Hernani (Gipuzkoa) va ser impedit amb pedres i petards, i el partit va cancel·lar la ruta per la província.",
-     "u": "https://www.20minutos.es/nacional/lanzan-piedras-petardos-hernani-contra-candidato-pp-guipuzcoa-jon-echeverria_7061141_0.html",
-     "s": [
-      "ABC",
-      "El Mundo",
-      "20minutos"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "habitatge",
-     "q": "Feijóo ha dit que, si governa, quin tema es gestionarà des d'una vicepresidència?",
-     "a": [
-      "L'habitatge",
-      "La sanitat",
-      "L'ensenyament",
-      "L'energia"
-     ],
-     "exp": "Feijóo ha promès que la gestió de l'habitatge dependria d'una vicepresidència si arriba a la Moncloa.",
-     "u": "https://www.20minutos.es/nacional/feijoo-dice-que-si-gana-gestion-vivienda-se-llevara-desde-una-vicepresidencia-es-mayor-problema-espana_7061118_0.html",
-     "s": [
-      "20minutos",
-      "eldiario.es",
-      "NacióDigital",
-      "VilaWeb"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "societat",
-     "q": "Ada Colau promet ampliar la sanitat pública amb el dentista, els audiòfons i què més?",
-     "a": [
-      "La salut visual",
-      "La fisioteràpia privada",
-      "Els gimnasos",
-      "Les assegurances"
-     ],
-     "exp": "Colau proposa que la sanitat pública cobreixi el dentista, els audiòfons i la salut visual.",
-     "u": "https://www.vilaweb.cat/noticies/colau-promet-una-sanitat-universal-que-cobreixi-el-dentista-els-audiofons-i-la-salut-visual/",
-     "s": [
-      "VilaWeb",
-      "20minutos",
-      "El País"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "campanya",
-     "q": "En quina ciutat gallega han participat Feijóo, Tellado i Rueda en un gran acte de campanya?",
-     "a": [
-      "Santiago de Compostela",
-      "A Corunya",
-      "Vigo",
-      "Lugo"
-     ],
-     "exp": "Feijóo, Tellado i Rueda van intervenir en un acte a Santiago de Compostela, en el gran míting del PP a Galícia.",
-     "u": "https://www.eldebate.com/espana/20261114/feijoo-tellado-rueda-intervienen-acto-santiago-compostela-directo_480833.html",
-     "s": [
-      "El Debate",
-      "ABC",
-      "El País"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "campanya",
-     "q": "Quin tema ha posat al centre Junts en l'acte de campanya a Manresa?",
-     "a": [
-      "La seguretat",
-      "El transport ferroviari",
-      "La política lingüística",
-      "L'agricultura"
-     ],
-     "exp": "Junts va defensar la lluita contra la multireincidència i la seguretat en l'acte a Manresa.",
-     "u": "https://www.lavanguardia.com/politica/20261114/11684233/junts-empuna-bandera-seguridad-manresa-e-interpela-jordi-wild-ciudad.html",
-     "s": [
-      "La Vanguardia",
-      "VilaWeb"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "internacional",
-     "q": "Com es diu el parlament d'Israel, on es negocia ara la formació de govern?",
-     "a": [
-      "Knesset",
-      "Duma",
-      "Bundestag",
-      "Sejm"
-     ],
-     "exp": "El Parlament d'Israel s'anomena Knesset i té 120 membres.",
-     "u": "https://www.ara.cat/internacional/proxim-orient/caura-netanyahu-guia-no-perdre-s-negociacions-formar-govern-israel_1_5909237.html",
-     "s": [
-      "Ara"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "internacional",
-     "q": "Com s'anomena la cambra baixa del Congrés dels Estats Units?",
-     "a": [
-      "Cambra de Representants",
-      "Senat",
-      "Cambra dels Comuns",
-      "Assemblea Nacional"
-     ],
-     "exp": "El Congrés nord-americà té dues cambres: el Senat i la Cambra de Representants (la baixa).",
-     "u": "https://www.ara.cat/internacional/estats-units/l-ala-esquerra-dels-democrates-comenca-pols-l-establishment-partit-congres-dels-eua_1_5909780.html",
-     "s": [
-      "Ara"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "geografia",
-     "q": "Quina és la llengua oficial del Brasil, país del president Lula?",
-     "a": [
-      "El portuguès",
-      "El castellà",
-      "L'anglès",
-      "El francès"
-     ],
-     "exp": "El portuguès és la llengua oficial del Brasil.",
-     "u": "https://www.20minutos.es/nacional/psoe-cancela-acto-campana-sanchez-con-lula-por-una-afonia-lider-brasileno_7061175_0.html",
-     "s": [
-      "20minutos"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "geografia",
-     "q": "Quin és el riu més llarg de la península Ibèrica?",
-     "a": [
-      "El Tajo",
-      "L'Ebre",
-      "El Duero",
-      "El Guadalquivir"
-     ],
-     "exp": "El Tajo, amb uns 1.000 km, és el riu més llarg de la península Ibèrica.",
-     "u": "https://www.eldebate.com/espana/20261114/feijoo-tellado-rueda-intervienen-acto-santiago-compostela-directo_480833.html",
-     "s": [
-      "El Debate"
-     ]
-    }
-   ]
-  },
-  "2026-11-16": {
-   "v": 2,
-   "n": 10,
-   "model": "claude",
-   "questions": [
-    {
-     "k": "actualitat",
-     "t": "habitatge",
-     "q": "Quina mesura d'habitatge inclou el programa electoral del PSOE per al 29-N?",
-     "a": [
-      "Destinar l'1% del PIB a habitatge social",
-      "Prohibir la compra d'habitatges a estrangers",
-      "Eliminar l'impost de transmissions patrimonials",
-      "Construir habitatge només amb capital privat"
-     ],
-     "exp": "El PSOE va presentar diumenge el programa amb el compromís de dedicar l'1% del PIB a habitatge social i assequible.",
-     "u": "https://elpais.com/espana/elecciones-generales/2026-11-15/el-psoe-propone-destinar-el-1-del-pib-a-vivienda-social-y-crear-una-prestacion-estatal-por-crianza.html",
-     "s": [
-      "El País",
-      "20minutos"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "internacional",
-     "q": "Quin líder estranger es reuneix dilluns amb Pedro Sánchez a la Moncloa?",
-     "a": [
-      "Lula da Silva, president del Brasil",
-      "Claudia Sheinbaum, presidenta de Mèxic",
-      "Javier Milei, president de l'Argentina",
-      "Gustavo Petro, president de Colòmbia"
-     ],
-     "exp": "Sánchez rep el president brasiler Lula da Silva a la Moncloa aquest dilluns, tot i que s'ha cancel·lat l'acte de campanya conjunt per l'afonia de Lula.",
-     "u": "https://www.europapress.es/nacional/noticia-sanchez-reune-lula-moncloa-lunes-cancela-acto-campana-afonia-presidente-brasileno-20261115150524.html",
-     "s": [
-      "Europa Press",
-      "El Mundo"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "campanya",
-     "q": "Quina proposta ha fet Ada Colau per reconèixer la «família escollida»?",
-     "a": [
-      "Permisos retribuïts per cuidar amics i veïns",
-      "Una paga anual per a cada llar",
-      "Reduir l'IRPF a les persones que viuen soles",
-      "Una escola pública per a cada barri"
-     ],
-     "exp": "Colau ha proposat que la família escollida, amb amics i veïns, tingui permisos retribuïts quan hi hagi cures.",
-     "u": "https://www.lavanguardia.com/politica/20261115/11684858/colau-pide-permisos-retribuidos-familia-escogida-vecinos-amigos-hay-cuidados.html",
-     "s": [
-      "La Vanguardia",
-      "VilaWeb"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "politica",
-     "q": "Quins tres àmbits promet Sánchez blindar a la Constitució si guanya?",
-     "a": [
-      "Avortament, pensions i habitatge",
-      "Sanitat, educació i transport",
-      "Lloguer, immigració i defensa",
-      "Energia, agricultura i turisme"
-     ],
-     "exp": "Pedro Sánchez va prometre en un acte de campanya blindar constitucionalment l'avortament, les pensions i l'habitatge.",
-     "u": "https://www.20minutos.es/nacional/sanchez-promete-blindar-aborto-las-pensiones-vivienda-constitucion-sin-tener-los-apoyos-suficientes_7061350_0.html",
-     "s": [
-      "ABC",
-      "20minutos"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "territori",
-     "q": "Què ha promès Feijóo sobre les inversions pendents en infraestructures a Catalunya?",
-     "a": [
-      "Complir-les i retre'n comptes cada tres mesos",
-      "Posposar-les fins a la propera legislatura",
-      "Cedir-ne la gestió a empreses privades",
-      "Reduir-les a la meitat"
-     ],
-     "exp": "Feijóo va prometre complir les inversions pendents a Catalunya i retre'n comptes cada tres mesos.",
-     "u": "https://www.vilaweb.cat/noticies/feijoo-promet-complir-amb-les-inversions-pendents-en-infraestructures-a-catalunya-i-retre-comptes-cada-tres-mesos/",
-     "s": [
-      "VilaWeb",
-      "NacióDigital"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "campanya",
-     "q": "En quin municipi de l'àrea de Barcelona va fer un míting Abascal diumenge?",
-     "a": [
-      "Cornellà de Llobregat",
-      "Badalona",
-      "Sabadell",
-      "Terrassa"
-     ],
-     "exp": "El líder de Vox, Santiago Abascal, va fer diumenge un míting a Cornellà de Llobregat, centrat en l'àrea metropolitana.",
-     "u": "https://www.lavanguardia.com/politica/20261115/11684813/abascal-apela-en-cornella-a-la-reconquista-de-la-identidad-en-unas-elecciones-existenciales.html",
-     "s": [
-      "La Vanguardia",
-      "NacióDigital"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "geografia",
-     "q": "Quina és la capital del Brasil, país del president Lula?",
-     "a": [
-      "Brasília",
-      "Rio de Janeiro",
-      "São Paulo",
-      "Salvador de Bahia"
-     ],
-     "exp": "La capital del Brasil és Brasília, inaugurada el 1960; Rio de Janeiro ho havia estat abans.",
-     "u": "https://www.europapress.es/nacional/noticia-sanchez-reune-lula-moncloa-lunes-cancela-acto-campana-afonia-presidente-brasileno-20261115150524.html",
-     "s": [
-      "Europa Press"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "geografia",
-     "q": "Quina és la capital de la província canadenca del Quebec?",
-     "a": [
-      "Ciutat de Quebec",
-      "Montréal",
-      "Ottawa",
-      "Toronto"
-     ],
-     "exp": "La capital del Quebec és la ciutat de Quebec; Montréal és la ciutat més gran de la província.",
-     "u": "https://www.vilaweb.cat/noticies/espot-es-reuneix-amb-el-nou-primer-ministre-del-quebec-a-la-cimera-de-la-francofonia/",
-     "s": [
-      "VilaWeb"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "politica",
-     "q": "Quin tribunal és l'intèrpret suprem de la Constitució espanyola?",
-     "a": [
-      "El Tribunal Constitucional",
-      "El Tribunal Suprem",
-      "El Consell d'Estat",
-      "L'Audiència Nacional"
-     ],
-     "exp": "El Tribunal Constitucional és l'intèrpret suprem de la Constitució i vetlla perquè les lleis hi encaixin.",
-     "u": "https://www.20minutos.es/nacional/sanchez-promete-blindar-aborto-las-pensiones-vivienda-constitucion-sin-tener-los-apoyos-suficientes_7061350_0.html",
-     "s": [
-      "20minutos"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "historia",
-     "q": "Amb quin monarca es va casar Isabel la Catòlica, reina de Castella?",
-     "a": [
-      "Ferran II d'Aragó",
-      "Felip el Hermós",
-      "Carles I",
-      "Alfons V el Magnànim"
-     ],
-     "exp": "Isabel I de Castella es va casar el 1469 amb Ferran II d'Aragó, i units van ser coneguts com els Reis Catòlics.",
-     "u": "https://www.abc.es/espana/castilla-leon/psoe-mete-campana-reina-isabel-catolica-defender-20261115184141-nt.html",
-     "s": [
-      "ABC"
-     ]
-    }
-   ]
-  },
   "2026-11-17": {
    "v": 2,
    "n": 10,
@@ -3862,8 +3510,186 @@
      "exp": "Antoni Gaudí es va fer càrrec del projecte del temple de la Sagrada Família el 1883 i hi va dedicar gran part de la seva vida."
     }
    ]
+  },
+  "2026-12-07": {
+   "v": 2,
+   "n": 10,
+   "model": "claude",
+   "questions": [
+    {
+     "k": "actualitat",
+     "t": "politica",
+     "q": "Què han acordat fer Sánchez i Feijóo en els pròxims dies, després de saludar-se al Congrés?",
+     "a": [
+      "Reunir-se per al traspàs de poders",
+      "Fer un debat televisat",
+      "Signar un pacte d'Estat",
+      "Convocar noves eleccions"
+     ],
+     "exp": "Sánchez i Feijóo es van saludar el Dia de la Constitució i van quedar de veure's aviat per preparar el traspàs de poders.",
+     "u": "https://www.20minutos.es/nacional/feijoo-sanchez-acuerdan-reunirse-unos-dias-lider-pp-le-reclama-que-no-apruebe-ningun-indulto-funciones_7070359_0.html",
+     "s": [
+      "20minutos",
+      "Europa Press"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "politica",
+     "q": "Quin model de govern ha defensat Feijóo per a la seva investidura?",
+     "a": [
+      "Una coalició amb Vox",
+      "Un govern del PP en solitari",
+      "Un govern tècnic",
+      "Una gran coalició amb el PSOE"
+     ],
+     "exp": "Feijóo ha apostat per una coalició «bien acordada» amb Vox, amb un acord programàtic previst abans del 23 de desembre.",
+     "u": "https://naciodigital.cat/politica/feijoo-concreta-govern-de-coalicio-amb-vox-i-acord-programatic-abans-del-23-de-desembre.html",
+     "s": [
+      "NacióDigital",
+      "El Mundo",
+      "20minutos"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "internacional",
+     "q": "Quin polític ha anunciat que ha aconseguit formar govern a Israel per substituir Netanyahu?",
+     "a": [
+      "Gadi Eisenkot",
+      "Naftali Bennett",
+      "Yair Lapid",
+      "Avigdor Liberman"
+     ],
+     "exp": "Gadi Eisenkot ha anunciat que ha format govern a Israel, posant fi a l'etapa de Benjamin Netanyahu.",
+     "u": "https://www.vilaweb.cat/noticies/eisenkot-anuncia-aconseguit-formar-govern-israel-fer-fora-netanyahu/",
+     "s": [
+      "VilaWeb",
+      "Ara"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "politica",
+     "q": "Quina decisió ha pres la Junta Electoral de Melilla sobre les queixes de PP i Vox pel 29N?",
+     "a": [
+      "Descartar repetir les eleccions",
+      "Repetir les eleccions a tota la ciutat",
+      "Repetir-les només en alguns col·legis",
+      "Anul·lar el vot per correu"
+     ],
+     "exp": "La Junta Electoral de Melilla va desestimar les reclamacions de PP i Vox per presumptes anomalies i va descartar repetir els comicis.",
+     "u": "https://www.vilaweb.cat/noticies/junta-electoral-melilla-refusa-reclamacions-pp-vox-suposades-anomalies/",
+     "s": [
+      "20minutos",
+      "VilaWeb"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "parlament",
+     "q": "Quin partit ha tornat a l'acte del Dia de la Constitució al Congrés després de sis anys sense anar-hi?",
+     "a": [
+      "Vox",
+      "Junts",
+      "PNV",
+      "Sumar"
+     ],
+     "exp": "Vox va tornar a l'acte institucional del 6 de desembre després de sis anys, tot i que sense Santiago Abascal.",
+     "u": "https://www.eldebate.com/espana/20261206/vox-vuelve-acudir-dia-constitucion-despues-seis-anos_489129.html",
+     "s": [
+      "El Debate",
+      "20minutos"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "parlament",
+     "q": "Quin càrrec institucional ocupava fins ara Francina Armengol i del qual es va acomiadar el 6 de desembre?",
+     "a": [
+      "Presidenta del Congrés",
+      "Presidenta del Senat",
+      "Defensora del Poble",
+      "Presidenta del Tribunal Constitucional"
+     ],
+     "exp": "Armengol es va acomiadar com a presidenta del Congrés en l'acte del Dia de la Constitució.",
+     "u": "https://www.eldiario.es/politica/armengol-despide-presidenta-congreso-no-hay-democracia-sostenga-rechazo-exclusion_1_13720005.html",
+     "s": [
+      "eldiario.es",
+      "Europa Press"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "politica",
+     "q": "Quina ministra en funcions ha confirmat que recollirà l'acta de diputada per fer oposició?",
+     "a": [
+      "Margarita Robles",
+      "Elma Saiz",
+      "Pilar Alegría",
+      "Diana Morant"
+     ],
+     "exp": "Margarita Robles ha confirmat que recollirà l'acta de diputada al Congrés per fer oposició al PP i Vox.",
+     "u": "https://www.europapress.es/nacional/noticia-margarita-robles-quedara-diputada-congreso-hacer-oposicion-pp-vox-20261206145059.html",
+     "s": [
+      "Europa Press",
+      "20minutos"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "historia",
+     "q": "En quin any es va aprovar en referèndum la Constitució espanyola, que cada 6 de desembre se celebra?",
+     "a": [
+      "1978",
+      "1976",
+      "1981",
+      "1982"
+     ],
+     "exp": "La Constitució es va ratificar en referèndum el 6 de desembre de 1978.",
+     "u": "https://www.infolibre.es/politica/discurso-completo-presidente-gobierno-funciones-pedro-sanchez-48o-aniversario-constitucion_1_2242152.html",
+     "s": [
+      "infoLibre",
+      "Europa Press"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "geografia",
+     "q": "Quin és el nom de la moneda oficial d'Israel, país on s'ha format un nou govern?",
+     "a": [
+      "Xéquel nou",
+      "Dinar",
+      "Lira",
+      "Dírham"
+     ],
+     "exp": "La moneda d'Israel és el xéquel nou (shékel).",
+     "u": "https://www.ara.cat/internacional/proxim-orient/eisenkot-anuncia-nou-govern-posar-l-netanyahu_1_5935165.html",
+     "s": [
+      "Ara",
+      "VilaWeb"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "cultura",
+     "q": "Com es diu el complex de Madrid que és la seu i residència oficial de la presidència del Govern?",
+     "a": [
+      "La Moncloa",
+      "La Zarzuela",
+      "El Pardo",
+      "Palau de Cibeles"
+     ],
+     "exp": "El complex de la Moncloa és la seu de la presidència del Govern d'Espanya; el traspàs de poders s'hi prepara.",
+     "u": "https://naciodigital.cat/politica/sanchez-promet-una-transicio-exemplar-mentre-pp-i-vox-posen-la-directa-a-la-moncloa.html",
+     "s": [
+      "NacióDigital",
+      "VilaWeb"
+     ]
+    }
+   ]
   }
  },
  "about": "Test d'actualitat del dia (secció Inici i Rànquing). El genera cada matí tools/update-test.js amb la IA de Cloudflare i una verificació. La primera resposta de 'a' és la correcta (l'app les barreja). 'k': actualitat o cultura.",
- "updated": 1796533463856
+ "updated": 1796619850587
 }

@@ -3688,8 +3688,190 @@
      ]
     }
    ]
+  },
+  "2026-12-08": {
+   "v": 2,
+   "n": 10,
+   "model": "claude",
+   "questions": [
+    {
+     "k": "actualitat",
+     "t": "justicia",
+     "q": "Quin ministre en funcions ha renunciat a recollir l'acta de diputat per tornar a la carrera judicial?",
+     "a": [
+      "Fernando Grande-Marlaska",
+      "Carlos Cuerpo",
+      "José Manuel Albares",
+      "Félix Bolaños"
+     ],
+     "exp": "Marlaska no recollirà l'acta de diputat per Madrid i s'incorporarà al Tribunal Suprem.",
+     "u": "https://elpais.com/espana/2026-12-07/marlaska-renuncia-a-recoger-el-acta-de-diputado-y-volvera-a-la-carrera-judicial.html",
+     "s": [
+      "El País",
+      "La Vanguardia",
+      "Europa Press"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "internacional",
+     "q": "Quin partit lidera Kemi Badenoch, la política britànica amb qui s'ha reunit Ayuso a Londres?",
+     "a": [
+      "Partit Conservador",
+      "Partit Laborista",
+      "Liberal Demòcrates",
+      "Reform UK"
+     ],
+     "exp": "Ayuso s'ha reunit a Londres amb Kemi Badenoch, líder del Partit Conservador.",
+     "u": "https://www.abc.es/espana/madrid/ayuso-reivindica-londres-gran-entendimiento-pp-vox-20261207150425-nt.html",
+     "s": [
+      "ABC",
+      "La Vanguardia",
+      "20minutos"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "politica",
+     "q": "En quina institució internacional homenatjarà Salvador Illa Pau Casals durant el seu viatge als EUA?",
+     "a": [
+      "Nacions Unides (ONU)",
+      "UNESCO",
+      "OTAN",
+      "Banc Mundial"
+     ],
+     "exp": "Illa viatja als Estats Units i homenatjarà Pau Casals a l'ONU, a més de visitar Massachusetts.",
+     "u": "https://naciodigital.cat/politica/illa-torna-als-estats-units-per-homenatjar-pau-casals-a-lonu-i-estrenyer-lligams-amb-massachusetts.html",
+     "s": [
+      "NacióDigital",
+      "Ara",
+      "La Vanguardia"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "politica",
+     "q": "Abans de quina festivitat veu Feijóo «molt difícil» que hi hagi la seva investidura?",
+     "a": [
+      "Els Reis",
+      "Nadal",
+      "Cap d'Any",
+      "Sant Esteve"
+     ],
+     "exp": "Feijóo ha dit que veu molt difícil una investidura abans de Reis i prioritza una coalició amb Vox.",
+     "u": "https://www.europapress.es/nacional/noticia-feijoo-ve-muy-dificil-haya-investidura-antes-reyes-20261206133008.html",
+     "s": [
+      "Europa Press",
+      "ABC",
+      "20minutos"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "territori",
+     "q": "Amb quina comunitat autònoma vol Transports restablir l'AVE de Madrid abans de Nadal?",
+     "a": [
+      "Andalusia",
+      "Galícia",
+      "Catalunya",
+      "País Valencià"
+     ],
+     "exp": "Transports treballa perquè l'AVE entre Madrid i Andalusia (Sevilla) torni a operar abans de Nadal.",
+     "u": "https://www.20minutos.es/nacional/transportes-trabaja-reabrir-ave-madrid-sevilla-antes-navidad_7070358_0.html",
+     "s": [
+      "20minutos",
+      "ABC"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "politica",
+     "q": "Quin partit ha convocat la trobada per unir l'esquerra i el sobiranisme, a la qual assistirà la CUP?",
+     "a": [
+      "EH Bildu",
+      "PNB",
+      "Junts",
+      "BNG"
+     ],
+     "exp": "EH Bildu, amb Arnaldo Otegi, ha convocat una reunió d'esquerres i sobiranistes; la CUP i els Comuns han confirmat que hi aniran.",
+     "u": "https://www.ara.cat/politica/anira-trobada-proposa-bildu-unir-l-esquerra-sobiranisme_1_5933033.html",
+     "s": [
+      "Ara",
+      "VilaWeb",
+      "El Mundo"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "politica",
+     "q": "Qui presideix la comissió gestora que pilota el PSOE després de la marxa de Pedro Sánchez?",
+     "a": [
+      "Francina Armengol",
+      "Juan Lobato",
+      "Elma Saiz",
+      "Emiliano García-Page"
+     ],
+     "exp": "Francina Armengol encapçala la gestora de 22 membres que dirigeix el PSOE en la transició.",
+     "u": "https://www.vilaweb.cat/noticies/armengol-torro-hereu-mascarell-i-herrera-formaran-part-de-la-gestora-del-psoe/",
+     "s": [
+      "20minutos",
+      "El Español",
+      "ABC"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "internacional",
+     "q": "Com es diu el parlament d'Israel, país on Eisenkot ha anunciat un nou govern?",
+     "a": [
+      "Knesset",
+      "Majlis",
+      "Duma",
+      "Sejm"
+     ],
+     "exp": "El parlament d'Israel és la Knesset, de 120 escons.",
+     "u": "https://www.ara.cat/internacional/proxim-orient/eisenkot-anuncia-nou-govern-posar-l-netanyahu_1_5935165.html",
+     "s": [
+      "Ara",
+      "VilaWeb"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "historia",
+     "q": "Quina peça popular catalana va interpretar Pau Casals davant l'ONU el 1971?",
+     "a": [
+      "El cant dels ocells",
+      "Els segadors",
+      "La Santa Espina",
+      "L'emigrant"
+     ],
+     "exp": "Casals va tocar «El cant dels ocells» a la seu de l'ONU el 1971, que va esdevenir un símbol de pau.",
+     "u": "https://naciodigital.cat/politica/illa-torna-als-estats-units-per-homenatjar-pau-casals-a-lonu-i-estrenyer-lligams-amb-massachusetts.html",
+     "s": [
+      "NacióDigital",
+      "Ara"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "geografia",
+     "q": "Quina capital europea s'alça a la desembocadura del riu Tajo, el del trasvasament al Segura?",
+     "a": [
+      "Lisboa",
+      "Madrid",
+      "Roma",
+      "París"
+     ],
+     "exp": "El Tajo (Tejo) desemboca a l'Atlàntic a Lisboa; el trasvasament Tajo-Segura és motiu de debat.",
+     "u": "https://www.abc.es/espana/castilla-la-mancha/municipios-riberenos-exigen-nuevo-gobierno-espana-reducir-20261207142532-nt.html",
+     "s": [
+      "ABC"
+     ]
+    }
+   ]
   }
  },
  "about": "Test d'actualitat del dia (secció Inici i Rànquing). El genera cada matí tools/update-test.js amb la IA de Cloudflare i una verificació. La primera resposta de 'a' és la correcta (l'app les barreja). 'k': actualitat o cultura.",
- "updated": 1796619850587
+ "updated": 1796706269734
 }

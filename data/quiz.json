@@ -1,7 +1,77 @@
 {
   "about": "Preguntes del quiz de l'actualitat (secció Notícies). Les genera cada dia tools/update-quiz.js (GitHub Models, capa gratuïta) amb verificació; també se n'hi poden afegir a mà. Han de ser sobre els fets, no sobre els mitjans. La primera resposta de 'a' és la correcta (l'app les barreja). Cada pregunta es fa servir durant 10 dies a partir de 'd'.",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "questions": [
+    {
+      "d": "2026-12-08",
+      "t": "politica",
+      "q": "Quina acció han pres el PP i Vox respecte al resultat de les eleccions a Melilla?",
+      "a": [
+        "Han presentat recursos a la Junta Electoral per impugnar el resultat",
+        "Han demanat un recompte manual de les vots",
+        "Han organitzat una manifestació a la capital",
+        "Han interposat una denúncia penal contra el Govern"
+      ],
+      "exp": "Diversos mitjans informen que el Partit Popular i Vox han interposat recursos davant la Junta Electoral Central per impugnar els resultats del 29‑N a Melilla.",
+      "u": "https://www.lavanguardia.com/politica/20261208/11703295/pp-vox-recurren-junta-electoral-impugnar-resultado-29-n-melilla.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-08",
+      "t": "politica",
+      "q": "Segons Vox, quin és l'objectiu principal en les negociacions amb el PP?",
+      "a": [
+        "Negociar un programa programàtic",
+        "Obtenir quatre ministeris i una vicepresidència",
+        "Entrar immediatament al govern",
+        "Rebutjar qualsevol acord amb el PP"
+      ],
+      "exp": "Diverses fonts indiquen que Vox considera prioritària la negociació d’un programa conjunt amb el PP, mentre que la seva entrada al govern és vista com a secundària.",
+      "u": "https://www.ara.cat/politica/eleccions-generals/vox-veu-prioritari-tancar-acord-programatic-pp-considera-secundari-entrar-govern-espanyol_25_5936663.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-08",
+      "t": "territori",
+      "q": "Quina autoritat regional ha demanat a Sánchez que aturi els nous plans de cuenca que entren en conflicte amb el pla hidrològic de Feijóo?",
+      "a": [
+        "Madrid",
+        "Catalunya",
+        "Andalusia",
+        "València"
+      ],
+      "exp": "El govern de la Comunitat de Madrid, a través del PP, ha sol·licitat al Govern en funcions que paralitzi la planificació hidrològica que contradiu el pla de Feijóo.",
+      "u": "https://www.abc.es/espana/madrid/madrid-exige-gobierno-funciones-sanchez-paralice-planificacion-20261208161803-nt.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-08",
+      "t": "politica",
+      "q": "Quina acusació ha fet Mónica García contra el Partit Popular?",
+      "a": [
+        "Negacionisme institucional",
+        "Corruptela en contractes públics",
+        "Fraus electorals massius",
+        "Evasió fiscal a gran escala"
+      ],
+      "exp": "Mónica García ha qualificat les accions del PP de \"negacionisme institucional\" en diverses declaracions recollides per diferents mitjans.",
+      "u": "https://www.ara.cat/politica/monica-garcia-acusa-pp-negacionisme-institucional_25_5936640.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-08",
+      "t": "politica",
+      "q": "Quin criteri de selecció de personal ha anunciat Feijóo per al seu futur govern?",
+      "a": [
+        "No demanarà el carnet d'afiliat del PP",
+        "Només contractarà membres del PP",
+        "Prioritzarà joves amb menys de 35 anys",
+        "Exigirà titulació de doctorat per a tots"
+      ],
+      "exp": "Feijóo ha declarat que buscarà perfils tècnics i amb experiència, sense exigir que els candidats siguin afiliats al Partit Popular.",
+      "u": "https://www.20minutos.es/nacional/feijoo-busca-perfiles-tecnicos-con-experiencia-gestion-para-su-gobierno-los-que-no-pedira-carnet-afiliado-pp_7070749_0.html",
+      "auto": true
+    },
     {
       "d": "2026-12-07",
       "t": "politica",
@@ -547,35 +617,7 @@
       "exp": "Yolanda Díaz ha qualificat la jornada com a un dia d'esperança i alegria en declaracions a 20minutos i Europa Press.",
       "u": "https://www.20minutos.es/nacional/yolanda-diaz-vota-define-jornada-electoral-como-un-dia-esperanza_7067190_0.html",
       "auto": true
-    },
-    {
-      "d": "2026-11-28",
-      "t": "campanya",
-      "q": "En quina ciutat va realitzar Alberto Núñez Feijóo la seva jornada de reflexió abans del 29‑N?",
-      "a": [
-        "Ceuta",
-        "Sevilla",
-        "Madrid",
-        "València"
-      ],
-      "exp": "Feijóo va visitar Ceuta per a la jornada de reflexió, tal com informen diversos mitjans. La visita es va anunciar com a mostra de suport i solidaritat amb la ciutat.",
-      "u": "https://www.eldebate.com/espana/20261128/feijoo-visitara-ceuta-jornada-reflexion-como-muestra-apoyo-solidaridad_486166.html",
-      "auto": true
-    },
-    {
-      "d": "2026-11-28",
-      "t": "campanya",
-      "q": "Quin esdeveniment va organitzar Vox a la Plaça de Bous de València durant la campanya electoral?",
-      "a": [
-        "Va omplir la plaça amb seguidors per a un acte de suport",
-        "Va celebrar un concert de música tradicional",
-        "Va organitzar una manifestació pacífica contra el govern",
-        "Va presentar una proposta legislativa sobre energia"
-      ],
-      "exp": "Diversos mitjans informen que Vox va omplir la Plaça de Bous de València amb els seus simpatitzants en un acte de campanya, mostrant la seva presència a la ciutat.",
-      "u": "https://www.ara.cat/politica/vox-omple-placa-bous-valencia-tanca-campanya-miting-ple-d-insults-sanchez_1_5925602.html",
-      "auto": true
     }
   ],
-  "updatedAuto": "2026-12-07"
+  "updatedAuto": "2026-12-08"
 }

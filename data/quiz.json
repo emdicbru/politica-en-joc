@@ -1,7 +1,35 @@
 {
   "about": "Preguntes del quiz de l'actualitat (secció Notícies). Les genera cada dia tools/update-quiz.js (GitHub Models, capa gratuïta) amb verificació; també se n'hi poden afegir a mà. Han de ser sobre els fets, no sobre els mitjans. La primera resposta de 'a' és la correcta (l'app les barreja). Cada pregunta es fa servir durant 10 dies a partir de 'd'.",
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "questions": [
+    {
+      "d": "2026-12-09",
+      "t": "politica",
+      "q": "Quina acció ha pres Vox a nivell nacional respecte al vot CERA?",
+      "a": [
+        "Ha interposat recursos en diverses províncies per impugnar el resultat",
+        "Ha acceptat els resultats i no ha presentat cap recurs",
+        "Ha sol·licitat una revisió només a la província de Madrid",
+        "Ha abandonat el recurs després de la primera fase"
+      ],
+      "exp": "Vox ha interposat recursos contra el vot CERA a diverses províncies, argumentant un increment desproporcionat a favor del PSOE. Els recursos han generat retards en la entrega de credencials als diputats electes.",
+      "u": "https://www.abc.es/espana/vox-recurre-actas-voto-cera-provincias-junta-20261209115647-nt.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-09",
+      "t": "politica",
+      "q": "Quina acció ha pres el Govern en funcions respecte a les ajudes al cinema de Castilla i León?",
+      "a": [
+        "Ha portat el cas al Tribunal Constitucional per impugnar les ajudes",
+        "Ha aprovat les ajudes sense cap impugnació",
+        "Ha augmentat el finançament del cinema de la regió",
+        "Ha delegat la gestió de les ajudes a la comunitat autònoma"
+      ],
+      "exp": "El Govern en funcions ha interposat un recurs davant del Tribunal Constitucional per impugnar les ajudes al cinema de Castilla i León, considerant-les irregulars.",
+      "u": "https://www.abc.es/espana/castilla-leon/gobierno-funciones-lleva-constitucional-ayudas-cine-castilla-20261209131636-nt.html",
+      "auto": true
+    },
     {
       "d": "2026-12-08",
       "t": "politica",
@@ -547,77 +575,7 @@
       "exp": "El PP ha felicitat la dimissió de Sánchez i ha demanat que es mostri respecte, tal com es reflecteix en diversos titulars.",
       "u": "https://www.eldiario.es/politica/pp-felicita-dimision-pedro-sanchez-feijoo-pide-respeto-espana-pasa-pagina_1_13705071.html",
       "auto": true
-    },
-    {
-      "d": "2026-11-29",
-      "t": "politica",
-      "q": "Quina ha estat la taxa de participació a les eleccions generals del 29‑N segons els primers xifres publicades?",
-      "a": [
-        "45,7 % a les 14.00 hores",
-        "42,3 % a les 14.00 hores",
-        "48,1 % a les 14.00 hores",
-        "40,9 % a les 14.00 hores"
-      ],
-      "exp": "Els primers resultats de participació mostren un 45,7 % a les 14.00 hores, cinc punts més que l'any anterior.",
-      "u": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
-      "auto": true
-    },
-    {
-      "d": "2026-11-29",
-      "t": "territori",
-      "q": "Quin col·legi electoral ha estat el primer a constituir‑se a tota Espanya el dia 29‑N?",
-      "a": [
-        "Burriana (Castelló) a les 8.00 hores",
-        "Lugo a les 9.30 hores",
-        "Terrassa a les 7.45 hores",
-        "Alcobendas a les 8.15 hores"
-      ],
-      "exp": "Segons Europa Press i VilaWeb, la primera mesa electoral del país es va constituir a Burriana a les 8.00 hores.",
-      "u": "https://www.vilaweb.cat/noticies/una-mesa-electoral-borriana-primera-totes-estat-espanyol/",
-      "auto": true
-    },
-    {
-      "d": "2026-11-29",
-      "t": "politica",
-      "q": "Quina acció ha pres el PP davant una suposada ordre policial per retirar vots a Toledo?",
-      "a": [
-        "Ha denunciat la suposada ordre a la Junta Electoral Central",
-        "Ha sol·licitat la suspensió de les votacions a Toledo",
-        "Ha demanat la dimissió del jutge de la Junta Electoral",
-        "Ha organitzat una manifestació a la capital"
-      ],
-      "exp": "El Partit Popular ha presentat una denúncia formal a la Junta Electoral Central per una presumpta ordre policial que buscava retirar vots en cinc col·legis de Toledo.",
-      "u": "https://www.abc.es/espana/castilla-la-mancha/toledo/pp-denuncia-ante-junta-electoral-central-supuesta-20261129131715-nt.html",
-      "auto": true
-    },
-    {
-      "d": "2026-11-29",
-      "t": "politica",
-      "q": "Quina frase ha utilitzat Feijóo per incitar a la ciutadania a votar el 29‑N?",
-      "a": [
-        "Votau amb memòria i convicció",
-        "Votau amb por i incertesa",
-        "Votau només si us demanen",
-        "Votau sense cap motivació"
-      ],
-      "exp": "En diverses intervencions, Feijóo ha demanat als espanyols que vinguin a les urnes sense por, amb memòria i convicció.",
-      "u": "https://www.20minutos.es/nacional/feijoo-acude-votar-anima-hacerlo-sin-miedo-esta-noche-espana-va-tomar-una-decision-inapelable-que-todos-deben-aceptar_7067174_0.html",
-      "auto": true
-    },
-    {
-      "d": "2026-11-29",
-      "t": "politica",
-      "q": "Com ha definit Yolanda Díaz la jornada electoral del 29‑N?",
-      "a": [
-        "Un dia d'esperança i alegria",
-        "Un dia de confusió i incertesa",
-        "Un dia sense importància",
-        "Un dia de protestes i disturbis"
-      ],
-      "exp": "Yolanda Díaz ha qualificat la jornada com a un dia d'esperança i alegria en declaracions a 20minutos i Europa Press.",
-      "u": "https://www.20minutos.es/nacional/yolanda-diaz-vota-define-jornada-electoral-como-un-dia-esperanza_7067190_0.html",
-      "auto": true
     }
   ],
-  "updatedAuto": "2026-12-08"
+  "updatedAuto": "2026-12-09"
 }

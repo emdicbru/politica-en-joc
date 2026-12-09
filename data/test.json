@@ -1,361 +1,5 @@
 {
  "days": {
-  "2026-11-17": {
-   "v": 2,
-   "n": 10,
-   "model": "claude",
-   "questions": [
-    {
-     "k": "actualitat",
-     "t": "campanya",
-     "q": "Feijóo ha proposat una «llei de nets» basca. Qui podria votar a les eleccions autonòmiques amb aquesta mesura?",
-     "a": [
-      "Els exiliats pel terrorisme d'ETA",
-      "Els joves de 16 anys",
-      "Els emigrants a Amèrica",
-      "Els residents estrangers"
-     ],
-     "exp": "Feijóo va proposar a Pamplona una «llei de nets» perquè els exiliats bascos pel terrorisme d'ETA puguin votar a les eleccions autonòmiques.",
-     "u": "https://www.abc.es/espana/feijoo-propone-ley-nietos-vasca-voten-exiliados-20261116093459-nt.html",
-     "s": [
-      "ABC",
-      "El País",
-      "La Vanguardia"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "campanya",
-     "q": "Quina jornada laboral setmanal proposa el programa electoral del Front Ampli?",
-     "a": [
-      "32 hores",
-      "35 hores",
-      "37,5 hores",
-      "30 hores"
-     ],
-     "exp": "El Front Ampli ha presentat un programa que inclou la jornada laboral de 32 hores setmanals i la jubilació als 65 anys.",
-     "u": "https://www.infolibre.es/politica/jornada-laboral-32-horas-semana-jubilacion-65-anos-frente-amplio-presenta-programa-electoral_1_2240254.html",
-     "s": [
-      "infoLibre",
-      "20minutos",
-      "NacióDigital"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "habitatge",
-     "q": "Ada Colau condiciona el seu suport a un govern de Sánchez a una primera mesura sobre habitatge. Quina?",
-     "a": [
-      "Un decret per abaixar el lloguer",
-      "Un pla de construcció d'habitatge",
-      "Una rebaixa de l'IVA del lloguer",
-      "Un ajut als compradors joves"
-     ],
-     "exp": "Colau ha dit que un futur govern amb Sánchez hauria de començar amb un decret per abaixar el lloguer.",
-     "u": "https://www.europapress.es/nacional/noticia-colau-condiciona-futuro-gobierno-sanchez-primera-medida-sea-decreto-bajar-alquiler-20261116200020.html",
-     "s": [
-      "Europa Press",
-      "VilaWeb"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "internacional",
-     "q": "Quin servei ha informat la jutgessa que no té evidències que el Marroc instigués l'entrada massiva a Ceuta?",
-     "a": [
-      "El CNI",
-      "La Guàrdia Civil",
-      "Europol",
-      "La Policia Nacional"
-     ],
-     "exp": "El Centre Nacional d'Intel·ligència (CNI) ha comunicat a la jutgessa que no ha trobat evidències que l'entrada massiva fos instigada, planificada o coordinada pel Marroc.",
-     "u": "https://www.europapress.es/nacional/noticia-cni-no-ve-evidencias-entrada-masiva-ceuta-fuera-instigada-planeada-coordinada-marruecos-20261116125350.html",
-     "s": [
-      "Europa Press",
-      "eldiario.es"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "immigracio",
-     "q": "Quina comunitat autònoma ha triat Abascal per a una gira de campanya en plena arribada de cayucs?",
-     "a": [
-      "Canàries",
-      "Andalusia",
-      "Galícia",
-      "Balears"
-     ],
-     "exp": "Abascal ha començat una gira de campanya per Canàries, en un moment de repunt de l'arribada de cayucs.",
-     "u": "https://www.abc.es/espana/canarias/abascal-arranca-gira-canarias-pleno-repunte-migratorio-20261116210101-nt.html",
-     "s": [
-      "ABC",
-      "El País",
-      "El Mundo"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "economia",
-     "q": "Quina condonació demana Junts al PSOE que aprovi abans de les eleccions?",
-     "a": [
-      "La del FLA",
-      "La de l'IVA",
-      "La de l'IRPF",
-      "La de les hipoteques"
-     ],
-     "exp": "Miriam Nogueras ha emplaçat el PSOE a portar a la Diputació Permanent la condonació del deute del Fons de Liquiditat Autonòmica (FLA).",
-     "u": "https://www.vilaweb.cat/noticies/nogueras-desafia-el-psoe-a-votar-la-condonacio-del-fla-al-congres-espanyol/",
-     "s": [
-      "VilaWeb",
-      "NacióDigital",
-      "El Debate"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "geografia",
-     "q": "Quin estret separa la península Ibèrica del Marroc?",
-     "a": [
-      "Estret de Gibraltar",
-      "Estret de Bonifacio",
-      "Estret del Bòsfor",
-      "Canal de la Mànega"
-     ],
-     "exp": "L'estret de Gibraltar separa Espanya i el Marroc i connecta l'Atlàntic amb la Mediterrània.",
-     "u": "https://www.europapress.es/nacional/noticia-cni-no-ve-evidencias-entrada-masiva-ceuta-fuera-instigada-planeada-coordinada-marruecos-20261116125350.html",
-     "s": [
-      "Europa Press"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "geografia",
-     "q": "Quina és l'illa més gran de l'arxipèlag canari?",
-     "a": [
-      "Tenerife",
-      "Gran Canària",
-      "Fuerteventura",
-      "La Palma"
-     ],
-     "exp": "Tenerife és l'illa més gran de Canàries, amb uns 2.034 km².",
-     "u": "https://www.abc.es/espana/canarias/abascal-arranca-gira-canarias-pleno-repunte-migratorio-20261116210101-nt.html",
-     "s": [
-      "ABC"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "geografia",
-     "q": "Quin riu passa per Còrdova, on Sánchez farà un míting?",
-     "a": [
-      "El Guadalquivir",
-      "L'Ebre",
-      "El Tajo",
-      "El Duero"
-     ],
-     "exp": "El Guadalquivir travessa Còrdova i Sevilla i desemboca a l'Atlàntic.",
-     "u": "https://www.abc.es/espana/canarias/abascal-arranca-gira-canarias-pleno-repunte-migratorio-20261116210101-nt.html",
-     "s": [
-      "ABC"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "geografia",
-     "q": "Quina és la capital oficial d'Euskadi?",
-     "a": [
-      "Vitòria-Gasteiz",
-      "Bilbao",
-      "Donostia",
-      "Pamplona"
-     ],
-     "exp": "Vitòria-Gasteiz és la capital institucional d'Euskadi i seu del Govern basc.",
-     "u": "https://elpais.com/espana/elecciones-generales/2026-11-16/el-pp-propone-una-ley-de-nietos-para-que-los-exiliados-vascos-por-terrorismo-de-eta-puedan-votar-en-las-elecciones-autonomicas.html",
-     "s": [
-      "El País"
-     ]
-    }
-   ]
-  },
-  "2026-11-18": {
-   "v": 2,
-   "n": 10,
-   "model": "claude",
-   "questions": [
-    {
-     "k": "actualitat",
-     "t": "justicia",
-     "q": "Què ha exigit el Tribunal Suprem al Govern de cara a les eleccions del 29N?",
-     "a": [
-      "Certificar la seguretat del vot amb DNI electrònic",
-      "Ajornar l'escrutini a l'endemà",
-      "Ampliar el termini del vot per correu",
-      "Repetir el sorteig de les meses electorals"
-     ],
-     "exp": "El Suprem ha donat dos dies al Govern per certificar que els dispositius per votar amb el DNI electrònic són segurs.",
-     "u": "https://www.lavanguardia.com/politica/20261117/11686724/gobierno-da-dos-dias-gobierno-certifique-votar-dni-electronico-seguro.html",
-     "s": [
-      "La Vanguardia",
-      "El Mundo",
-      "Europa Press"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "immigracio",
-     "q": "A quina illa canària han arribat uns 10.000 migrants durant aquest novembre, segons el Govern?",
-     "a": [
-      "El Hierro",
-      "Lanzarote",
-      "Fuerteventura",
-      "La Gomera"
-     ],
-     "exp": "El Govern ha traslladat 9.500 dels uns 10.000 migrants arribats a El Hierro aquest novembre.",
-     "u": "https://www.20minutos.es/nacional/gobierno-ha-trasladado-otras-islas-peninsula-9-500-inmigrantes-los-10-000-llegados-hierro-noviembre_7062184_0.html",
-     "s": [
-      "El Mundo",
-      "20minutos"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "politica",
-     "q": "Quin tipus de govern ha proposat Rufián per a Catalunya si PP i Vox arriben a la Moncloa?",
-     "a": [
-      "Un govern de concentració",
-      "Un govern tecnocràtic",
-      "Un govern en minoria del PSC",
-      "Un govern de coalició només amb Junts"
-     ],
-     "exp": "Rufián ha proposat un govern de concentració a Catalunya; Junqueras ha demanat no precipitar-se i Illa l'ha rebutjat.",
-     "u": "https://www.vilaweb.cat/noticies/junqueras-sobre-la-proposta-de-rufian-dun-govern-de-concentracio-no-ens-precipitem/",
-     "s": [
-      "VilaWeb",
-      "ABC",
-      "El Mundo"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "campanya",
-     "q": "Quina mesura inclou el programa electoral de Podemos per al 29N?",
-     "a": [
-      "Penar amb presó les hores extra sense pagar",
-      "Abolir el salari mínim",
-      "Pujar la jornada a 45 hores",
-      "Privatitzar el transport públic"
-     ],
-     "exp": "El programa de Podemos proposa castigar penalment els empresaris que obliguin a fer hores extra sense pagar-les.",
-     "u": "https://www.lavanguardia.com/politica/20261117/11686526/pena-carcel-horas-extra-compensar-nacionalizar-repsol-programa-podemos.html",
-     "s": [
-      "La Vanguardia",
-      "eldiario.es",
-      "20minutos"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "politica",
-     "q": "Quin soci del Govern reclama aprovar abans del 29N el registre horari i la prestació per criança?",
-     "a": [
-      "Sumar",
-      "ERC",
-      "Junts",
-      "PNV"
-     ],
-     "exp": "Sumar (Yolanda Díaz) ho reclama, però Moncloa descarta aprovar-ho abans de les eleccions.",
-     "u": "https://www.elespanol.com/espana/politica/20261117/moncloa-rechaza-aprobar-registro-horario-prestacion-universal-crianza-reclama-yolanda-diaz/1003744461392_0.html",
-     "s": [
-      "El Español",
-      "ABC",
-      "La Vanguardia"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "campanya",
-     "q": "En quina revista del cor ha aparegut en portada Pedro Sánchez en plena campanya?",
-     "a": [
-      "Lecturas",
-      "¡Hola!",
-      "Pronto",
-      "Semana"
-     ],
-     "exp": "Sánchez surt a la portada de Lecturas amb una entrevista en plena campanya electoral.",
-     "u": "https://www.lavanguardia.com/politica/20261117/11686731/pedro-sanchez-portada-lecturas-imagino-mi-vida-begona.html",
-     "s": [
-      "La Vanguardia",
-      "20minutos",
-      "El Español"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "geografia",
-     "q": "Quina és la capital del Brasil, el país de Lula da Silva?",
-     "a": [
-      "Brasília",
-      "Rio de Janeiro",
-      "São Paulo",
-      "Salvador"
-     ],
-     "exp": "La capital del Brasil és Brasília, inaugurada el 1960.",
-     "u": "https://www.eldebate.com/espana/20261117/lula-da-silva-pide-sanchez-gane-elecciones-frente-riesgo-extrema-derecha_482014.html",
-     "s": [
-      "El Debate"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "geografia",
-     "q": "A quina província basca és Eibar, on Feijóo ha fet un acte de campanya?",
-     "a": [
-      "Gipuzkoa",
-      "Biscaia",
-      "Àlaba",
-      "Lapurdi"
-     ],
-     "exp": "Eibar és un municipi de Gipuzkoa.",
-     "u": "https://elpais.com/espana/elecciones-generales/2026-11-17/feijoo-junto-a-echeverria-en-eibar-no-nos-van-a-callar-no-vamos-a-dar-un-paso-atras-en-euskadi-ni-en-ningun-lugar-de-espana.html",
-     "s": [
-      "El País",
-      "20minutos"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "historia",
-     "q": "En quina província aragonesa hi ha el monestir de Sixena, d'on provenen unes pintures en disputa?",
-     "a": [
-      "Osca",
-      "Saragossa",
-      "Terol",
-      "Lleida"
-     ],
-     "exp": "El monestir de Sixena és a Villanueva de Sijena, a la província d'Osca (Aragó).",
-     "u": "https://www.vilaweb.cat/noticies/govern-paneque-sixena-sentencies-complir/",
-     "s": [
-      "VilaWeb"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "geografia",
-     "q": "Quina és la capital de Ruanda, país citat en el debat sobre centres de deportació?",
-     "a": [
-      "Kigali",
-      "Nairobi",
-      "Kampala",
-      "Bujumbura"
-     ],
-     "exp": "La capital de Ruanda és Kigali.",
-     "u": "https://www.ara.cat/politica/govern-espanyol-rebutja-creacio-d-centre-deportacio-migrants-ruanda-dubtosa-legalitat_25_5913462.html",
-     "s": [
-      "Ara"
-     ]
-    }
-   ]
-  },
   "2026-11-19": {
    "v": 2,
    "n": 10,
@@ -3870,8 +3514,189 @@
      ]
     }
    ]
+  },
+  "2026-12-09": {
+   "v": 2,
+   "n": 10,
+   "model": "claude",
+   "questions": [
+    {
+     "k": "actualitat",
+     "t": "internacional",
+     "q": "En quin estat federal alemany s'ha format el primer govern regional d'extrema dreta des de la Segona Guerra Mundial?",
+     "a": [
+      "Saxònia-Anhalt",
+      "Turíngia",
+      "Saxònia",
+      "Brandenburg"
+     ],
+     "exp": "L'AfD ha guanyat la votació al parlament de Saxònia-Anhalt i ha format el primer govern regional d'extrema dreta de l'Alemanya posterior a la Segona Guerra Mundial.",
+     "u": "https://www.20minutos.es/nacional/candidato-ultraderechista-afd-votacion-parlamento-gobierno-sajonia-anhalt_7070732_0.html",
+     "s": [
+      "20minutos",
+      "Ara",
+      "VilaWeb"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "politica",
+     "q": "Què considera «fonamental» Vox pactar amb el PP abans de decidir si entra o no al Govern d'Espanya?",
+     "a": [
+      "Un programa de govern",
+      "Les carteres ministerials",
+      "La presidència del Congrés",
+      "Els pressupostos"
+     ],
+     "exp": "Vox sosté que el fonamental és tancar un acord programàtic amb el PP i que entrar al Govern és secundari.",
+     "u": "https://www.20minutos.es/nacional/vox-sostiene-que-fundamental-es-pactar-un-programa-con-pp-es-secundario-si-entra-gobierno_7070785_0.html",
+     "s": [
+      "20minutos",
+      "Ara",
+      "NacióDigital"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "internacional",
+     "q": "A quin càrrec es presentarà Alexandria Ocasio-Cortez el 2028, després de descartar la candidatura presidencial?",
+     "a": [
+      "Senat dels EUA",
+      "Alcaldia de Nova York",
+      "Governació de Nova York",
+      "Presidència del Partit Demòcrata"
+     ],
+     "exp": "Ocasio-Cortez ha renunciat a la cursa presidencial del 2028 i ha anunciat que es presentarà al Senat.",
+     "u": "https://www.ara.cat/internacional/estats-units/alexandria-ocasio-cortez-descarta-candidatura-presidencial-anuncia-presentara-pel-senat-2028_1_5936681.html",
+     "s": [
+      "Ara",
+      "VilaWeb"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "politica",
+     "q": "Quin polític, exiliat des del 2017, torna aquests dies a Catalunya?",
+     "a": [
+      "Carles Puigdemont",
+      "Oriol Junqueras",
+      "Artur Mas",
+      "Quim Torra"
+     ],
+     "exp": "Carles Puigdemont torna aquesta setmana a Catalunya després de l'exili, amb una rebuda mobilitzada per entitats.",
+     "u": "https://www.vilaweb.cat/noticies/setmana-retorn-puigdemont-exili/",
+     "s": [
+      "ABC",
+      "VilaWeb"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "justicia",
+     "q": "Quin càrrec va ocupar Álvaro García Ortiz, a qui el Govern en funcions ha anunciat un indult?",
+     "a": [
+      "Fiscal general de l'Estat",
+      "Defensor del Poble",
+      "President del Tribunal Suprem",
+      "Director de la Guàrdia Civil"
+     ],
+     "exp": "El Govern en funcions de Pedro Sánchez ha anunciat l'indult a Álvaro García Ortiz, que va ser fiscal general de l'Estat.",
+     "u": "https://www.eldebate.com/espana/20261208/sanchez-preside-consejo-ministros-entre-93-advertencias-pp-anuncio-indulto-garcia-ortiz_489648.html",
+     "s": [
+      "El Debate",
+      "20minutos",
+      "El Español"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "politica",
+     "q": "Quin tipus de perfils diu que busca Feijóo per al seu Govern, sense exigir el carnet del PP?",
+     "a": [
+      "Tècnics amb experiència de gestió",
+      "Només dirigents del PP",
+      "Només alcaldes i presidents autonòmics",
+      "Exministres de governs anteriors"
+     ],
+     "exp": "Feijóo busca perfils tècnics i amb experiència de gestió i no demanarà el carnet d'afiliat del PP.",
+     "u": "https://www.20minutos.es/nacional/feijoo-busca-perfiles-tecnicos-con-experiencia-gestion-para-su-gobierno-los-que-no-pedira-carnet-afiliado-pp_7070749_0.html",
+     "s": [
+      "20minutos",
+      "Europa Press",
+      "El Debate"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "territori",
+     "q": "Què ha exigit la Comunitat de Madrid al Govern en funcions de Sánchez que paralitzi?",
+     "a": [
+      "La planificació hidrològica",
+      "Les oposicions docents",
+      "La llei d’habitatge",
+      "Els pressupostos"
+     ],
+     "exp": "Madrid demana al Govern en funcions que paralitzi la planificació hidrològica i els nous plans de conca.",
+     "u": "https://www.abc.es/espana/madrid/madrid-exige-gobierno-funciones-sanchez-paralice-planificacion-20261208161803-nt.html",
+     "s": [
+      "ABC",
+      "20minutos"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "geografia",
+     "q": "Quina és la capital de Saxònia-Anhalt, on l'AfD ha format govern?",
+     "a": [
+      "Magdeburg",
+      "Dresden",
+      "Erfurt",
+      "Leipzig"
+     ],
+     "exp": "Magdeburg és la capital de l'estat federal de Saxònia-Anhalt.",
+     "u": "https://www.20minutos.es/nacional/candidato-ultraderechista-afd-votacion-parlamento-gobierno-sajonia-anhalt_7070732_0.html",
+     "s": [
+      "20minutos",
+      "Ara"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "politica",
+     "q": "Com es diu la cambra baixa del Congrés dels Estats Units, de la qual forma part Ocasio-Cortez?",
+     "a": [
+      "Cambra de Representants",
+      "Senat",
+      "Parlament Federal",
+      "Cambra dels Comuns"
+     ],
+     "exp": "El Congrés dels EUA té dues cambres: el Senat i la Cambra de Representants, que és la baixa.",
+     "u": "https://www.ara.cat/internacional/estats-units/alexandria-ocasio-cortez-descarta-candidatura-presidencial-anuncia-presentara-pel-senat-2028_1_5936681.html",
+     "s": [
+      "Ara",
+      "VilaWeb"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "geografia",
+     "q": "Quin país fa frontera terrestre amb la ciutat autònoma de Melilla?",
+     "a": [
+      "Marroc",
+      "Algèria",
+      "Portugal",
+      "Mauritània"
+     ],
+     "exp": "Melilla, ciutat autònoma espanyola al nord d'Àfrica, només té frontera terrestre amb el Marroc.",
+     "u": "https://www.abc.es/espana/tres-furgonetas-trasladaban-votantes-residentes-marruecos-frontera-20261208013715-nt.html",
+     "s": [
+      "20minutos",
+      "ABC"
+     ]
+    }
+   ]
   }
  },
  "about": "Test d'actualitat del dia (secció Inici i Rànquing). El genera cada matí tools/update-test.js amb la IA de Cloudflare i una verificació. La primera resposta de 'a' és la correcta (l'app les barreja). 'k': actualitat o cultura.",
- "updated": 1796706269734
+ "updated": 1796792670290
 }

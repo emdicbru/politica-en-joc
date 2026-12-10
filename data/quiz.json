@@ -1,7 +1,49 @@
 {
   "about": "Preguntes del quiz de l'actualitat (secció Notícies). Les genera cada dia tools/update-quiz.js (GitHub Models, capa gratuïta) amb verificació; també se n'hi poden afegir a mà. Han de ser sobre els fets, no sobre els mitjans. La primera resposta de 'a' és la correcta (l'app les barreja). Cada pregunta es fa servir durant 10 dies a partir de 'd'.",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "questions": [
+    {
+      "d": "2026-12-10",
+      "t": "politica",
+      "q": "Quina acció ha anunciat el Partit Popular respecte a la derogació de les lleis d'Amnistia i Memòria Democràtica?",
+      "a": [
+        "Confirmarà la seva derogació",
+        "Les mantindrà sense canvis",
+        "Les ampliarà amb noves disposicions",
+        "Les delegarà a les comunitats autònomes"
+      ],
+      "exp": "Diversos mitjans informen que el PP ha declarat que derogarà tant la llei d'Amnistia com la de Memòria Democràtica, mantenint aquest compromís en la seva agenda política.",
+      "u": "https://elpais.com/espana/2026-12-10/el-pp-apuesta-a-que-el-23-de-diciembre-ya-habra-acuerdo-con-vox.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-10",
+      "t": "politica",
+      "q": "Quina declaració han fet el PP i Vox sobre l'estat de les seves negociacions després de les primeres reunions presencials?",
+      "a": [
+        "Han afirmat que van en la línia correcta",
+        "Han anunciat que les negociacions estan estancades",
+        "Han indicat que abandonaran les converses",
+        "Han declarat que no hi ha cap acord possible"
+      ],
+      "exp": "Després de les primeres reunions presencials, tant el PP com Vox han comunicat que les negociacions avancen en la línia correcta, segons diversos informes de premsa.",
+      "u": "https://www.elespanol.com/espana/politica/20261210/pp-vox-confirman-primeras-reuniones-equipos-conversaciones-van-linea-correcta/1003744490074_0.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-10",
+      "t": "internacional",
+      "q": "Quina crítica ha fet Vox al PP respecte a la seva postura en les negociacions europees?",
+      "a": [
+        "Vox ha reprovat al PP la seva postura en Europa i els acords amb els socialdemòcrates",
+        "Vox ha elogiat la postura del PP en les negociacions europees",
+        "Vox ha quedat neutral sobre la política europea del PP",
+        "Vox ha suggerit que el PP hauria de liderar les negociacions europees"
+      ],
+      "exp": "Segons diversos titulars, Vox ha criticat al PP per la seva postura i per acordar amb els socialdemòcrates en l'àmbit europeu, considerant-ho una desviació de la seva línia política.",
+      "u": "https://www.eldiario.es/politica/vox-critica-pp-acuerdos-socialdemocratas-bruselas-linea-opuesta-negociacion_1_13727003.html",
+      "auto": true
+    },
     {
       "d": "2026-12-09",
       "t": "politica",
@@ -505,77 +547,7 @@
       "exp": "Diversos mitjans informen que el PP ha establert un primer contacte amb el Govern en funcions per començar el procés de traspàs de poders.",
       "u": "https://www.eldebate.com/espana/20261201/gobierno-funciones-pp-mantienen-primer-contacto-traspaso-poderes_487524.html",
       "auto": true
-    },
-    {
-      "d": "2026-11-30",
-      "t": "politica",
-      "q": "Quina frase ha utilitzat Feijóo després de la dimissió de Pedro Sánchez?",
-      "a": [
-        "«España pasa página»",
-        "«Se acaban los muros»",
-        "«Ahora sólo hay que pensar en el pasado»",
-        "«Solo cabe respeto»"
-      ],
-      "exp": "Feijóo va dir que «España pasa página» en diverses declaracions després de la dimissió de Sánchez, com indiquen diversos mitjans.",
-      "u": "https://www.elespanol.com/espana/politica/20261130/feijoo-dimitir-sanchez-ahora-solo-pensar-pasado-no-repetirlo-acabaron-muros/1003744477887_0.html",
-      "auto": true
-    },
-    {
-      "d": "2026-11-30",
-      "t": "politica",
-      "q": "Què ha evitat declarar Abascal respecte a la seva possible entrada al govern?",
-      "a": [
-        "No ha desvelat si demanarà entrar al govern",
-        "Ha afirmat que entrarà al govern sense dubtes",
-        "Ha anunciat que es mantindrà en l’oposició",
-        "Ha declarat que només acceptarà un govern de coalició"
-      ],
-      "exp": "Abascal ha mantingut la incògnita sobre la seva intenció d’entrar al govern, tal com es reporta en diversos mitjans.",
-      "u": "https://www.20minutos.es/nacional/abascal-dice-que-dimision-sanchez-llega-ocho-anos-tarde-espera-un-juicio-justo-por-sus-crimenes_7067566_0.html",
-      "auto": true
-    },
-    {
-      "d": "2026-11-30",
-      "t": "politica",
-      "q": "Quina opinió ha expressat Abascal sobre la dimissió de Pedro Sánchez?",
-      "a": [
-        "La considera «ocho años tarde»",
-        "La considera «el moment oportú»",
-        "La considera «una oportunitat per al canvi»",
-        "La considera «una decisió inesperada»"
-      ],
-      "exp": "Abascal ha afirmat que la dimissió de Sánchez arriba «ocho años tarde», segons diversos informes.",
-      "u": "https://www.europapress.es/nacional/noticia-abascal-cree-dimision-sanchez-llega-ocho-anos-tarde-advierte-no-significa-impunidad-20261130133846.html",
-      "auto": true
-    },
-    {
-      "d": "2026-11-30",
-      "t": "politica",
-      "q": "Quin partit ha felicitat la dimissió de Pedro Sánchez mentre Feijóo demana respecte?",
-      "a": [
-        "El Partit Popular (PP)",
-        "Vox",
-        "Podemos",
-        "Esquerra Republicana de Catalunya (ERC)"
-      ],
-      "exp": "Després de la dimissió de Sánchez, el PP ha felicitat la decisió, mentre Feijóo ha demanat respecte.",
-      "u": "https://www.eldiario.es/politica/pp-felicita-dimision-pedro-sanchez-feijoo-pide-respeto-espana-pasa-pagina_1_13705071.html",
-      "auto": true
-    },
-    {
-      "d": "2026-11-30",
-      "t": "politica",
-      "q": "Quina acció ha pres el PP després de la dimissió de Pedro Sánchez, segons diversos mitjans?",
-      "a": [
-        "Ha felicitat la dimissió i ha demanat respecte",
-        "Ha organitzat una manifestació a favor del govern",
-        "Ha presentat una moció de censura contra el nou govern",
-        "Ha anunciat una nova coalició amb Vox"
-      ],
-      "exp": "El PP ha felicitat la dimissió de Sánchez i ha demanat que es mostri respecte, tal com es reflecteix en diversos titulars.",
-      "u": "https://www.eldiario.es/politica/pp-felicita-dimision-pedro-sanchez-feijoo-pide-respeto-espana-pasa-pagina_1_13705071.html",
-      "auto": true
     }
   ],
-  "updatedAuto": "2026-12-09"
+  "updatedAuto": "2026-12-10"
 }

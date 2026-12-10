@@ -3695,8 +3695,182 @@
      ]
     }
    ]
+  },
+  "2026-12-10": {
+   "v": 2,
+   "n": 10,
+   "model": "claude",
+   "questions": [
+    {
+     "k": "actualitat",
+     "t": "politica",
+     "q": "Quin dia es reuniran Sánchez i Feijóo a la Moncloa per començar el traspàs de poders?",
+     "a": [
+      "El 14 de desembre",
+      "El 11 de desembre",
+      "El 17 de desembre",
+      "El 21 de desembre"
+     ],
+     "exp": "El president en funcions i el líder del PP s'han citat a la Moncloa el dilluns 14 de desembre per començar a treballar en el traspàs de poders.",
+     "u": "https://www.lavanguardia.com/politica/20261209/11704003/sanchez-feijoo-reuniran-proximo-lunes-empezar-organizar-traspaso-poderes.html",
+     "s": [
+      "La Vanguardia",
+      "Europa Press"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "politica",
+     "q": "Qui ha presidit la primera reunió de la gestora del PSOE després de la marxa de Sánchez?",
+     "a": [
+      "Francina Armengol",
+      "Margarita Robles",
+      "Pilar Alegría",
+      "Yolanda Díaz"
+     ],
+     "exp": "Francina Armengol ha presidit la primera reunió de la comissió gestora del PSOE, que ha ajornat la decisió sobre el relleu de Sánchez.",
+     "u": "https://www.lavanguardia.com/politica/20261209/11704116/armengol-carga-pp-debut-frente-psoe-supieron-perder-ganar.html",
+     "s": [
+      "La Vanguardia",
+      "El Debate"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "campanya",
+     "q": "Quin organisme ha de resoldre els recursos de Vox contra el vot CERA, que frenen l'entrega d'actes als diputats?",
+     "a": [
+      "La Junta Electoral Central",
+      "El Tribunal Constitucional",
+      "El Tribunal Suprem",
+      "El Consell d'Estat"
+     ],
+     "exp": "La Junta Electoral Central resoldrà entre divendres i la setmana vinent els recursos de Vox sobre el vot dels residents a l'exterior.",
+     "u": "https://www.eldebate.com/espana/20261209/junta-electoral-resolvera-entre-viernes-proxima-semana-recursos-vox-sobre-voto-cera_489871.html",
+     "s": [
+      "El Debate",
+      "El País"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "internacional",
+     "q": "De quin territori deixarà de ser ministre principal Fabián Picardo el 17 de desembre?",
+     "a": [
+      "Gibraltar",
+      "Malta",
+      "Andorra",
+      "Mònaco"
+     ],
+     "exp": "Fabián Picardo deixarà el càrrec de ministre principal de Gibraltar el 17 de desembre.",
+     "u": "https://elpais.com/espana/2026-12-09/fabian-picardo-dejara-el-cargo-de-ministro-principal-de-gibraltar-el-17-de-diciembre.html",
+     "s": [
+      "El País",
+      "La Vanguardia"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "justicia",
+     "q": "Quin jutge investigarà de manera independent la causa de les «clavegueres» vinculada al PSOE?",
+     "a": [
+      "Santiago Pedraz",
+      "Manuel García-Castellón",
+      "Juan Carlos Peinado",
+      "Joaquín Aguirre"
+     ],
+     "exp": "El jutge de l'Audiència Nacional Santiago Pedraz ha acordat investigar de forma autònoma la peça de les «clavegueres».",
+     "u": "https://www.lavanguardia.com/politica/20261209/11703927/pedraz-investigara-manera-independiente-causa-cloaca-vinculada-psoe.html",
+     "s": [
+      "El Mundo",
+      "La Vanguardia"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "politica",
+     "q": "A quina institució es farà dissabte l'acte de benvinguda a Puigdemont arran del seu retorn a Catalunya?",
+     "a": [
+      "Parlament de Catalunya",
+      "Palau de la Generalitat",
+      "Ajuntament de Barcelona",
+      "Parlament Europeu"
+     ],
+     "exp": "La CUP assistirà a l'acte de benvinguda a Carles Puigdemont al Parlament, previst per dissabte.",
+     "u": "https://www.vilaweb.cat/noticies/cup-assistira-acte-benvinguda-puigdemont-parlament/",
+     "s": [
+      "VilaWeb",
+      "NacióDigital"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "immigracio",
+     "q": "Des de quina ciutat autònoma s'han fet els trasllats de menors migrants que Ayuso ha denunciat?",
+     "a": [
+      "Ceuta",
+      "Melilla",
+      "Las Palmas",
+      "Cadis"
+     ],
+     "exp": "Ayuso ha denunciat el delegat del Govern a Ceuta pels trasllats de menors migrants cap a la Comunitat de Madrid.",
+     "u": "https://www.lavanguardia.com/politica/20261209/11703897/ayuso-denuncia-delegado-gobierno-ceuta-envio-menores-migrantes.html",
+     "s": [
+      "La Vanguardia",
+      "infoLibre"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "historia",
+     "q": "Com es diu el parlament d'Israel, on el líder Eisenkot busca una majoria per desallotjar Netanyahu?",
+     "a": [
+      "Kenésset",
+      "Duma",
+      "Sejm",
+      "Majlis"
+     ],
+     "exp": "El parlament d'Israel és la Kenésset, de 120 escons.",
+     "u": "https://www.vilaweb.cat/noticies/eisenkot-acord-partit-ultraortodox-compta-majoria-fora-netanyahu/",
+     "s": [
+      "VilaWeb"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "geografia",
+     "q": "Quin estret comunica la Mediterrània i l'Atlàntic, just al costat de Gibraltar?",
+     "a": [
+      "L'estret de Gibraltar",
+      "L'estret de Messina",
+      "El Bòsfor",
+      "L'estret d'Ormuz"
+     ],
+     "exp": "L'estret de Gibraltar separa Europa i Àfrica i connecta la Mediterrània amb l'Atlàntic.",
+     "u": "https://elpais.com/espana/2026-12-09/fabian-picardo-dejara-el-cargo-de-ministro-principal-de-gibraltar-el-17-de-diciembre.html",
+     "s": [
+      "El País"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "historia",
+     "q": "Quin any va tornar de l'exili el president de la Generalitat Josep Tarradellas?",
+     "a": [
+      "1977",
+      "1975",
+      "1979",
+      "1981"
+     ],
+     "exp": "Josep Tarradellas va tornar a Catalunya el 23 d'octubre de 1977, després de dècades d'exili.",
+     "u": "https://www.vilaweb.cat/noticies/mas-defensa-que-el-retorn-de-puigdemont-repara-una-anomalia-pero-no-suposa-tornar-a-la-normalitat/",
+     "s": [
+      "VilaWeb"
+     ]
+    }
+   ]
   }
  },
  "about": "Test d'actualitat del dia (secció Inici i Rànquing). El genera cada matí tools/update-test.js amb la IA de Cloudflare i una verificació. La primera resposta de 'a' és la correcta (l'app les barreja). 'k': actualitat o cultura.",
- "updated": 1796792670290
+ "updated": 1796879063139
 }

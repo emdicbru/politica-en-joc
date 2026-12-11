@@ -1,7 +1,49 @@
 {
   "about": "Preguntes del quiz de l'actualitat (secció Notícies). Les genera cada dia tools/update-quiz.js (GitHub Models, capa gratuïta) amb verificació; també se n'hi poden afegir a mà. Han de ser sobre els fets, no sobre els mitjans. La primera resposta de 'a' és la correcta (l'app les barreja). Cada pregunta es fa servir durant 10 dies a partir de 'd'.",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "questions": [
+    {
+      "d": "2026-12-11",
+      "t": "internacional",
+      "q": "Què ha declarat Feijóo sobre les relacions d'Espanya amb Israel després de la visita d'Eisenkot?",
+      "a": [
+        "Ha felicitat a Eisenkot i ha promès una nova etapa de cooperació",
+        "Ha criticat la política d'Eisenkot i ha anunciat sancions",
+        "Ha mantingut una postura neutral i ha demanat més diàleg",
+        "Ha rebutjat qualsevol contacte amb Israel fins a noves eleccions"
+      ],
+      "exp": "Feijóo ha felicitat el ministre israelià Gadi Eisenkot i ha assegurat que Espanya iniciarà una nova etapa de relacions amb Israel, segons diversos mitjans espanyols.",
+      "u": "https://www.20minutos.es/nacional/feijoo-felicita-eisenkot-promete-una-nueva-etapa-las-relaciones-con-israel-trabajaremos-por-paz-oriente-medio_7072174_0.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-11",
+      "t": "politica",
+      "q": "Quin termini ha fixat Vox per que el nou govern comenci a funcionar i quina aportació ha promès?",
+      "a": [
+        "Un mes i mig, amb la incorporació de tècnics al govern",
+        "Tres mesos, amb la creació d'un nou ministeri d'energia",
+        "Sis setmanes, amb la reducció d'impostos per a petites empreses",
+        "Un any, amb la implementació d'un pla de reforma educativa"
+      ],
+      "exp": "Vox ha indicat que el govern ha d'estar operatiu en un termini d'un mes i mig i ha assegurat que aportarà perfils tècnics, encara que no ocupi càrrecs ministerials.",
+      "u": "https://www.eldebate.com/espana/20261211/vox-da-mes-medio-pp-poner-marcha-gobierno-promete-aportar-tecnicos-aunque-no-entre_490574.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-11",
+      "t": "parlament",
+      "q": "Quina decisió ha pres la Diputació Permanent un dia abans de la constitució de les noves Corts?",
+      "a": [
+        "Votar els últims decrets del govern de Sánchez",
+        "Aprovar una nova llei d'autonomia per a Catalunya",
+        "Convocar una consulta popular sobre la reforma electoral",
+        "Nombrar un nou president de la Diputació"
+      ],
+      "exp": "Segons diversos mitjans, la Diputació Permanent es reunirà per aprovar els darrers decrets del govern de Sánchez un dia abans de la formació de les noves Corts.",
+      "u": "https://www.20minutos.es/nacional/diputacion-permanente-se-reunira-para-votar-los-ultimos-decretos-sanchez-un-dia-antes-formacion-las-nuevas-cortes_7072245_0.html",
+      "auto": true
+    },
     {
       "d": "2026-12-10",
       "t": "politica",
@@ -549,5 +591,5 @@
       "auto": true
     }
   ],
-  "updatedAuto": "2026-12-10"
+  "updatedAuto": "2026-12-11"
 }

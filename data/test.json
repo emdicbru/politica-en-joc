@@ -3658,8 +3658,139 @@
      ]
     }
    ]
+  },
+  "2026-12-13": {
+   "v": 2,
+   "n": 8,
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+   "questions": [
+    {
+     "k": "actualitat",
+     "t": "politica",
+     "q": "Quin líder polític ha tornat a Catalunya després de 9 anys d'exili?",
+     "a": [
+      "Carles Puigdemont",
+      "Alberto Núñez Feijóo",
+      "Pedro Sánchez",
+      "Santiago Abascal"
+     ],
+     "exp": "Carles Puigdemont ha tornat a Catalunya després de 9 anys d'exili",
+     "u": "https://naciodigital.cat/politica/carles-puigdemont-trepitja-catalunya-en-llibertat-despres-de-nou-anys-dexili.html",
+     "s": [
+      "NacióDigital",
+      "Ara",
+      "La Vanguardia"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "territori",
+     "q": "Quin és el nom del poble natal de Carles Puigdemont on ha tornat després de 9 anys d'exili?",
+     "a": [
+      "Amer",
+      "Barcelona",
+      "Girona",
+      "Lleida"
+     ],
+     "exp": "Carles Puigdemont ha tornat al seu poble natal, Amer, després de 9 anys d'exili",
+     "u": "https://www.lavanguardia.com/politica/20261212/11706951/puigdemont-cierra-dia-regreso-catalunya-retorno-mas-personal-localidad-natal-amer.html",
+     "s": [
+      "La Vanguardia",
+      "VilaWeb",
+      "Ara"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "justicia",
+     "q": "Quin organisme ha desestimat els recursos de Vox sobre el vot exterior en 35 províncies?",
+     "a": [
+      "Junta Electoral Central",
+      "Tribunal Constitucional",
+      "Congrés dels Diputats",
+      "Senat"
+     ],
+     "exp": "La Junta Electoral Central ha desestimat els recursos de Vox sobre el vot exterior en 35 províncies",
+     "u": "https://www.elmundo.es/espana/2026/12/12/6b1d5338e9cf4ab07e8b4584.html",
+     "s": [
+      "El Mundo",
+      "infoLibre",
+      "Ara"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "politica",
+     "q": "Quina organització ha desestimat els recursos de Vox sobre el vot exterior en 35 províncies?",
+     "a": [
+      "Junta Electoral Central",
+      "Tribunal Constitucional",
+      "Tribunal Suprem",
+      "Consejo de Estado"
+     ],
+     "exp": "La Junta Electoral Central ha desestimat els recursos de Vox sobre el vot exterior en 35 províncies",
+     "u": "https://www.elmundo.es/espana/2026/12/12/6b1d5338e9cf4ab07e8b4584.html",
+     "s": [
+      "El Mundo",
+      "infoLibre",
+      "Ara"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "cultura",
+     "q": "Quin és el nom de la reina medieval que va allanar el camí per a la unió definitiva de Castella i Lleó?",
+     "a": [
+      "Berenguela",
+      "Isabel",
+      "Maria",
+      "Joana"
+     ],
+     "exp": "La reina Berenguela va allanar el camí per a la unió definitiva de Castella i Lleó",
+     "u": "https://www.eldebate.com/espana/castilla-y-leon/20261212/reina-berenguela-estratega-medieval-allano-camino-union-definitiva-castilla-leon_490745.html",
+     "s": [
+      "El Debate"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "cultura",
+     "q": "Quin és el nom del pintor que va immortalitzar el bombardeig de Gernika en una de les obres més famoses del segle XX?",
+     "a": [
+      "Pablo Picasso",
+      "Salvador Dalí",
+      "Joan Miró",
+      "Francisco Goya"
+     ],
+     "exp": "Pablo Picasso va immortalitzar el bombardeig de Gernika en una de les obres més famoses del segle XX"
+    },
+    {
+     "k": "cultura",
+     "t": "geografia",
+     "q": "Quin és el nom de la capital de Galícia?",
+     "a": [
+      "Santiago de Compostel·la",
+      "La Corunya",
+      "Lugo",
+      "Ourense"
+     ],
+     "exp": "La capital de Galícia es diu Santiago de Compostel·la"
+    },
+    {
+     "k": "cultura",
+     "t": "cultura",
+     "q": "Quin és el nom de l'arquitecte que va projectar la Sagrada Família de Barcelona?",
+     "a": [
+      "Antoni Gaudí",
+      "Lluís Domènech i Montaner",
+      "Josep Puig i Cadafalch",
+      "Enric Sagnier"
+     ],
+     "exp": "Antoni Gaudí va projectar la Sagrada Família de Barcelona"
+    }
+   ]
   }
  },
  "about": "Test d'actualitat del dia (secció Inici i Rànquing). El genera cada matí tools/update-test.js amb la IA de Cloudflare i una verificació. La primera resposta de 'a' és la correcta (l'app les barreja). 'k': actualitat o cultura.",
- "updated": 1797051868911
+ "updated": "2026-12-13"
 }

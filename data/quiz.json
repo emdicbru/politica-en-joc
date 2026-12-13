@@ -1,7 +1,119 @@
 {
   "about": "Preguntes del quiz de l'actualitat (secció Notícies). Les genera cada dia tools/update-quiz.js (GitHub Models, capa gratuïta) amb verificació; també se n'hi poden afegir a mà. Han de ser sobre els fets, no sobre els mitjans. La primera resposta de 'a' és la correcta (l'app les barreja). Cada pregunta es fa servir durant 10 dies a partir de 'd'.",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "questions": [
+    {
+      "d": "2026-12-13",
+      "t": "campanya",
+      "q": "Quina acció han pres el PP i Vox respecte a les negociacions per formar govern després del 29‑N?",
+      "a": [
+        "Han accelerat les negociacions per intentar tancar acords aquesta setmana",
+        "Han posat una pausa a les negociacions fins a gener",
+        "Han descartat qualsevol possibilitat d’acord i s’han replegat",
+        "Han sol·licitat una elecció anticipada per trencar el bloqueig"
+      ],
+      "exp": "Segons El Español (0) i 20minutos (8), el PP i Vox han intensificat les negociacions per tancar acords concretes durant la setmana següent.",
+      "u": "https://www.elespanol.com/espana/politica/20261213/ultima-hora-politica-directo-pp-vox-aceleran-negociaciones-intentar-cerrar-acuerdos-concretos-semana/1003744492691_10.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-13",
+      "t": "internacional",
+      "q": "Quina acció ha anunciat Álvarez de Toledo junt amb Corina Machado respecte a la dictadura de Delcy Rodríguez?",
+      "a": [
+        "Derribar la dictadura de Delcy com es va fer amb el mur de Sánchez",
+        "Negociar una nova aliança amb el govern de Delcy",
+        "Proposar sancions addicionals contra el govern de Delcy",
+        "Retirar el suport a les polítiques de Delcy sense canvis"
+      ],
+      "exp": "Álvarez de Toledo i Corina Machado han declarat que volen acabar amb la dictadura de Delcy Rodríguez, comparant-ho amb la caiguda del mur de Berlín (41, 53).",
+      "u": "https://www.20minutos.es/nacional/alvarez-toledo-junto-corina-machado-vamos-derribar-dictadura-delcy-derribamos-muro-sanchez_7072699_0.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-13",
+      "t": "politica",
+      "q": "Quina promesa ha fet Santiago Abascal sobre el tipus de canvi que vol portar a Espanya?",
+      "a": [
+        "Promet un canvi profund però tranquil",
+        "Promet una revolució radical i immediata",
+        "Promet mantenir l’estatus quo sense reformes",
+        "Promet una política d’obertura migratòria massiva"
+      ],
+      "exp": "Abascal ha repetit en diversos mitjans (El Español 16, 20minutos 55, El Debate 66) que el seu objectiu és un canvi “profund però tranquil”.",
+      "u": "https://www.elespanol.com/espana/politica/20261213/abascal-converge-feijoo-italia-ofrece-conversar-socialdemocracia-promete-cambio-profundo-tranquilo/1003744492653_0.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-13",
+      "t": "politica",
+      "q": "Quina decisió ha pres la Junta Electoral Central respecte als recursos de Vox sobre el vot exterior?",
+      "a": [
+        "Ha desestimat tots els recursos i ha ordenat proclamar els diputats electes",
+        "Ha acceptat alguns recursos i anul·lat part del vot exterior",
+        "Ha posat en suspensió el recompte fins a nova revisió judicial",
+        "Ha delegat la decisió a les comissions provincials"
+      ],
+      "exp": "Diversos mitjans (El Español 90, 20minutos 102, Europa Press 106) informen que la JEC ha rebutjat tots els recursos de Vox i ha ordenat la proclamació dels diputats electes.",
+      "u": "https://www.elmundo.es/espana/2026/12/12/6b1d5338e9cf4ab07e8b4584.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-13",
+      "t": "politica",
+      "q": "Com ha descrito 20minutos el govern que pretén formar Feijóo?",
+      "a": [
+        "Un govern de centrodreta reformista",
+        "Una coalició d’esquerra radical",
+        "Un govern d’extrema dreta sense moderació",
+        "Una administració de transició conservadora"
+      ],
+      "exp": "Segons 20minutos (40) i Ara (6), Feijóo apunta a un govern de centre-dreta amb caràcter reformista.",
+      "u": "https://www.20minutos.es/nacional/feijoo-revela-formara-gobierno-centroderecha-reformista-defendera-politica-europea-refuerzo-fronterizo_7072700_0.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-13",
+      "t": "internacional",
+      "q": "Quina ha estat la cobertura internacional del retorn de Puigdemont?",
+      "a": [
+        "Ha generat una gran ressò en la premsa internacional",
+        "Ha passat desapercebuda a nivell mundial",
+        "Ha estat condemnada per tots els mitjans estrangers",
+        "Ha estat ignorada per la comunitat internacional"
+      ],
+      "exp": "El retorn de Puigdemont ha estat destacat per la premsa internacional (VilaWeb 36) i ha estat objecte de cobertura a mitjans com El Mundo (80).",
+      "u": "https://www.vilaweb.cat/noticies/gran-resso-en-la-premsa-internacional-del-retorn-del-president-puigdemont/",
+      "auto": true
+    },
+    {
+      "d": "2026-12-13",
+      "t": "internacional",
+      "q": "Quina pressió ha exercit Vox sobre el PP respecte a les aliances d'Espanya a Europa?",
+      "a": [
+        "Vox pressiona al PP per canviar les aliances d'Espanya a Europa",
+        "Vox demana al PP que mantingui les aliances actuals sense canvis",
+        "Vox proposa una nova aliança amb el partit socialista europeu",
+        "Vox es mostra neutral respecte a les aliances europees del PP"
+      ],
+      "exp": "El Mundo (34) i 20minutos (8) informen que Vox ha pressionat al PP per modificar les aliances europees d'Espanya.",
+      "u": "https://www.elmundo.es/espana/2026/12/13/6b1d7d3be85eced1338b45a0.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-13",
+      "t": "campanya",
+      "q": "Quina ha declarat el PP sobre l’estat de les negociacions amb Vox per a formar govern?",
+      "a": [
+        "El PP treballa en un acord sòlid i estable per governar Espanya",
+        "El PP ha abandonat les negociacions i buscarà altres socis",
+        "El PP ha posat una pausa indefinida a les converses amb Vox",
+        "El PP ha acceptat una coalició minoritària sense Vox"
+      ],
+      "exp": "El Debate (107) indica que el PP afirma treballar en un acord sòlid i estable, mentre El Español (0) destaca que les negociacions s’estan accelerant per tancar acords concretes.",
+      "u": "https://www.eldebate.com/espana/andalucia/malaga/20261212/bendodo-anuncia-pp-trabaja-acuerdo-solido-estable-gobernar-espana_491051.html",
+      "auto": true
+    },
     {
       "d": "2026-12-12",
       "t": "politica",
@@ -505,63 +617,7 @@
       "exp": "Dos mitjans informen que una jutgessa ha rebutjat la denúncia presentada per Begoña Gómez contra el PP per l’ús d’un vídeo creat amb intel·ligència artificial, considerant-lo una expressió de llibertat d’expressió.",
       "u": "https://www.eldebate.com/espana/20261204/jueza-rechaza-denuncia-begona-gomez-pp-videos-ia-libertad-expresion_488497.html",
       "auto": true
-    },
-    {
-      "d": "2026-12-03",
-      "t": "politica",
-      "q": "Quin dia ha anunciat Vox que vol culminar les negociacions per formar govern amb el PP?",
-      "a": [
-        "Desembre",
-        "Octubre",
-        "Novembre",
-        "Gener"
-      ],
-      "exp": "Vox ha indicat que pretén acabar les negociacions amb el PP al mes de desembre, segons diversos mitjans.",
-      "u": "https://naciodigital.cat/politica/vox-planteja-enllestir-la-negociacio-amb-el-pp-al-desembre.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-03",
-      "t": "justicia",
-      "q": "Quina ha estat la resposta del PP a la petició d’investigació de la UCO sobre Pedro Sánchez?",
-      "a": [
-        "Ha avisat que no hi haurà amnistia ni indult per a Sánchez",
-        "Ha acceptat col·laborar amb la investigació",
-        "Ha demanat la dimissió de Sánchez",
-        "Ha ignorat la petició"
-      ],
-      "exp": "El PP ha declarat que, davant la investigació de la UCO, no es concediran amnisties ni indult per a Sánchez.",
-      "u": "https://www.abc.es/espana/pp-avisa-sanchez-tras-peticion-investigacion-uco-20261202143632-nt.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-03",
-      "t": "justicia",
-      "q": "Quina ha estat la postura de la UCO respecte al paper de Pedro Sánchez en el cas Leire Díez?",
-      "a": [
-        "Ha qualificat el seu paper com a rellevant i de responsabilitat",
-        "Ha exonerat completament Sánchez",
-        "No ha trobat cap evidència",
-        "Ha suggerit una possible absolució"
-      ],
-      "exp": "Diversos informes de la UCO assenyalen que Pedro Sánchez té un paper rellevant i de responsabilitat en la trama del cas Leire Díez.",
-      "u": "https://www.abc.es/espana/uco-responsabilidad-directa-sanchez-cloacas-pide-juez-20261202135248-nt.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-03",
-      "t": "politica",
-      "q": "Quin esdeveniment ha organitzat Vox per al Dia de la Constitució després de la sortida de Sánchez?",
-      "a": [
-        "Participació per primera vegada en actes institucionals",
-        "Un manifest a Madrid",
-        "Una campanya de recollida de signatures",
-        "Un debat televisat"
-      ],
-      "exp": "Vox ha anunciat que participaria per primera vegada en actes institucionals el Dia de la Constitució després de la dimissió de Sánchez.",
-      "u": "https://www.europapress.es/nacional/noticia-vox-pone-fin-ausencia-actos-institucionales-acudira-actos-dia-constitucion-20261202172042.html",
-      "auto": true
     }
   ],
-  "updatedAuto": "2026-12-12"
+  "updatedAuto": "2026-12-13"
 }

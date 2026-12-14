@@ -1,178 +1,5 @@
 {
  "days": {
-  "2026-11-22": {
-   "v": 2,
-   "n": 10,
-   "model": "claude",
-   "questions": [
-    {
-     "k": "actualitat",
-     "t": "campanya",
-     "q": "En quina illa va fer Pedro Sánchez un míting el 21 de novembre?",
-     "a": [
-      "Gran Canària",
-      "Tenerife",
-      "Lanzarote",
-      "Fuerteventura"
-     ],
-     "exp": "Sánchez va demanar «votar amb força» en un míting a Las Palmas de Gran Canaria, a una setmana del 29N.",
-     "u": "https://www.abc.es/espana/canarias/sanchez-pide-votar-fuerza-gran-canaria-mandar-20261121202516-nt.html",
-     "s": [
-      "ABC",
-      "El Debate"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "campanya",
-     "q": "Quin expresident del Govern ha avançat que votarà en blanc el 29N?",
-     "a": [
-      "Felipe González",
-      "José Luis Rodríguez Zapatero",
-      "José María Aznar",
-      "Mariano Rajoy"
-     ],
-     "exp": "Felipe González ha anunciat que votarà en blanc, i José Bono li ha demanat que ho reconsideri.",
-     "u": "https://elpais.com/espana/elecciones-generales/2026-11-21/bono-conmina-a-gonzalez-a-reconsiderar-su-voto-en-blanco-el-psoe-te-debe-mucho-pero-tu-mas-al-psoe.html",
-     "s": [
-      "El País",
-      "La Vanguardia"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "immigracio",
-     "q": "Quin concepte va defensar Abascal a Alacant dient que «li sona a música celestial»?",
-     "a": [
-      "La remigració",
-      "La regularització extraordinària",
-      "El reagrupament familiar",
-      "L'arrelament social"
-     ],
-     "exp": "Abascal va defensar la «remigració» en un acte a Alacant.",
-     "u": "https://elpais.com/espana/elecciones-generales/2026-11-21/abascal-en-alicante-la-remigracion-me-suena-a-musica-celestial.html",
-     "s": [
-      "El País",
-      "20minutos"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "campanya",
-     "q": "En quina ciutat va fer Feijóo un gran acte de campanya el 21 de novembre?",
-     "a": [
-      "València",
-      "Saragossa",
-      "Múrcia",
-      "Sevilla"
-     ],
-     "exp": "Feijóo va fer un gran acte a València, on el PP va mobilitzar milers de persones de la Comunitat Valenciana.",
-     "u": "https://www.eldebate.com/espana/comunidad-valenciana/20261121/provincia-castellon-moviliza-2000-personas-valencia-aupar-feijoo_483667.html",
-     "s": [
-      "El Debate",
-      "VilaWeb"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "campanya",
-     "q": "Amb quin líder va comparar Sánchez la mobilització que demana per al 29N?",
-     "a": [
-      "Lula da Silva",
-      "Gustavo Petro",
-      "Gabriel Boric",
-      "Claudia Sheinbaum"
-     ],
-     "exp": "Sánchez va demanar una mobilització com la que va portar Lula a la presidència del Brasil.",
-     "u": "https://www.eldebate.com/espana/20261121/sanchez-pide-votar-memoria-exilio-republicano-movilizacion-como-aupo-lula_483722.html",
-     "s": [
-      "El Debate",
-      "20minutos"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "habitatge",
-     "q": "Quin tema solen situar els baròmetres del CIS com el principal problema del país?",
-     "a": [
-      "L'habitatge",
-      "L'atur",
-      "La sanitat",
-      "La corrupció"
-     ],
-     "exp": "L'habitatge apareix com el principal problema per a la ciutadania en els baròmetres del CIS i és un dels temes centrals de la campanya.",
-     "u": "https://www.lavanguardia.com/politica/20261122/11690020/mayoria-quiere-nuevo-gobierno-centre-vivienda.html",
-     "s": [
-      "La Vanguardia",
-      "El Salto"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "geografia",
-     "q": "Quina és la capital de Bahrain, país afectat per la guerra de l'Iran?",
-     "a": [
-      "Manama",
-      "Doha",
-      "Abu Dhabi",
-      "Mascate"
-     ],
-     "exp": "Manama és la capital de Bahrain, un petit estat insular del golf Pèrsic.",
-     "u": "https://www.vilaweb.cat/noticies/bahrain-guerra-iran-repressio-xiita/",
-     "s": [
-      "VilaWeb"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "geografia",
-     "q": "En quina província aragonesa se situa el monestir de Sixena?",
-     "a": [
-      "Osca",
-      "Saragossa",
-      "Terol",
-      "Lleida"
-     ],
-     "exp": "El monestir de Sixena és a Villanueva de Sijena, a la província d'Osca (Aragó).",
-     "u": "https://naciodigital.cat/politica/el-govern-darago-considera-inacceptables-les-critiques-durtasun-al-trasllat-de-pintures-de-sixena-2026-11-21.html",
-     "s": [
-      "NacióDigital"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "historia",
-     "q": "En quin any va acabar la Guerra Civil, que va provocar l'exili republicà?",
-     "a": [
-      "1939",
-      "1936",
-      "1941",
-      "1945"
-     ],
-     "exp": "La Guerra Civil va acabar l'1 d'abril de 1939 amb la victòria franquista, i milers de republicans van marxar a l'exili.",
-     "u": "https://www.20minutos.es/nacional/sanchez-pide-votar-por-memoria-exilio-republicano-ante-involucion-pp-vox_7064139_0.html",
-     "s": [
-      "20minutos"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "geografia",
-     "q": "Quina és la capital del Brasil, país de Lula da Silva?",
-     "a": [
-      "Brasília",
-      "Rio de Janeiro",
-      "São Paulo",
-      "Salvador"
-     ],
-     "exp": "Brasília és la capital federal del Brasil des de 1960.",
-     "u": "https://www.eldebate.com/espana/20261121/sanchez-pide-votar-memoria-exilio-republicano-movilizacion-como-aupo-lula_483722.html",
-     "s": [
-      "El Debate"
-     ]
-    }
-   ]
-  },
   "2026-11-23": {
    "v": 2,
    "n": 10,
@@ -3789,8 +3616,184 @@
      "exp": "Antoni Gaudí va projectar la Sagrada Família de Barcelona"
     }
    ]
+  },
+  "2026-12-14": {
+   "v": 2,
+   "n": 10,
+   "model": "claude",
+   "questions": [
+    {
+     "k": "actualitat",
+     "t": "politica",
+     "q": "Què ha demanat Feijóo a Sánchez que designi per preparar el traspàs de poders?",
+     "a": [
+      "Un equip negociador",
+      "Una comissió d'investigació",
+      "Un portaveu únic",
+      "Un govern de transició"
+     ],
+     "exp": "Feijóo ha demanat a Sánchez, en la reunió a La Moncloa, designar formalment un equip negociador per al traspàs de poders i intercanviar documentació.",
+     "u": "https://www.lavanguardia.com/politica/20261213/11707347/feijoo-pedira-sanchez-crear-equipo-negociador-traspaso-poderes.html",
+     "s": [
+      "La Vanguardia",
+      "El Español",
+      "eldiario.es"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "parlament",
+     "q": "Quins dos partits estudien formar un grup parlamentari compartit al Congrés, amb el vistiplau del PP?",
+     "a": [
+      "PNV i Coalición Canaria",
+      "ERC i Bildu",
+      "Junts i PNV",
+      "Compromís i BNG"
+     ],
+     "exp": "El PNV i Coalición Canaria volen formar grup compartit al Congrés i el PP ha dit que no hi posarà obstacles.",
+     "u": "https://www.europapress.es/nacional/noticia-pp-no-pondra-obstaculos-pnv-cc-formen-grupo-congreso-lazos-partido-clavijo-20261213112950.html",
+     "s": [
+      "Europa Press",
+      "20minutos",
+      "La Vanguardia"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "internacional",
+     "q": "A partir de gener de 2027, quin consolat cubà assumirà els tràmits dels de Sevilla i Santiago de Compostela?",
+     "a": [
+      "El de Madrid",
+      "El de Barcelona",
+      "El de Las Palmas",
+      "L'ambaixada a Lisboa"
+     ],
+     "exp": "Cuba ha anunciat el tancament dels consolats de Sevilla i Santiago de Compostela; els seus tràmits passaran al Consolat General de Madrid.",
+     "u": "https://www.elmundo.es/espana/2026/12/13/6b1effd7e85ece35608b4586.html",
+     "s": [
+      "El Mundo",
+      "Diario de Cuba"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "habitatge",
+     "q": "En quin municipi alacantí hi ha la platja de Babilonia, amb cases afectades per ordres d'enderroc de Costes?",
+     "a": [
+      "Guardamar del Segura",
+      "Dénia",
+      "Torrevieja",
+      "Santa Pola"
+     ],
+     "exp": "Les cases històriques de la platja de Babilonia són a Guardamar del Segura; la Generalitat Valenciana demana que no s'enderroquin.",
+     "u": "https://www.eldebate.com/espana/comunidad-valenciana/20261213/generalitat-exige-gobierno-no-derribe-viviendas-babilonia-historia-no-puede-terminar-notificacion-antes-navidad_491240.html",
+     "s": [
+      "El Debate",
+      "El Español"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "parlament",
+     "q": "De quin càrrec s'ha acomiadat Francina Armengol abans de la constitució de les noves Corts?",
+     "a": [
+      "Presidenta del Congrés",
+      "Presidenta del Senat",
+      "Presidenta del Govern balear",
+      "Ministra d'Hisenda"
+     ],
+     "exp": "Armengol s'ha acomiadat de la ciutadania com a presidenta del Congrés dels Diputats, càrrec que exerceix fins que es constitueixin les noves Corts.",
+     "u": "https://www.europapress.es/nacional/noticia-armengol-despide-ciudadania-presidenta-congreso-pide-no-revoquen-avances-mandato-20261211113958.html",
+     "s": [
+      "Europa Press",
+      "El País"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "internacional",
+     "q": "De quin país eren set alts càrrecs polítics i policials que la Policia va identificar a la frontera de Ceuta?",
+     "a": [
+      "Marroc",
+      "Algèria",
+      "Mauritània",
+      "Portugal"
+     ],
+     "exp": "La Policia va identificar set alts càrrecs polítics i policials marroquins a la frontera de Ceuta durant l'entrada massiva.",
+     "u": "https://www.europapress.es/nacional/noticia-policia-identifica-siete-altos-cargos-politicos-policiales-marroquies-frontera-ceuta-entrada-20261211132624.html",
+     "s": [
+      "Europa Press",
+      "20minutos"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "cultura",
+     "q": "Quina institució, amb seu a Madrid, és responsable del Diccionario de la lengua española?",
+     "a": [
+      "Reial Acadèmia Espanyola",
+      "Institut Cervantes",
+      "Institut d'Estudis Catalans",
+      "Reial Acadèmia de la Història"
+     ],
+     "exp": "La Reial Acadèmia Espanyola (RAE) elabora el diccionari de referència del castellà i compta amb acadèmics com el periodista Álex Grijelmo, elegit per a la cadira «o».",
+     "u": "https://www.20minutos.es/nacional/periodista-escritor-alex-grijelmo-ingresa-rae-para-ocupar-silla_7072831_0.html",
+     "s": [
+      "20minutos",
+      "El Español"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "geografia",
+     "q": "Quina és la capital de Cuba, país que tanca consolats a Espanya?",
+     "a": [
+      "L'Havana",
+      "Santiago de Cuba",
+      "Camagüey",
+      "Santa Clara"
+     ],
+     "exp": "L'Havana és la capital de Cuba i la seva ciutat més poblada.",
+     "u": "https://www.elmundo.es/espana/2026/12/13/6b1effd7e85ece35608b4586.html",
+     "s": [
+      "El Mundo"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "geografia",
+     "q": "Quina és la capital del Marroc, país veí de Ceuta i Melilla?",
+     "a": [
+      "Rabat",
+      "Casablanca",
+      "Marràqueix",
+      "Tànger"
+     ],
+     "exp": "Rabat és la capital administrativa del Marroc, tot i que Casablanca és la ciutat més gran.",
+     "u": "https://www.20minutos.es/nacional/policia-cree-que-crisis-ceuta-pudo-ser-una-jugada-parte-gobierno-marroqui-pugna-por-sucesion-mohamed-vi_7071893_0.html",
+     "s": [
+      "20minutos"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "geografia",
+     "q": "Quin riu desemboca al Mediterrani prop de Guardamar, al sud d'Alacant?",
+     "a": [
+      "El Segura",
+      "El Xúquer",
+      "El Túria",
+      "El Vinalopó"
+     ],
+     "exp": "El Segura desemboca a la Mediterrània a Guardamar del Segura, municipi que li dona el nom.",
+     "u": "https://www.eldebate.com/espana/comunidad-valenciana/20261213/generalitat-exige-gobierno-no-derribe-viviendas-babilonia-historia-no-puede-terminar-notificacion-antes-navidad_491240.html",
+     "s": [
+      "El Debate"
+     ]
+    }
+   ]
   }
  },
  "about": "Test d'actualitat del dia (secció Inici i Rànquing). El genera cada matí tools/update-test.js amb la IA de Cloudflare i una verificació. La primera resposta de 'a' és la correcta (l'app les barreja). 'k': actualitat o cultura.",
- "updated": "2026-12-13"
+ "updated": 1797224676503
 }

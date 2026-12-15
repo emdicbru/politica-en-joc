@@ -1,7 +1,63 @@
 {
   "about": "Preguntes del quiz de l'actualitat (secció Notícies). Les genera cada dia tools/update-quiz.js (GitHub Models, capa gratuïta) amb verificació; també se n'hi poden afegir a mà. Han de ser sobre els fets, no sobre els mitjans. La primera resposta de 'a' és la correcta (l'app les barreja). Cada pregunta es fa servir durant 10 dies a partir de 'd'.",
-  "updated": "2026-12-13",
+  "updated": "2026-12-15",
   "questions": [
+    {
+      "d": "2026-12-15",
+      "t": "politica",
+      "q": "Quina acció ha pres Feijóo respecte a la inclusió de Vox en el traspàs de poders?",
+      "a": [
+        "Ha inclòs Vox al traspàs de poders",
+        "Ha exclòs Vox del traspàs de poders",
+        "Ha mantingut Vox al marge del traspàs de poders",
+        "Ha demanat a Vox que abandonés el traspàs de poders"
+      ],
+      "exp": "Diversos mitjans informen que Feijóo ha decidit incorporar Vox a les converses i equips del traspàs de poders entre el Govern i el PP.",
+      "u": "https://www.europapress.es/nacional/noticia-feijoo-propone-vox-forme-parte-traspaso-poderes-abascal-designara-persona-partido-20261214144616.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-15",
+      "t": "internacional",
+      "q": "Quina decisió ha pres la Unió Europea respecte a les sancions contra Delcy Rodríguez a petició d'Espanya?",
+      "a": [
+        "Ha posposat la votació sobre les sancions",
+        "Ha aprovat immediatament les sancions",
+        "Ha cancel·lat les sancions de manera definitiva",
+        "Ha augmentat les sancions contra ella"
+      ],
+      "exp": "Segons diversos titulars, la UE ha ajornat la votació per a l'extensió de les sancions contra la ministra veneçolana Delcy Rodríguez després de la sol·licitud del govern espanyol.",
+      "u": "https://elpais.com/espana/2026-12-14/bruselas-acepta-la-peticion-de-espana-de-posponer-la-votacion-sobre-las-sanciones-contra-delcy-rodriguez.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-15",
+      "t": "territori",
+      "q": "Què ha fet Carles Puigdemont després de la mort de Pasqual Maragall?",
+      "a": [
+        "Ha cancel·lat tots els actes previstos per al seu retorn",
+        "Ha avançat la data del seu retorn",
+        "Ha mantingut la programació original sense canvis",
+        "Ha organitzat una manifestació en honor del president"
+      ],
+      "exp": "Diversos mitjans indiquen que Puigdemont ha suspès les activitats i actes programats per al seu retorn a causa del dol oficial per la mort de Maragall.",
+      "u": "https://www.eldebate.com/espana/cataluna/20261214/puigdemont-cancela-todos-actos-previstos-celebrar-retorno-muerte-maragall_491538.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-15",
+      "t": "politica",
+      "q": "Quines són les sis àrees sobre les quals Feijóo ha demanat informació a Sánchez en el marc del traspàs de poders?",
+      "a": [
+        "Contabilitat pública, Gibraltar, Ceuta, Sàhara, Europa i Marruec",
+        "Educació, Salut, Habitatge, Transport, Cultura i Turisme",
+        "Política exterior, Defensa, Energia, Medi ambient, Agricultura i Pesca",
+        "Justícia, Seguretat, Treball, Economia, Tecnologia i Innovació"
+      ],
+      "exp": "Segons diversos informes, Feijóo ha sol·licitat a Sánchez informació detallada sobre les comptes públiques, la situació de Gibraltar, la qüestió de Ceuta i el Sàhara, així com temes relacionats amb Europa i Marruec.",
+      "u": "https://www.20minutos.es/nacional/feijoo-concentra-politica-exterior-las-cuentas-publicas-sus-principales-exigencias-sanchez-para-traspaso_7073221_0.html",
+      "auto": true
+    },
     {
       "d": "2026-12-13",
       "t": "campanya",
@@ -519,105 +575,7 @@
       "exp": "Vox ha sol·licitat a la Junta Electoral de Melilla que anul·li els vots emesos en cinc taules situades en barris amb majoria musulmana, considerant-les irregulars.",
       "u": "https://www.eldebate.com/espana/20261205/vox-pide-junta-electoral-melilla-anular-votos-cinco-mesas-barrios-mayoria-musulmana_489069.html",
       "auto": true
-    },
-    {
-      "d": "2026-12-05",
-      "t": "politica",
-      "q": "Quin partit ha ofert a Vox quatre ministeris i una vicepresidència dins del projecte de govern?",
-      "a": [
-        "El Partit Popular",
-        "Vox",
-        "El PSOE",
-        "Junts per Catalunya"
-      ],
-      "exp": "Segons diversos mitjans, el PP ha proposat a Vox ocupar quatre carteres ministerials i una vicepresidència en les negociacions per formar govern.",
-      "u": "https://www.eldebate.com/espana/20261205/pp-ofrece-vox-cuatro-ministerios-abascal-ocuparia-vicepresidencia-nuevo-gobierno_488668.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-05",
-      "t": "politica",
-      "q": "Quina acció ha pres el Partit Popular a Melilla per investigar una possible compra de vots?",
-      "a": [
-        "Ha presentat un escrit a la Junta Electoral i ha considerat recórrer per la via penal",
-        "Ha organitzat una manifestació a la capital",
-        "Ha sol·licitat la dimissió del president de la Junta Electoral",
-        "Ha demanat la suspensió del procés electoral"
-      ],
-      "exp": "El PP ha interposat un escrit davant la Junta Electoral de Melilla i ha valorat acudir a la via penal per la suposta compra de vots.",
-      "u": "https://www.elespanol.com/espana/politica/20261205/pp-melilla-presenta-escrito-junta-electoral-esclarecer-todas-anomalias-detectadas/1003744484390_0.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-05",
-      "t": "politica",
-      "q": "Quina gestora ha aprovat el Comitè Federal del PSOE per dirigir la transició després de la dimissió de Sánchez?",
-      "a": [
-        "Una gestora presidida per Francina Armengol",
-        "Una gestora presidida per Ione Belarra",
-        "Una gestora presidida per Pedro Sánchez",
-        "Una gestora presidida per Pablo Iglesias"
-      ],
-      "exp": "El Comitè Federal del PSOE ha aprovat una gestora de consens liderada per Francina Armengol per conduir la transició del partit.",
-      "u": "https://www.vilaweb.cat/noticies/comite-federal-psoe-aprova-gestora-dirigira-francina-armengo/",
-      "auto": true
-    },
-    {
-      "d": "2026-12-05",
-      "t": "parlament",
-      "q": "Quina ha estat la posició del PP respecte a la negociació de la Mesa del Congrés amb Vox?",
-      "a": [
-        "Han iniciat les negociacions per establir la Mesa del Congrés",
-        "Han rebutjat qualsevol negociació sobre la Mesa",
-        "Han deixat la decisió a la Comissió d'Ètica",
-        "Han delegat la negociació a una comissió mixta"
-      ],
-      "exp": "El PP i Vox han començat les negociacions per definir la composició i el funcionament de la Mesa del Congrés, considerant-ho una prioritat per al calendari parlamentari.",
-      "u": "https://www.eldebate.com/espana/20261205/pp-vox-negocian-tambien-mesa-congreso-vox-no-entro-2023-primero-calendario_488620.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-04",
-      "t": "politica",
-      "q": "Quin partit ha afirmat que les negociacions amb Vox seran ràpides i que hi podria haver govern a gener?",
-      "a": [
-        "El PP",
-        "Vox",
-        "PSOE",
-        "Ciudadanos"
-      ],
-      "exp": "Diversos mitjans informen que el Partit Popular ha indicat que les negociacions amb Vox avançaran amb rapidesa i que és probable que hi hagi govern a gener.",
-      "u": "https://www.eldebate.com/espana/20261204/pp-dice-dar-prisa-negociaciones-vox-probablemente-enero-haya-gobierno_488506.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-04",
-      "t": "economia",
-      "q": "Quina institució ha rebutjat validar les comptes de Vox per limitacions d’informació?",
-      "a": [
-        "El Tribunal de Comptes",
-        "El Tribunal Suprem",
-        "El Tribunal Constitucional",
-        "El Consell d’Administració Financera"
-      ],
-      "exp": "Segons diversos titulars, el Tribunal de Comptes ha declinat validar les comptes del partit Vox a causa de limitacions que impedeixen veure la seva situació financera.",
-      "u": "https://www.abc.es/espana/tribunal-cuentas-rechaza-validar-cuentas-vox-limitaciones-20261204080853-nt.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-04",
-      "t": "justicia",
-      "q": "Quina decisió ha pres una jutgessa respecte a la denúncia de Begoña Gómez contra el PP per un vídeo generat amb IA?",
-      "a": [
-        "Ha rebutjat la denúncia",
-        "Ha admès la denúncia",
-        "Ha posat la denúncia en suspensió",
-        "Ha derivat la denúncia al Tribunal Suprem"
-      ],
-      "exp": "Dos mitjans informen que una jutgessa ha rebutjat la denúncia presentada per Begoña Gómez contra el PP per l’ús d’un vídeo creat amb intel·ligència artificial, considerant-lo una expressió de llibertat d’expressió.",
-      "u": "https://www.eldebate.com/espana/20261204/jueza-rechaza-denuncia-begona-gomez-pp-videos-ia-libertad-expresion_488497.html",
-      "auto": true
     }
   ],
-  "updatedAuto": "2026-12-13"
+  "updatedAuto": "2026-12-15"
 }

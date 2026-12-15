@@ -1,367 +1,5 @@
 {
  "days": {
-  "2026-11-23": {
-   "v": 2,
-   "n": 10,
-   "model": "claude",
-   "questions": [
-    {
-     "k": "actualitat",
-     "t": "campanya",
-     "q": "Quin tipus de consulta ha dit Pedro Sánchez que no acceptarà, ni que necessiti vots de Junts i ERC?",
-     "a": [
-      "Un referèndum d'independència",
-      "Un referèndum sobre la monarquia",
-      "Un referèndum sobre l'OTAN",
-      "Un referèndum sobre la UE"
-     ],
-     "exp": "Sánchez va afirmar que no acceptarà un referèndum d'independència a Catalunya encara que necessiti els vots de Junts i ERC per governar.",
-     "u": "https://www.europapress.es/nacional/noticia-sanchez-dice-no-aceptara-referendum-cataluna-necesite-votos-junts-erc-gobernar-20261122231957.html",
-     "s": [
-      "Europa Press",
-      "Ara",
-      "La Vanguardia"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "campanya",
-     "q": "En quin programa de La Sexta va ser entrevistat Pedro Sánchez, amb Gonzo, en plena campanya?",
-     "a": [
-      "Salvados",
-      "El Intermedio",
-      "Al Rojo Vivo",
-      "Equipo de Investigación"
-     ],
-     "exp": "Sánchez va ser entrevistat per Gonzo a «Salvados», de La Sexta, a la setmana final de campanya.",
-     "u": "https://www.lavanguardia.com/politica/20261122/11690345/entrevista-pedro-sanchez-salvados-gonzo-elecciones-29n-hoy-en-directo.html",
-     "s": [
-      "La Vanguardia",
-      "20minutos",
-      "ABC"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "campanya",
-     "q": "Quin dia se celebren les eleccions generals espanyoles d'aquesta campanya?",
-     "a": [
-      "29 de novembre",
-      "22 de novembre",
-      "6 de desembre",
-      "15 de novembre"
-     ],
-     "exp": "Les eleccions generals es fan el 29 de novembre de 2026, el 29N, i la campanya és ja a l'última setmana.",
-     "u": "https://www.20minutos.es/nacional/sanchez-apela-remontada-para-reeditar-gobierno-progresista-tras-29n-pide-poner-todo-rojo-nos-queda-una-semana_7064259_0.html",
-     "s": [
-      "20minutos",
-      "La Vanguardia"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "campanya",
-     "q": "Qui encapçala la candidatura de Junts a les generals i ha fet l'acte central amb Puigdemont, Pujol i Mas?",
-     "a": [
-      "Míriam Nogueras",
-      "Laura Borràs",
-      "Marta Madrenas",
-      "Elsa Artadi"
-     ],
-     "exp": "Míriam Nogueras, portaveu de Junts al Congrés, va tancar l'acte central de campanya acompanyada de Puigdemont, Pujol i Mas.",
-     "u": "https://www.lavanguardia.com/politica/20261122/11690402/pujol-pide-voto-nogueras-mitin-central-junts-han-hecho-buen-trabajo-seguiran-haciendo.html",
-     "s": [
-      "La Vanguardia",
-      "VilaWeb",
-      "El Debate"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "campanya",
-     "q": "Quins dos líders van protagonitzar el cara a cara televisat del 19 de novembre?",
-     "a": [
-      "Pedro Sánchez i Alberto Núñez Feijóo",
-      "Pedro Sánchez i Santiago Abascal",
-      "Feijóo i Santiago Abascal",
-      "Sánchez i Ernest Urtasun"
-     ],
-     "exp": "El 19 de novembre, Pedro Sánchez i Alberto Núñez Feijóo van enfrontar-se en l'únic debat cara a cara de la campanya.",
-     "u": "https://www.3cat.cat/3catinfo/cara-a-cara-29n-feijoo-retreu-els-casos-de-corrupcio-i-sanchez-defensa-la-seva-gestio-economica/noticia/3440953/",
-     "s": [
-      "3Cat",
-      "Público",
-      "La Vanguardia"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "politica",
-     "q": "Amb quin nom es presenta a les generals la candidatura d'esquerres on Urtasun és número 2 per Barcelona?",
-     "a": [
-      "Front Ampli",
-      "Sumar Units",
-      "Unides Podem",
-      "Més País"
-     ],
-     "exp": "Ernest Urtasun, ministre de Cultura, és número 2 de la candidatura Front Ampli (Frente Amplio) per Barcelona.",
-     "u": "https://www.europapress.es/catalunya/noticia-urtasun-llama-elegir-frente-amplio-vez-vox-motor-gobierno-20261122213445.html",
-     "s": [
-      "Europa Press",
-      "VilaWeb",
-      "Democrata"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "parlament",
-     "q": "Com es diu la cambra alta de les Corts Generals, també en joc a les eleccions?",
-     "a": [
-      "Senat",
-      "Congrés dels Diputats",
-      "Consell d'Estat",
-      "Tribunal de Comptes"
-     ],
-     "exp": "El Senat és la cambra alta de les Corts Generals; el Congrés dels Diputats n'és la cambra baixa.",
-     "u": "https://www.20minutos.es/nacional/sanchez-muestra-su-apoyo-candidata-carmela-silva-tras-pintadas-insultos-fachada_7064294_0.html",
-     "s": [
-      "20minutos",
-      "La Vanguardia"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "historia",
-     "q": "Quin partit va fundar Jordi Pujol el 1974, origen de l'espai polític actual de Junts?",
-     "a": [
-      "Convergència Democràtica de Catalunya",
-      "Unió Democràtica de Catalunya",
-      "Esquerra Republicana",
-      "Partit Socialista Unificat de Catalunya"
-     ],
-     "exp": "Jordi Pujol va fundar Convergència Democràtica de Catalunya el 1974; Junts recull en part aquesta tradició.",
-     "u": "https://www.vilaweb.cat/noticies/pujol-irromp-en-campanya-per-a-donar-suport-a-nogueras-ha-fet-bona-feina-i-la-continuara-fent/",
-     "s": [
-      "VilaWeb",
-      "La Vanguardia"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "geografia",
-     "q": "Com es diu l'arxipèlag format per Eivissa i Formentera?",
-     "a": [
-      "Pitiüses",
-      "Gimnèsies",
-      "Columbrets",
-      "Cíclades"
-     ],
-     "exp": "Eivissa i Formentera formen les Pitiüses; les Gimnèsies són Mallorca i Menorca.",
-     "u": "https://www.elmundo.es/baleares/2026/11/22/6b031472fc6c8339628b457e.html",
-     "s": [
-      "El Mundo",
-      "VilaWeb"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "cultura",
-     "q": "De quin monestir aragonès provenen les pintures murals romàniques objecte de litigi amb el MNAC?",
-     "a": [
-      "Sixena",
-      "Poblet",
-      "Santes Creus",
-      "Montserrat"
-     ],
-     "exp": "Les pintures de Sixena (Osca) són objecte d'un litigi judicial entre Aragó i Catalunya, on les guarda el MNAC.",
-     "u": "https://www.vilaweb.cat/noticies/colau-sobre-el-trasllat-de-les-pintures-de-sixena-hi-ha-una-sentencia-i-cal-respectar-la/",
-     "s": [
-      "VilaWeb",
-      "Ara"
-     ]
-    }
-   ]
-  },
-  "2026-11-24": {
-   "v": 2,
-   "n": 10,
-   "model": "claude",
-   "questions": [
-    {
-     "k": "actualitat",
-     "t": "justicia",
-     "q": "Quin tribunal ha aplicat l'amnistia a Carles Puigdemont i ha arxivat la causa del procés?",
-     "a": [
-      "El Tribunal Suprem",
-      "L'Audiència Nacional",
-      "El Tribunal Constitucional",
-      "El TSJ de Catalunya"
-     ],
-     "exp": "El Tribunal Suprem va aplicar l'amnistia a Puigdemont i va arxivar definitivament la causa del procés, nou anys després de l'obertura.",
-     "u": "https://elpais.com/espana/elecciones-generales/2026-11-23/el-supremo-aplica-la-amnistia-a-puigdemont-y-cierra-la-causa-del-proces.html",
-     "s": [
-      "El País",
-      "El Mundo",
-      "La Vanguardia"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "campanya",
-     "q": "Quin organisme ha obert expedients als ministres Bolaños i Bustinduy per possibles declaracions partidistes?",
-     "a": [
-      "La Junta Electoral Central",
-      "El Tribunal de Comptes",
-      "El Consell d'Estat",
-      "El Defensor del Poble"
-     ],
-     "exp": "La Junta Electoral Central va obrir expedient als ministres Félix Bolaños i Pablo Bustinduy per possibles declaracions partidistes des de la Moncloa.",
-     "u": "https://www.20minutos.es/nacional/junta-electoral-abre-expediente-los-ministros-bolanos-bustinduy-por-declaraciones-partidistas-desde-moncloa_7064774_0.html",
-     "s": [
-      "20minutos",
-      "infoLibre"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "societat",
-     "q": "Quin permís laboral ha aprovat el Govern ampliar fins a deu dies?",
-     "a": [
-      "El permís per defunció d'un familiar",
-      "El permís per matrimoni",
-      "El permís per mudança",
-      "El permís per naixement"
-     ],
-     "exp": "El Govern espanyol va aprovar ampliar fins a deu dies el permís per defunció d'un familiar.",
-     "u": "https://naciodigital.cat/politica/el-govern-espanyol-ampliara-fins-als-10-dies-el-permis-per-defuncio.html",
-     "s": [
-      "NacióDigital",
-      "Ara",
-      "infoLibre"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "campanya",
-     "q": "Qui va tancar el debat a vuit de RTVE en nom del PSOE?",
-     "a": [
-      "Patxi López",
-      "Óscar López",
-      "Diana Morant",
-      "Salvador Illa"
-     ],
-     "exp": "Patxi López, portaveu del PSOE al Congrés, va tancar el debat a vuit amb la seva intervenció final.",
-     "u": "https://www.europapress.es/nacional/noticia-patxi-lopez-psoe-cierra-debate-apelando-quienes-defienden-democracias-no-anoran-dictaduras-20261124002849.html",
-     "s": [
-      "Europa Press",
-      "El Debate"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "campanya",
-     "q": "A quin partit representava Oskar Matute al debat a vuit de RTVE?",
-     "a": [
-      "EH Bildu",
-      "PNB",
-      "BNG",
-      "Compromís"
-     ],
-     "exp": "Oskar Matute és el candidat d'EH Bildu i va participar en el debat a vuit.",
-     "u": "https://elpais.com/espana/2026-11-22/oskar-matute-candidato-de-eh-bildu-para-parar-a-pp-y-vox-no-cobramos-ninguna-contraprestacion.html",
-     "s": [
-      "El País",
-      "infoLibre",
-      "El Debate"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "campanya",
-     "q": "En quin canal de televisió farà Feijóo l'entrevista al final de la campanya?",
-     "a": [
-      "TVE",
-      "Antena 3",
-      "Telecinco",
-      "laSexta"
-     ],
-     "exp": "Feijóo va acceptar fer l'entrevista de final de campanya a TVE.",
-     "u": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/20/6b003fdee9cf4a374d8b458d.html",
-     "s": [
-      "El Mundo",
-      "El País"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "cultura",
-     "q": "Què vol dir l'expressió llatina «pro bono», que s'ha sentit aquests dies?",
-     "a": [
-      "Feina feta gratuïtament, pel bé comú",
-      "Feina feta amb urgència",
-      "Feina feta per encàrrec",
-      "Feina feta en secret"
-     ],
-     "exp": "«Pro bono» s'aplica a la feina o el servei que es fa de manera voluntària i sense cobrar, pel bé comú.",
-     "u": "https://www.elespanol.com/espana/politica/20261123/gonzalez-recurre-sarcasmo-responder-jose-bono-subrayando-condicion-lobista-hace-pro-bono/1003744468687_0.html",
-     "s": [
-      "El Español",
-      "El Mundo"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "geografia",
-     "q": "En quina ciutat té la seu el Tribunal de Justícia de la Unió Europea?",
-     "a": [
-      "Luxemburg",
-      "Brussel·les",
-      "Estrasburg",
-      "La Haia"
-     ],
-     "exp": "El Tribunal de Justícia de la Unió Europea té la seu a Luxemburg.",
-     "u": "https://www.eldiario.es/politica/jueza-denuncia-justicia-ue-supremo-vacia-contenido-proteccion-desahucios_1_13687326.html",
-     "s": [
-      "eldiario.es",
-      "La Vanguardia"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "geografia",
-     "q": "Quin riu passa per Còrdova, ciutat on Pedro Sánchez va fer un míting?",
-     "a": [
-      "El Guadalquivir",
-      "El Guadiana",
-      "El Tajo",
-      "L'Ebre"
-     ],
-     "exp": "El Guadalquivir travessa Còrdova abans de seguir cap a Sevilla.",
-     "u": "https://www.europapress.es/nacional/noticia-patxi-lopez-psoe-cierra-debate-apelando-quienes-defienden-democracias-no-anoran-dictaduras-20261124002849.html",
-     "s": [
-      "Europa Press",
-      "El País"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "historia",
-     "q": "En quin any es va aprovar l'actual Constitució espanyola?",
-     "a": [
-      "1978",
-      "1976",
-      "1981",
-      "1982"
-     ],
-     "exp": "La Constitució espanyola es va aprovar en referèndum el desembre de 1978.",
-     "u": "https://www.vilaweb.cat/noticies/el-suprem-ha-signat-amb-puigdemont-la-seva-derrota-mes-dolorosa/",
-     "s": [
-      "VilaWeb",
-      "Ara"
-     ]
-    }
-   ]
-  },
   "2026-11-25": {
    "v": 2,
    "n": 10,
@@ -3792,8 +3430,188 @@
      ]
     }
    ]
+  },
+  "2026-12-15": {
+   "v": 2,
+   "n": 10,
+   "model": "claude",
+   "questions": [
+    {
+     "k": "actualitat",
+     "t": "politica",
+     "q": "Quin partit participarà en el traspàs de poders amb el Govern, a proposta de Feijóo?",
+     "a": [
+      "Vox",
+      "Junts",
+      "ERC",
+      "Sumar"
+     ],
+     "exp": "Feijóo va proposar que Vox formés part de l'equip del traspàs de poders i Vox ho va acceptar, tot i que va advertir que això no el compromet a entrar en un govern.",
+     "u": "https://www.europapress.es/nacional/noticia-feijoo-propone-vox-forme-parte-traspaso-poderes-abascal-designara-persona-partido-20261214144616.html",
+     "s": [
+      "Europa Press",
+      "La Vanguardia",
+      "El Mundo"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "politica",
+     "q": "Juntament amb Diego Rubio, qui coordinarà el traspàs de poders per part de Sánchez?",
+     "a": [
+      "Félix Bolaños",
+      "Óscar López",
+      "Ángel Víctor Torres",
+      "Luis Planas"
+     ],
+     "exp": "Sánchez va designar Félix Bolaños i Diego Rubio per encapçalar l'equip que negociarà el traspàs amb el PP.",
+     "u": "https://www.europapress.es/nacional/noticia-sanchez-atendera-todas-peticiones-informacion-dentro-legalidad-elige-bolanos-rubio-traspaso-20261214134418.html",
+     "s": [
+      "Europa Press",
+      "El Mundo",
+      "eldiario.es"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "internacional",
+     "q": "A petició de quin govern s'ha ajornat a la UE la votació sobre les sancions a Delcy Rodríguez?",
+     "a": [
+      "El d'Espanya",
+      "El d'Itàlia",
+      "El de França",
+      "El d'Hongria"
+     ],
+     "exp": "Bruxel·les va posposar la votació sobre la pròrroga de sancions a dirigents veneçolans a petició d'Espanya.",
+     "u": "https://elpais.com/espana/2026-12-14/bruselas-acepta-la-peticion-de-espana-de-posponer-la-votacion-sobre-las-sanciones-contra-delcy-rodriguez.html",
+     "s": [
+      "El País",
+      "La Vanguardia",
+      "Ara"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "parlament",
+     "q": "Quin dia de la setmana s'ha ajornat el ple del Parlament en què intervindrà Puigdemont?",
+     "a": [
+      "Divendres",
+      "Dimecres",
+      "Dijous",
+      "Dilluns"
+     ],
+     "exp": "El Parlament va aplaçar el ple al divendres, dia en què Puigdemont preveu intervenir-hi.",
+     "u": "https://www.lavanguardia.com/politica/20261214/11708178/parlament-aplaza-viernes-pleno-regresara-puigdemont.html",
+     "s": [
+      "La Vanguardia",
+      "VilaWeb",
+      "NacióDigital"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "justicia",
+     "q": "Quin excomissari de policia té suspès el desè judici a l'Audiència Nacional?",
+     "a": [
+      "José Manuel Villarejo",
+      "Enrique Rodríguez Ferre",
+      "Eugenio Pino",
+      "José Luis Olivera"
+     ],
+     "exp": "L'Audiència Nacional va suspendre el desè judici contra Villarejo després que la defensa demanés apartar un jutge.",
+     "u": "https://elpais.com/espana/2026-12-14/la-audiencia-nacional-paraliza-el-decimo-juicio-al-comisario-villarejo.html",
+     "s": [
+      "El País",
+      "El Debate"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "justicia",
+     "q": "El Suprem ha endurit els requisits de nacionalitat espanyola per als descendents de quin col·lectiu?",
+     "a": [
+      "Sefardites",
+      "Moriscos",
+      "Gitanos",
+      "Cagots"
+     ],
+     "exp": "El Tribunal Suprem ha endurit les condicions perquè els descendents de sefardites obtinguin la nacionalitat espanyola.",
+     "u": "https://www.eldiario.es/politica/supremo-endurece-requisitos-descendientes-sefardies-obtengan-nacionalidad-espanola_1_13734802.html",
+     "s": [
+      "eldiario.es",
+      "infoLibre"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "politica",
+     "q": "A quin tribunal ha demanat Puigdemont que torni l'aval a l'Institut Català de Finances?",
+     "a": [
+      "Tribunal de Comptes",
+      "Tribunal Constitucional",
+      "Tribunal Suprem",
+      "Audiència Nacional"
+     ],
+     "exp": "Puigdemont ha demanat al Tribunal de Comptes que retorni l'aval de l'Institut Català de Finances.",
+     "u": "https://www.vilaweb.cat/noticies/puigdemont-demana-tribunal-comptes-retorni-aval-institut-catala-finances/",
+     "s": [
+      "VilaWeb",
+      "El Debate"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "historia",
+     "q": "En quin any es va decretar l'expulsió dels jueus de la Corona de Castella i la d'Aragó?",
+     "a": [
+      "1492",
+      "1469",
+      "1516",
+      "1556"
+     ],
+     "exp": "Els Reis Catòlics van signar el Decret de l'Alhambra el 1492, que expulsava els jueus que no es convertissin.",
+     "u": "https://www.eldiario.es/politica/supremo-endurece-requisitos-descendientes-sefardies-obtengan-nacionalidad-espanola_1_13734802.html",
+     "s": [
+      "eldiario.es",
+      "infoLibre"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "historia",
+     "q": "Quin tractat de 1713 va cedir Gibraltar a la Gran Bretanya?",
+     "a": [
+      "Tractat d'Utrecht",
+      "Tractat de Versalles",
+      "Tractat de Tordesillas",
+      "Pau de Westfàlia"
+     ],
+     "exp": "El Tractat d'Utrecht (1713) va posar fi a la guerra de Successió i va cedir Gibraltar a la Gran Bretanya.",
+     "u": "https://www.lavanguardia.com/politica/20261214/11708158/feijoo-pide-sanchez-informacion-sobre-europa-marruecos-gibraltar-presupuestos.html",
+     "s": [
+      "La Vanguardia",
+      "El Español"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "politica",
+     "q": "Com es diu el parlament d'Israel?",
+     "a": [
+      "Knesset",
+      "Majlis",
+      "Duma",
+      "Sejm"
+     ],
+     "exp": "El parlament d'Israel és la Knesset, de 120 membres.",
+     "u": "https://www.ara.cat/internacional/proxim-orient/nou-govern-d-israel-activa-investigacio-dels-atacs-7_1_5942769.html",
+     "s": [
+      "Ara"
+     ]
+    }
+   ]
   }
  },
  "about": "Test d'actualitat del dia (secció Inici i Rànquing). El genera cada matí tools/update-test.js amb la IA de Cloudflare i una verificació. La primera resposta de 'a' és la correcta (l'app les barreja). 'k': actualitat o cultura.",
- "updated": 1797224676503
+ "updated": 1797311047637
 }

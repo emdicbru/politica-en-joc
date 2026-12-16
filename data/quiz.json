@@ -1,7 +1,63 @@
 {
   "about": "Preguntes del quiz de l'actualitat (secció Notícies). Les genera cada dia tools/update-quiz.js (GitHub Models, capa gratuïta) amb verificació; també se n'hi poden afegir a mà. Han de ser sobre els fets, no sobre els mitjans. La primera resposta de 'a' és la correcta (l'app les barreja). Cada pregunta es fa servir durant 10 dies a partir de 'd'.",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "questions": [
+    {
+      "d": "2026-12-16",
+      "t": "internacional",
+      "q": "Què ha celebrat Feijóo respecte als indultos concedits a presos polítics a Veneçuela?",
+      "a": [
+        "Ha felicitat els indultos i els ha atribuit a la seva \"firmeza\" i a un \"pas en la bona direcció\"",
+        "Ha denunciat que els indultos són una violació del dret internacional",
+        "Ha mantingut una postura neutral i ha demanat més informació al govern",
+        "Ha criticat que els indultos siguin massa limitats i hagi demanat més presos"
+      ],
+      "exp": "Feijóo ha celebrat els indultos a Veneçuela, considerant-los un pas positiu i vinculant-los a la seva postura ferma, com indiquen diversos titulars.",
+      "u": "https://www.eldebate.com/espana/20261215/feijoo-celebra-indultos-venezuela-pide-nuevos-avances-paso-buena-direccion_491820.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-16",
+      "t": "energia",
+      "q": "Quina acció ha pres la Guardia Civil en relació amb les energies renovables a Aragó?",
+      "a": [
+        "Ha acudit a organismes de l'administració aragonesa per recollir informació sobre les renovables",
+        "Ha aprovat un pla de subvencions per a instal·lar panells solars a les escoles",
+        "Ha iniciat una campanya de sensibilització per reduir el consum energètic",
+        "Ha col·laborat amb empreses privades per construir un parc eòlic"
+      ],
+      "exp": "Segons les notícies, la Guardia Civil ha sol·licitat informació a les autoritats aragoneses per investigar temes relacionats amb les energies renovables.",
+      "u": "https://www.europapress.es/aragon/noticia-guardia-civil-acude-organismos-administracion-aragonesa-recabar-informacion-renovables-20261215124947.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-16",
+      "t": "territori",
+      "q": "Quin projecte d'alta velocitat s'ha reobert el 17 de desembre a la línia Madrid‑Sevilla?",
+      "a": [
+        "La reobertura parcial de la línia d'alta velocitat Madrid‑Sevilla",
+        "La construcció d'una nova estació a Puertollano",
+        "L'ampliació del servei de trens de rodalies a Sevilla",
+        "La instal·lació d'un sistema de trens de mercaderies a la ruta"
+      ],
+      "exp": "Diversos mitjans informen que la línia d'alta velocitat Madrid‑Sevilla es va reobrir el 17 de desembre després d'un accident anterior.",
+      "u": "https://www.abc.es/espana/castilla-la-mancha/reapertura-ave-madridsevilla-diciembre-devuelve-alta-velocidad-20261215124235-nt.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-16",
+      "t": "politica",
+      "q": "Quina advertència ha fet Vox sobre la influència del Partit Popular Europeu (PPE) en el futur govern espanyol?",
+      "a": [
+        "Vox ha avisat que no entrarà al govern si el PPE decideix les polítiques del PP",
+        "Vox ha acceptat les decisions del PPE com a condició per a la coalició",
+        "Vox ha demanat que el PPE sigui el líder del govern",
+        "Vox ha proposat una aliança amb el PPE per a la reforma electoral"
+      ],
+      "exp": "Segons diversos informes, Vox ha declarat que refusarà participar en el govern si el PPE determina les polítiques del Partit Popular.",
+      "u": "https://www.europapress.es/nacional/noticia-vox-advierte-no-entrara-gobierno-feijoo-si-ppe-quien-decide-politicas-20261214194158.html",
+      "auto": true
+    },
     {
       "d": "2026-12-15",
       "t": "politica",
@@ -519,63 +575,7 @@
       "exp": "El PP ha enviat al Govern un document amb 93 peticions que inclouen la prohibició d’indultos, la limitació de nomenaments i una revisió exhaustiva de les comptes durant la interinència.",
       "u": "https://www.abc.es/espana/pp-publica-documento-integro-exigencias-traspaso-poderes-20261207132008-nt.html",
       "auto": true
-    },
-    {
-      "d": "2026-12-06",
-      "t": "politica",
-      "q": "Què ha fet el Partit Popular a Melilla per respondre les acusacions de compra de vots?",
-      "a": [
-        "Ha iniciat una acció legal per denunciar la compra de vots",
-        "Ha acceptat les acusacions i demanat una investigació interna",
-        "Ha ignorat les denúncies i continuat la campanya",
-        "Ha sol·licitat una revisió de les resultats electorals"
-      ],
-      "exp": "El PP ha presentat una demanda per la via penal contra la presumpta compra de vots a Melilla i, alhora, la Junta Electoral ha admès la seva reclamació per irregularitats, mostrant la intenció del partit d’actuar judicialment.",
-      "u": "https://www.abc.es/espana/pp-baraja-recurrir-via-penal-compra-voto-20261204012837-nt.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-06",
-      "t": "territori",
-      "q": "Com ha participat Vox en les activitats del Dia de la Constitució segons diversos mitjans?",
-      "a": [
-        "Ha assistit als actes sense la presència del seu líder",
-        "Ha organitzat una manifestació independent liderada per Abascal",
-        "Ha cancel·lat totalment la seva presència",
-        "Ha pres part només a través de missatges en xarxes socials"
-      ],
-      "exp": "Diversos mitjans informen que Vox va tornar a presenciar els actes del Dia de la Constitució, però el líder Santiago Abascal no hi va assistir.",
-      "u": "https://www.elespanol.com/espana/politica/20261206/ultima-hora-politica-directo-vox-regresa-actos-dia-constitucion-sin-presencia-lider-santiago-abascal/1003744485540_10.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-06",
-      "t": "politica",
-      "q": "Quina sol·licitud ha fet el PP al Govern en funcions durant el període de traspàs de poders?",
-      "a": [
-        "Que no prengui decisions ni faci nomenaments",
-        "Que acceleri la promulgació de noves lleis",
-        "Que augmenti el pressupost per la seguretat",
-        "Que delegui les seves competències al Congrés"
-      ],
-      "exp": "El PP ha demanat al govern en funcions que es mantingui inactiu en matèria de despesa i nomenaments fins al final del procés de transició.",
-      "u": "https://www.abc.es/espana/pp-pide-gobierno-funciones-comprometa-gasto-haga-20261205143146-nt.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-06",
-      "t": "politica",
-      "q": "Quina demanda ha presentat Vox a la Junta Electoral de Melilla respecte a les eleccions del 29‑N?",
-      "a": [
-        "Anul·lar els vots de cinc mesas en barris de majoria musulmana",
-        "Recomanar la revisió de totes les votacions a nivell nacional",
-        "Exigir la dimissió del president de la Junta Electoral",
-        "Solicitar la repetició de les eleccions a tot Melilla"
-      ],
-      "exp": "Vox ha sol·licitat a la Junta Electoral de Melilla que anul·li els vots emesos en cinc taules situades en barris amb majoria musulmana, considerant-les irregulars.",
-      "u": "https://www.eldebate.com/espana/20261205/vox-pide-junta-electoral-melilla-anular-votos-cinco-mesas-barrios-mayoria-musulmana_489069.html",
-      "auto": true
     }
   ],
-  "updatedAuto": "2026-12-15"
+  "updatedAuto": "2026-12-16"
 }

@@ -3610,8 +3610,185 @@
      ]
     }
    ]
+  },
+  "2026-12-16": {
+   "v": 2,
+   "n": 10,
+   "model": "claude",
+   "questions": [
+    {
+     "k": "actualitat",
+     "t": "justicia",
+     "q": "Quin tribunal ha suspès la llei madrilenya del «concebut no nascut»?",
+     "a": [
+      "Tribunal Constitucional",
+      "Tribunal Suprem",
+      "Tribunal de Comptes",
+      "Audiència Nacional"
+     ],
+     "exp": "El Tribunal Constitucional ha suspès la llei de la Comunitat de Madrid arran del recurs presentat pel Govern.",
+     "u": "https://www.ara.cat/politica/constitucional-suspen-llei-concebut-no-nascut-impulsada-ayuso_25_5943859.html",
+     "s": [
+      "Ara",
+      "El Español"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "economia",
+     "q": "Quin col·lectiu veurà pujar les prestacions el 2027 segons el Govern en funcions?",
+     "a": [
+      "Els pensionistes",
+      "Els estudiants universitaris",
+      "Els agricultors",
+      "Els militars"
+     ],
+     "exp": "El Consell de Ministres en funcions ha aprovat la revaloració de les pensions per al 2027.",
+     "u": "https://www.20minutos.es/nacional/directo-sigue-rueda-prensa-tras-consejo-ministros-funciones-que-aprobara-subida-las-pensiones_7073503_0.html",
+     "s": [
+      "20minutos",
+      "Europa Press"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "internacional",
+     "q": "En quin país s'han anunciat indults a opositors polítics que Feijóo ha celebrat?",
+     "a": [
+      "Veneçuela",
+      "Cuba",
+      "Nicaragua",
+      "Bolívia"
+     ],
+     "exp": "Veneçuela ha alliberat opositors i Feijóo ho ha considerat «un pas en la bona direcció».",
+     "u": "https://www.elmundo.es/espana/2026/12/15/6b21058c21efa0fd558b45a1.html",
+     "s": [
+      "El Mundo",
+      "La Vanguardia"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "internacional",
+     "q": "Quin càrrec ocupa Fabian Picardo?",
+     "a": [
+      "Ministre principal de Gibraltar",
+      "Governador de Gibraltar",
+      "Alcalde de Gibraltar",
+      "Primer ministre britànic"
+     ],
+     "exp": "Fabian Picardo és el ministre principal de Gibraltar i ha advertit el PP sobre l'acord de Gibraltar.",
+     "u": "https://elpais.com/espana/2026-12-15/fabian-picardo-ministro-principal-de-gibraltar-del-tratado-no-se-puede-renegociar-ni-una-coma-ni-un-punto-ni-una-letra.html",
+     "s": [
+      "El País",
+      "Europa Press"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "justicia",
+     "q": "Què va demanar Feijóo a Sánchez sobre l'exfiscal general García Ortiz?",
+     "a": [
+      "Que no l'indultés",
+      "Que el nomenés ambaixador",
+      "Que el rehabilités",
+      "Que li retirés el títol"
+     ],
+     "exp": "Feijóo va demanar en persona a Sánchez que no indultés l'exfiscal general; Sánchez no ho va prometre.",
+     "u": "https://www.elmundo.es/espana/2026/12/14/6b20304cfdddff4a458b45bb.html",
+     "s": [
+      "El Mundo",
+      "La Vanguardia"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "immigracio",
+     "q": "Quin concepte sobre immigració ha centrat el debat entre PP i Vox?",
+     "a": [
+      "Remigració",
+      "Regularització",
+      "Reagrupament",
+      "Arrelament"
+     ],
+     "exp": "Vox exigeix la «remigració» i el PP ha matisat que no són deportacions massives.",
+     "u": "https://elpais.com/espana/elecciones-generales/2026-12-15/el-pp-afirma-que-la-remigracion-que-exige-vox-no-son-deportaciones-masivas.html",
+     "s": [
+      "El País",
+      "El Español"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "geografia",
+     "q": "Quina és la capital de Veneçuela?",
+     "a": [
+      "Caracas",
+      "Bogotà",
+      "Quito",
+      "Lima"
+     ],
+     "exp": "Caracas és la capital de Veneçuela.",
+     "u": "https://www.elmundo.es/espana/2026/12/15/6b21058c21efa0fd558b45a1.html",
+     "s": [
+      "El Mundo",
+      "La Vanguardia"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "politica",
+     "q": "En quina ciutat té la seu oficial el Parlament Europeu?",
+     "a": [
+      "Estrasburg",
+      "Brussel·les",
+      "Luxemburg",
+      "Frankfurt"
+     ],
+     "exp": "La seu oficial del Parlament Europeu és Estrasburg; també treballa a Brussel·les.",
+     "u": "https://www.elespanol.com/espana/politica/20261215/sanchez-hace-contrario-pide-feijoo-gibraltar-intentar-in-extremis-eurocamara-apruebe-tratado/1003744494318_0.html",
+     "s": [
+      "El Español",
+      "El Mundo"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "historia",
+     "q": "Quin país va crear el primer sistema públic de pensions, al segle XIX?",
+     "a": [
+      "Alemanya",
+      "França",
+      "Espanya",
+      "Estats Units"
+     ],
+     "exp": "Alemanya, amb Bismarck, va introduir les assegurances socials i les pensions a la dècada de 1880.",
+     "u": "https://www.20minutos.es/nacional/directo-sigue-rueda-prensa-tras-consejo-ministros-funciones-que-aprobara-subida-las-pensiones_7073503_0.html",
+     "s": [
+      "20minutos",
+      "Europa Press"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "geografia",
+     "q": "Quin estret separa el sud de la península Ibèrica del nord d'Àfrica?",
+     "a": [
+      "Estret de Gibraltar",
+      "Bòsfor",
+      "Estret d'Ormuz",
+      "Canal de la Mànega"
+     ],
+     "exp": "L'estret de Gibraltar uneix l'Atlàntic i la Mediterrània i separa Europa d'Àfrica.",
+     "u": "https://elpais.com/espana/2026-12-15/fabian-picardo-ministro-principal-de-gibraltar-del-tratado-no-se-puede-renegociar-ni-una-coma-ni-un-punto-ni-una-letra.html",
+     "s": [
+      "El País",
+      "Europa Press"
+     ]
+    }
+   ]
   }
  },
  "about": "Test d'actualitat del dia (secció Inici i Rànquing). El genera cada matí tools/update-test.js amb la IA de Cloudflare i una verificació. La primera resposta de 'a' és la correcta (l'app les barreja). 'k': actualitat o cultura.",
- "updated": 1797311047637
+ "updated": 1797397461495
 }

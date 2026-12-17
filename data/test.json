@@ -1,183 +1,5 @@
 {
  "days": {
-  "2026-11-25": {
-   "v": 2,
-   "n": 10,
-   "model": "claude",
-   "questions": [
-    {
-     "k": "actualitat",
-     "t": "justicia",
-     "q": "Quin tribunal ha avalat l'ús del DNI digital al mòbil per votar el 29N?",
-     "a": [
-      "Tribunal Suprem",
-      "Tribunal Constitucional",
-      "Audiència Nacional",
-      "Junta Electoral Central"
-     ],
-     "exp": "El Tribunal Suprem ha avalat que es pugui fer servir el DNI digital per identificar-se a les eleccions generals del 29 de novembre.",
-     "u": "https://www.europapress.es/nacional/noticia-supremo-avala-dni-digital-elecciones-rechaza-recurso-contra-urnas-carton-nietos-20261124151755.html",
-     "s": [
-      "20minutos",
-      "Europa Press",
-      "El Mundo"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "campanya",
-     "q": "Quin polític ha anunciat el seu retorn a Catalunya després de nou anys d'exili a Bèlgica?",
-     "a": [
-      "Carles Puigdemont",
-      "Oriol Junqueras",
-      "Jordi Turull",
-      "Quim Torra"
-     ],
-     "exp": "Carles Puigdemont ha anunciat el seu imminent retorn després de l'amnistia, i ha revelat a Brussel·les com serà.",
-     "u": "https://www.vilaweb.cat/noticies/puigdemont-brusselles-detalls-retorn-nou-anys-exili/",
-     "s": [
-      "VilaWeb",
-      "Ara",
-      "20minutos"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "habitatge",
-     "q": "Quin tema va centrar el cara a cara entre Albiol i Colau en plena campanya?",
-     "a": [
-      "L'habitatge",
-      "Les pensions",
-      "La sanitat pública",
-      "El transport ferroviari"
-     ],
-     "exp": "Els dos candidats van confrontar les seves propostes sobre habitatge en un cara a cara televisiu durant la campanya.",
-     "u": "https://www.abc.es/espana/cataluna/albiol-propone-seguridad-juridica-propietarios-viviendas-colau-20261124001909-nt.html",
-     "s": [
-      "ABC",
-      "eldiario.es",
-      "Ara"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "societat",
-     "q": "Quin nou permís laboral ha creat el Govern espanyol en l'últim Consell de Ministres abans del 29N?",
-     "a": [
-      "Per cures pal·liatives d'un familiar",
-      "Per canvi de domicili",
-      "Per revisions mèdiques anuals",
-      "Per estudis universitaris"
-     ],
-     "exp": "El Govern ha ampliat els permisos per defunció i n'ha creat un de nou per cuidar un familiar en cures pal·liatives.",
-     "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gobierno-aprueba-ampliacion-los-permisos-por-fallecimiento-crea-uno-nuevo-por-cuidados-paliativos-eutanasia_7065152_0.html",
-     "s": [
-      "20minutos",
-      "Ara",
-      "eldiario.es"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "territori",
-     "q": "Quina plataforma de mapes és objecte d'una queixa europea per dibuixar amb línia discontínua les fronteres de Ceuta i Melilla?",
-     "a": [
-      "Google Maps",
-      "Apple Maps",
-      "Waze",
-      "OpenStreetMap"
-     ],
-     "exp": "Google Maps dibuixa amb línia discontínua la frontera de Ceuta i Melilla amb el Marroc, i el Parlament Europeu tramita una petició sobre el cas.",
-     "u": "https://www.abc.es/espana/andalucia/europa-insta-gobierno-pedir-google-maps-reconozca-20261125025716-nts.html",
-     "s": [
-      "ABC",
-      "Maldita.es"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "internacional",
-     "q": "Sánchez ha promès reformar una llei per evitar que Espanya participi en quin tipus de conflictes?",
-     "a": [
-      "Guerres il·legals",
-      "Missions humanitàries",
-      "Operacions de l'OTAN",
-      "Exercicis militars"
-     ],
-     "exp": "Sánchez ha promès canviar la llei perquè Espanya no entri en «guerres il·legals», com les de l'Iraq i l'Iran.",
-     "u": "https://www.20minutos.es/nacional/sanchez-promete-cambiar-ley-defensa-nacional-para-prohibir-entrar-guerras-ilegales-como-irak-iran_7065406_0.html",
-     "s": [
-      "Europa Press",
-      "20minutos",
-      "La Vanguardia"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "geografia",
-     "q": "Quin estret separa Ceuta de la península Ibèrica?",
-     "a": [
-      "L'estret de Gibraltar",
-      "L'estret del Bòsfor",
-      "L'estret de Messina",
-      "L'estret dels Dardanels"
-     ],
-     "exp": "Ceuta és a la riba africana de l'estret de Gibraltar, que separa la península Ibèrica del Marroc.",
-     "u": "https://www.abc.es/espana/andalucia/europa-insta-gobierno-pedir-google-maps-reconozca-20261125025716-nts.html",
-     "s": [
-      "ABC"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "geografia",
-     "q": "Quina és la capital de l'Iraq, país citat en la promesa de Sánchez sobre guerres il·legals?",
-     "a": [
-      "Bagdad",
-      "Damasc",
-      "Teheran",
-      "Beirut"
-     ],
-     "exp": "Bagdad és la capital de l'Iraq i la seva ciutat més poblada.",
-     "u": "https://www.20minutos.es/nacional/sanchez-promete-cambiar-ley-defensa-nacional-para-prohibir-entrar-guerras-ilegales-como-irak-iran_7065406_0.html",
-     "s": [
-      "20minutos"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "cultura",
-     "q": "Quin artista d'Alcoi dona nom als premis Ovidi, que s'han entregat aquests dies?",
-     "a": [
-      "Ovidi Montllor",
-      "Raimon",
-      "Lluís Llach",
-      "Joan Manuel Serrat"
-     ],
-     "exp": "Els premis Ovidi porten el nom d'Ovidi Montllor, actor i cantant nascut a Alcoi.",
-     "u": "https://www.vilaweb.cat/noticies/tomas-de-los-santos-seserino-i-animalpersona-triomfen-en-uns-premis-ovidi-molt-repartits/",
-     "s": [
-      "VilaWeb"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "geografia",
-     "q": "En quina ciutat té la seu la UNESCO, on Catalunya tindrà representació?",
-     "a": [
-      "París",
-      "Ginebra",
-      "Nova York",
-      "Brussel·les"
-     ],
-     "exp": "La UNESCO té la seu a París, on la delegada del Govern a França representarà Catalunya.",
-     "u": "https://www.lavanguardia.com/politica/20261124/11692282/delegada-govern-francia-eva-doya-representara-catalunya-unesco.html",
-     "s": [
-      "La Vanguardia"
-     ]
-    }
-   ]
-  },
   "2026-11-26": {
    "v": 2,
    "n": 10,
@@ -3787,8 +3609,182 @@
      ]
     }
    ]
+  },
+  "2026-12-17": {
+   "v": 2,
+   "n": 10,
+   "model": "claude",
+   "questions": [
+    {
+     "k": "actualitat",
+     "t": "justicia",
+     "q": "Quin exministre de l'Interior ha estat condemnat a 12 anys pel cas Kitchen?",
+     "a": [
+      "Jorge Fernández Díaz",
+      "Juan Ignacio Zoido",
+      "Fernando Grande-Marlaska",
+      "Antonio Camacho"
+     ],
+     "exp": "L'Audiència Nacional ha condemnat l'exministre Jorge Fernández Díaz a 12 anys de presó per l'operació parapolicial Kitchen; ell anuncia que recorrerà.",
+     "u": "https://www.lavanguardia.com/politica/20261217/11710413/exministro-interior-jorge-fernandez-diaz-recurrira-condena-12-anos-operacion-kitchen.html",
+     "s": [
+      "La Vanguardia",
+      "Ara"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "parlament",
+     "q": "Qui serà la portaveu del Front Ampli al Congrés dels Diputats?",
+     "a": [
+      "Ada Colau",
+      "Yolanda Díaz",
+      "Mónica Oltra",
+      "Ione Belarra"
+     ],
+     "exp": "El Front Ampli es constituirà com a grup plurinacional al Congrés amb Ada Colau com a portaveu.",
+     "u": "https://www.europapress.es/nacional/noticia-frente-amplio-constituira-grupo-plurinacional-congreso-ada-colau-portavoz-20261216193543.html",
+     "s": [
+      "Europa Press",
+      "Ara"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "parlament",
+     "q": "Quina formació valenciana ha deixat de formar part del grup del Front Ampli al Congrés?",
+     "a": [
+      "Compromís",
+      "Chunta Aragonesista",
+      "Coalició per Melilla",
+      "Units per Avançar"
+     ],
+     "exp": "El Front Ampli es queda amb deu diputats al grup del Congrés després de perdre Compromís, que s'inclina pel Grup Mixt.",
+     "u": "https://www.eldebate.com/espana/comunidad-valenciana/20261216/compromis-inclina-grupo-mixto-rechaza-aliarse-bng-adelante-andalucia-romper-ada-colau_492484.html",
+     "s": [
+      "NacióDigital",
+      "La Vanguardia"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "politica",
+     "q": "Quina comunitat és la primera amb govern del PP i Vox a tenir pressupost per a 2027?",
+     "a": [
+      "Castella i Lleó",
+      "Extremadura",
+      "Aragó",
+      "Múrcia"
+     ],
+     "exp": "Castella i Lleó ha aprovat els seus pressupostos de 2027 i és la primera comunitat amb un govern PP-Vox que ho fa.",
+     "u": "https://www.abc.es/espana/castilla-leon/castilla-leon-primera-comunidad-gobierno-ppvox-tener-20261216213958-nt.html",
+     "s": [
+      "ABC",
+      "El Mundo"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "justicia",
+     "q": "Quin tribunal ha tancat el cas de l'amnistia desestimant els recursos de Puigdemont, Comín i Puig?",
+     "a": [
+      "Tribunal Constitucional",
+      "Tribunal Suprem",
+      "Audiència Nacional",
+      "Tribunal de Justícia de la UE"
+     ],
+     "exp": "El Tribunal Constitucional ha desestimat els recursos dels tres dirigents, que ja havien estat amnistiats.",
+     "u": "https://elpais.com/espana/2026-12-16/el-constitucional-da-por-amnistiados-a-puigdemont-comin-y-puig-despues-de-que-el-supremo-les-aplicara-el-perdon-legal.html",
+     "s": [
+      "El País",
+      "Ara"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "internacional",
+     "q": "Quina institució europea s'ha acomiadat de Sánchez amb un vídeo i una fotografia?",
+     "a": [
+      "Consell Europeu",
+      "Parlament Europeu",
+      "Comissió Europea",
+      "Consell d'Europa"
+     ],
+     "exp": "El Consell Europeu s'ha acomiadat de Pedro Sánchez després de vuit anys i mig amb un vídeo i una foto dedicada.",
+     "u": "https://www.lavanguardia.com/politica/20261217/11710424/consejo-europeo-despide-pedro-sanchez-video-fotografia-dedicada.html",
+     "s": [
+      "La Vanguardia",
+      "Ara"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "politica",
+     "q": "On es fa la reunió del traspàs de poders entre el Govern, el PP i Vox?",
+     "a": [
+      "Al Palau de la Moncloa",
+      "Al Congrés dels Diputats",
+      "Al Senat",
+      "Al Palau de la Zarzuela"
+     ],
+     "exp": "La primera reunió dels equips negociadors del traspàs de poders se celebra aquest dijous a la Moncloa, amb la presència de Vox.",
+     "u": "https://www.elespanol.com/espana/politica/20261216/vox-confirma-acudira-jueves-reunion-moncloa-traspaso-poderes-envia-montse-lluis/1003744497388_0.html",
+     "s": [
+      "El Español",
+      "Europa Press"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "cultura",
+     "q": "Quin poeta de la Generació del 27 va escriure «Romancero gitano»?",
+     "a": [
+      "Federico García Lorca",
+      "Rafael Alberti",
+      "Luis Cernuda",
+      "Miguel Hernández"
+     ],
+     "exp": "«Romancero gitano» (1928) és una obra de Federico García Lorca, membre de la Generació del 27, que commemora el centenari.",
+     "u": "https://www.abc.es/espana/castilla-leon/valladolid-suma-centenario-generacion-podemos-presumir-empezo-20261216140322-nt.html",
+     "s": [
+      "ABC"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "historia",
+     "q": "Quins són els dos coprínceps d'Andorra?",
+     "a": [
+      "El president francès i el bisbe d'Urgell",
+      "El rei d'Espanya i el president francès",
+      "El rei d'Espanya i el bisbe d'Urgell",
+      "El papa i el president francès"
+     ],
+     "exp": "Andorra té dos coprínceps: el president de la República Francesa i el bisbe d'Urgell.",
+     "u": "https://www.vilaweb.cat/noticies/polemica-andorra-catala-govern-defensa-davant-amenaca-vox-boicotar-acord-ue/",
+     "s": [
+      "VilaWeb"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "politica",
+     "q": "Quina és la cambra alta de les Corts Generals d'Espanya?",
+     "a": [
+      "El Senat",
+      "El Congrés dels Diputats",
+      "El Consell d'Estat",
+      "El Tribunal de Comptes"
+     ],
+     "exp": "Les Corts Generals tenen dues cambres: el Congrés dels Diputats i el Senat, que és la cambra alta.",
+     "u": "https://www.eldiario.es/politica/armengol-perfila-direccion-psoe-congreso-senado-gana-peso-relevar-sanchez-mayo_1_13741788.html",
+     "s": [
+      "eldiario.es"
+     ]
+    }
+   ]
   }
  },
  "about": "Test d'actualitat del dia (secció Inici i Rànquing). El genera cada matí tools/update-test.js amb la IA de Cloudflare i una verificació. La primera resposta de 'a' és la correcta (l'app les barreja). 'k': actualitat o cultura.",
- "updated": 1797397461495
+ "updated": 1797484162378
 }

@@ -1,7 +1,63 @@
 {
   "about": "Preguntes del quiz de l'actualitat (secció Notícies). Les genera cada dia tools/update-quiz.js (GitHub Models, capa gratuïta) amb verificació; també se n'hi poden afegir a mà. Han de ser sobre els fets, no sobre els mitjans. La primera resposta de 'a' és la correcta (l'app les barreja). Cada pregunta es fa servir durant 10 dies a partir de 'd'.",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "questions": [
+    {
+      "d": "2026-12-17",
+      "t": "justicia",
+      "q": "Quina acció ha pres la Fiscalia Europea a la seu de Vox per investigar un possible frau?",
+      "a": [
+        "Ha enviat la UDEF a la seu de Vox per recollir documents",
+        "Ha ordenat la detenció del president de Vox",
+        "Ha imposat una multa a la seu de Vox",
+        "Ha sol·licitat la suspensió del partit"
+      ],
+      "exp": "Diversos mitjans informen que la Fiscalia Europea ha enviat la Unitat d'Investigació Financera (UDEF) a la seu de Vox per investigar un presumptiu frau relacionat amb contractes de la UE.",
+      "u": "https://www.eldebate.com/espana/20261217/pp-expresa-maximo-respeto-entrada-udef-sede-vox-sigan-actuando_492700.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-17",
+      "t": "politica",
+      "q": "Quina reacció ha mostrat el PP després de l'entrada de la UDEF a la seu de Vox?",
+      "a": [
+        "Ha expressat el seu màxim respecte",
+        "Ha denunciat la Fiscalia Europea",
+        "Ha demanat la dimissió del president de Vox",
+        "Ha convocat una manifestació a favor de la transparència"
+      ],
+      "exp": "El Partit Popular ha declarat que mostra el màxim respecte després que la UDEF entrés a la seu de Vox, segons diversos titulars.",
+      "u": "https://www.eldebate.com/espana/20261217/pp-expresa-maximo-respeto-entrada-udef-sede-vox-sigan-actuando_492700.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-17",
+      "t": "politica",
+      "q": "Quina acusació ha fet Vox sobre la investigació de la Fiscalia Europea a la seva seu?",
+      "a": [
+        "La qualifica com un nou intent de persecució de Sánchez",
+        "Una prova de corrupció interna",
+        "Una acció legal per part del govern",
+        "Una iniciativa per millorar la transparència"
+      ],
+      "exp": "Vox ha afirmat que la investigació de la Fiscalia Europea és un intent de persecució política per part del president del govern, Pedro Sánchez.",
+      "u": "https://www.eldebate.com/espana/20261217/vox-atribuye-investigacion-fiscalia-europea-nuevo-intento-persecucion-sanchez_492692.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-17",
+      "t": "justicia",
+      "q": "Quina acció ha pres la Fiscalia Europea respecte a la investigació dels assistents de Vox que paguen la Eurocambra?",
+      "a": [
+        "Ha enviat la UDEF a la seu de Vox per investigar-los",
+        "Ha aprovat una nova llei de transparència",
+        "Ha concedit una exempció fiscal a Vox",
+        "Ha ordenat la suspensió del finançament europeu a Vox"
+      ],
+      "exp": "Segons diversos mitjans, la Fiscalia Europea ha enviat la UDEF a la seu de Vox per investigar els assistents que reben pagaments de la Eurocambra.",
+      "u": "https://www.eldebate.com/espana/20261217/fiscalia-europea-acude-sede-vox-investigar-presunto-fraude-contratos-europeos_492638.html",
+      "auto": true
+    },
     {
       "d": "2026-12-16",
       "t": "internacional",
@@ -477,105 +533,7 @@
       "exp": "Feijóo ha declarat que buscarà perfils tècnics i amb experiència, sense exigir que els candidats siguin afiliats al Partit Popular.",
       "u": "https://www.20minutos.es/nacional/feijoo-busca-perfiles-tecnicos-con-experiencia-gestion-para-su-gobierno-los-que-no-pedira-carnet-afiliado-pp_7070749_0.html",
       "auto": true
-    },
-    {
-      "d": "2026-12-07",
-      "t": "politica",
-      "q": "Quin document ha publicat el Partit Popular amb les seves exigències per al traspàs de poders?",
-      "a": [
-        "Un document amb 93 exigències enviat al Govern",
-        "Un informe sobre la situació econòmica de les comunitats autònomes",
-        "Una proposta de reforma constitucional",
-        "Un pla de reducció de despeses en defensa"
-      ],
-      "exp": "El PP ha difós un document que recull 93 peticions dirigides a Sánchez per al traspàs de poders, incloent límits a nomenaments i indultos. La publicació es confirma en diversos mitjans.",
-      "u": "https://www.abc.es/espana/pp-publica-documento-integro-exigencias-traspaso-poderes-20261207132008-nt.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-07",
-      "t": "politica",
-      "q": "Quantes peticions ha enviat Feijóo al Govern per al traspàs de poders?",
-      "a": [
-        "93 peticions",
-        "57 peticions",
-        "112 peticions",
-        "45 peticions"
-      ],
-      "exp": "Feijóo ha presentat un llistat de 93 exigències al Govern, entre les quals es troben la prohibició d’indultos i la revisió de les comptes. La xifra apareix en diversos informes.",
-      "u": "https://www.20minutos.es/nacional/feijoo-hace-93-peticiones-sanchez-para-un-traspaso-eficaz-no-mas-nombramientos-ni-indultos-examinar-fondo-las-cuentas_7070496_0.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-07",
-      "t": "politica",
-      "q": "Quina acció han acordat el PP i Vox respecte al resultat de les eleccions a Melilla?",
-      "a": [
-        "Impugnar el resultat i crear una comissió d’investigació electoral",
-        "Acceptar el resultat i felicitar el guanyador",
-        "Solicitar una nova votació amb més representació",
-        "Demanar la suspensió de la legislatura melillenca"
-      ],
-      "exp": "El PP i Vox han anunciat que impugnaran el resultat de Melilla i impulsaran una comissió per investigar les garanties del sistema electoral, segons diversos mitjans.",
-      "u": "https://www.abc.es/espana/pp-vox-impugnaran-ante-jec-resultado-melilla-20261207102735-nt.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-07",
-      "t": "politica",
-      "q": "Quina comissió pretenen crear el PP i Vox al Congrés?",
-      "a": [
-        "Una comissió d’investigació sobre les garanties del sistema electoral",
-        "Una comissió per reformar la Constitució",
-        "Una comissió d’estudis sobre la política energètica",
-        "Una comissió per a la reforma del sistema judicial"
-      ],
-      "exp": "Ambdues forces han pactat crear una comissió al Congrés destinada a investigar possibles irregularitats del sistema electoral, tal com es recull en diversos informes.",
-      "u": "https://www.lavanguardia.com/politica/20261207/11702564/pp-vox-acuerdan-impulsar-investigacion-sobre-irregularidades-electorales-censo.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-07",
-      "t": "politica",
-      "q": "Quina líder regional ha elogiat les negociacions entre el PP i Vox per formar govern?",
-      "a": [
-        "Isabel Díaz Ayuso",
-        "Ada Colau",
-        "Ximo Puig",
-        "Carles Puigdemont"
-      ],
-      "exp": "La presidenta de la Comunitat de Madrid, Isabel Díaz Ayuso, ha elogiat les negociacions «sense mals entesos» entre PP i Vox per a la formació d’un govern, segons diversos mitjans.",
-      "u": "https://www.eldebate.com/espana/madrid/20261207/ayuso-elogia-negociaciones-malos-entendidos-entre-pp-vox-formar-gobierno_489421.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-07",
-      "t": "politica",
-      "q": "Quina cosa ha demanat el PP que el Govern en funcions no faci durant el període de transició?",
-      "a": [
-        "No concedir indultos",
-        "No aprovar noves lleis d’immigració",
-        "No augmentar el salari mínim",
-        "No crear noves comissions parlamentàries"
-      ],
-      "exp": "Entre les 93 exigències, el PP ha sol·licitat que el Govern en funcions no concedeixi indultos durant el període de transició, tal com es detalla en diversos mitjans.",
-      "u": "https://www.20minutos.es/nacional/feijoo-hace-93-peticiones-sanchez-para-un-traspaso-eficaz-no-mas-nombramientos-ni-indultos-examinar-fondo-las-cuentas_7070496_0.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-07",
-      "t": "politica",
-      "q": "Quina proposta ha presentat el PP per limitar les competències del Govern en funcions?",
-      "a": [
-        "Demanar que no es concedeixin indultos ni nomenaments i que es revisin les comptes",
-        "Proposar una nova reforma fiscal",
-        "Solicitar la suspensió de les eleccions autonòmiques",
-        "Exigir la reducció del nombre de diputats al Congrés"
-      ],
-      "exp": "El PP ha enviat al Govern un document amb 93 peticions que inclouen la prohibició d’indultos, la limitació de nomenaments i una revisió exhaustiva de les comptes durant la interinència.",
-      "u": "https://www.abc.es/espana/pp-publica-documento-integro-exigencias-traspaso-poderes-20261207132008-nt.html",
-      "auto": true
     }
   ],
-  "updatedAuto": "2026-12-16"
+  "updatedAuto": "2026-12-17"
 }

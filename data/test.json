@@ -3618,8 +3618,181 @@
      ]
     }
    ]
+  },
+  "2026-12-19": {
+   "v": 2,
+   "n": 10,
+   "model": "claude",
+   "questions": [
+    {
+     "k": "actualitat",
+     "t": "politica",
+     "q": "En quin ajuntament ha tornat Carles Puigdemont nou anys després, i on va ser alcalde?",
+     "a": [
+      "Girona",
+      "Barcelona",
+      "Figueres",
+      "Perpinyà"
+     ],
+     "exp": "Puigdemont ha tornat a l'Ajuntament de Girona, que va presidir com a alcalde, nou anys després.",
+     "u": "https://www.europapress.es/catalunya/noticia-puigdemont-vuelve-ayuntamiento-girona-anos-despues-no-nos-doblegado-20261218202423.html",
+     "s": [
+      "Europa Press",
+      "Ara"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "politica",
+     "q": "De quin organisme no ha enviat informes el Govern en funcions a PP i Vox en el traspàs de poders?",
+     "a": [
+      "CNI",
+      "CIS",
+      "INE",
+      "Tribunal de Comptes"
+     ],
+     "exp": "El Govern en funcions ha enviat unes 2.200 pàgines de documents, però no els informes del CNI.",
+     "u": "https://www.20minutos.es/nacional/gobierno-funciones-remite-pp-vox-28-documentos-2-200-paginas-respuesta-las-peticiones-para-traspaso-poderes_7075540_0.html",
+     "s": [
+      "20minutos",
+      "El País"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "parlament",
+     "q": "Quin diputat del PSOE, antic braç dret de Santos Cerdán, ha renunciat a l'acta i deixa la política?",
+     "a": [
+      "Juanfran Serrano",
+      "Óscar Puente",
+      "Francisco Salazar",
+      "Santos Cerdán"
+     ],
+     "exp": "Juanfran Serrano ha renunciat a l'acta de diputat per Jaén per a la nova legislatura i marxa al sector privat.",
+     "u": "https://www.abc.es/espana/andalucia/juanfran-serrano-mano-derecha-cerdan-deja-politica-20261218174123-nts.html",
+     "s": [
+      "ABC",
+      "El Mundo"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "economia",
+     "q": "Quin paquet de mesures, que caduca a final d'any, estudia prorrogar el Govern en funcions dilluns?",
+     "a": [
+      "L'escut social",
+      "El pla de pensions públic",
+      "La rebaixa de l'IRPF",
+      "El bo cultural jove"
+     ],
+     "exp": "El Govern en funcions estudia prorrogar l'escut social (bo social elèctric, descompte en carburants i prohibició de talls) en el Consell de Ministres de dilluns.",
+     "u": "https://www.20minutos.es/nacional/gobierno-mantiene-incertidumbre-sobre-prorroga-escudo-social-que-vence-finales-ano-ya-llegara-lunes_7075560_0.html",
+     "s": [
+      "20minutos",
+      "Forbes España"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "internacional",
+     "q": "Quina cambra alemanya ha aprovat crear un grup de treball per estudiar la il·legalització d'AfD?",
+     "a": [
+      "El Bundesrat",
+      "El Bundestag",
+      "El Tribunal Constitucional",
+      "El Parlament Europeu"
+     ],
+     "exp": "El Bundesrat, la cambra dels estats federats, ha aprovat per 12 vots a favor una moció no vinculant per estudiar si es pot prohibir AfD.",
+     "u": "https://www.france24.com/es/europa/20261218-la-c%C3%A1mara-alta-alemana-aprueba-estudiar-la-prohibici%C3%B3n-del-partido-ultraderechista-afd",
+     "s": [
+      "France 24",
+      "Prensa Latina"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "internacional",
+     "q": "Qui ha rellevat Benjamin Netanyahu com a primer ministre d'Israel?",
+     "a": [
+      "Gadi Eisenkot",
+      "Yair Lapid",
+      "Naftali Bennett",
+      "Avigdor Liberman"
+     ],
+     "exp": "Gadi Eisenkot va jurar el càrrec després que la Kenésset aprovés el seu govern per 58 vots contra 50.",
+     "u": "https://www.vilaweb.cat/noticies/israel-nou-govern-reputacio-internacional/",
+     "s": [
+      "VilaWeb",
+      "La Nación"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "cultura",
+     "q": "Com es diu el parlament d'Israel, que va aprovar el nou govern?",
+     "a": [
+      "Kenésset",
+      "Duma",
+      "Sejm",
+      "Cortes"
+     ],
+     "exp": "La Kenésset (Knesset) és el parlament unicameral d'Israel, amb 120 escons.",
+     "u": "https://www.vilaweb.cat/noticies/israel-nou-govern-reputacio-internacional/",
+     "s": [
+      "VilaWeb"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "geografia",
+     "q": "Quin riu travessa la ciutat de Girona i la separa del Barri Vell?",
+     "a": [
+      "L'Onyar",
+      "El Ter",
+      "El Fluvià",
+      "El Besòs"
+     ],
+     "exp": "L'Onyar travessa Girona i és famós per les cases penjades de la seva riba.",
+     "u": "https://www.europapress.es/catalunya/noticia-puigdemont-vuelve-ayuntamiento-girona-anos-despues-no-nos-doblegado-20261218202423.html",
+     "s": [
+      "Europa Press"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "historia",
+     "q": "En quina ciutat té la seu la Fiscalia Europea, que investiga fraus amb fons de la UE?",
+     "a": [
+      "Luxemburg",
+      "Brussel·les",
+      "Estrasburg",
+      "La Haia"
+     ],
+     "exp": "La Fiscalia Europea (EPPO) té la seu a Luxemburg.",
+     "u": "https://www.abc.es/espana/partido-abascal-foco-investigacion-fiscalia-europea-encima-20261219012155-nt.html",
+     "s": [
+      "El País"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "politica",
+     "q": "Quin òrgan de les Corts vetlla pels afers parlamentaris quan no hi ha el ple constituït?",
+     "a": [
+      "La Diputació Permanent",
+      "La Junta de Portaveus",
+      "El Consell d'Estat",
+      "La Conferència de Presidents"
+     ],
+     "exp": "La Diputació Permanent actua entre legislatures i pot convalidar decrets llei en funcions.",
+     "u": "https://www.20minutos.es/nacional/gobierno-mantiene-incertidumbre-sobre-prorroga-escudo-social-que-vence-finales-ano-ya-llegara-lunes_7075560_0.html",
+     "s": [
+      "The Objective"
+     ]
+    }
+   ]
   }
  },
  "about": "Test d'actualitat del dia (secció Inici i Rànquing). El genera cada matí tools/update-test.js amb la IA de Cloudflare i una verificació. La primera resposta de 'a' és la correcta (l'app les barreja). 'k': actualitat o cultura.",
- "updated": 1797570566681
+ "updated": 1797656980617
 }

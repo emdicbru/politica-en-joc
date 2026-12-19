@@ -1,7 +1,77 @@
 {
   "about": "Preguntes del quiz de l'actualitat (secció Notícies). Les genera cada dia tools/update-quiz.js (GitHub Models, capa gratuïta) amb verificació; també se n'hi poden afegir a mà. Han de ser sobre els fets, no sobre els mitjans. La primera resposta de 'a' és la correcta (l'app les barreja). Cada pregunta es fa servir durant 10 dies a partir de 'd'.",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "questions": [
+    {
+      "d": "2026-12-19",
+      "t": "politica",
+      "q": "Quin partit ha reconegut que un dels seus diputats rep fons de la Eurocambra?",
+      "a": [
+        "Vox",
+        "PP",
+        "PSOE",
+        "Ciudadanos"
+      ],
+      "exp": "Segons diversos mitjans, Vox ha admès que un dels seus diputats cobra diners dels fons de la Eurocambra.",
+      "u": "https://www.abc.es/espana/vox-defiende-legalidad-trabajo-jose-maria-sanchez-20261218130126-nt.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-19",
+      "t": "parlament",
+      "q": "Quants pàgines de documents ha enviat el Govern a PP i Vox per al traspàs de poders?",
+      "a": [
+        "2.200",
+        "1.500",
+        "3.000",
+        "800"
+      ],
+      "exp": "El Govern ha remitit un dossier de 2.200 pàgines al PP i a Vox com a resposta a les seves sol·licituds per al traspàs de poders.",
+      "u": "https://www.abc.es/espana/moncloa-envia-pp-vox-2200-folios-informacion-20261218190620-nt.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-19",
+      "t": "internacional",
+      "q": "Quin termini mínim ha indicat la Fiscalia Europea per a la investigació sobre Vox?",
+      "a": [
+        "Tres mesos",
+        "Sis mesos",
+        "Un any",
+        "Dos setmanes"
+      ],
+      "exp": "Diverses fonts informen que la Fiscalia Europea ha anunciat que la investigació sobre Vox durarà com a mínim tres mesos.",
+      "u": "https://www.abc.es/espana/partido-abascal-foco-investigacion-fiscalia-europea-encima-20261219012155-nt.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-19",
+      "t": "justicia",
+      "q": "Quants empresaris han estat detinguts en una operació policial que investiga la finançament del partit d'Alvise Pérez?",
+      "a": [
+        "Tres",
+        "Cinc",
+        "Set",
+        "Deu"
+      ],
+      "exp": "L'operació policial ha resultat en la detenció de tres empresaris vinculats a una possible finançament il·legal del partit d'Alvise Pérez.",
+      "u": "https://www.abc.es/espana/tres-detenidos-operacion-policial-investiga-financiacion-partido-20261218123945-nt.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-19",
+      "t": "parlament",
+      "q": "Quants documents ha enviat el Govern a PP i Vox exclosos els informes del CNI?",
+      "a": [
+        "2.200",
+        "1.800",
+        "2.500",
+        "1.200"
+      ],
+      "exp": "El Govern ha enviat 2.200 pàgines de documents al PP i a Vox, excloent els informes del CNI, com a resposta a les seves peticions.",
+      "u": "https://elpais.com/espana/2026-12-18/el-gobierno-envia-a-pp-y-vox-la-documentacion-2200-paginas-de-datos-e-informes-que-solicitaron.html",
+      "auto": true
+    },
     {
       "d": "2026-12-18",
       "t": "justicia",
@@ -463,35 +533,7 @@
       "exp": "Segons diversos titulars, Vox ha criticat al PP per la seva postura i per acordar amb els socialdemòcrates en l'àmbit europeu, considerant-ho una desviació de la seva línia política.",
       "u": "https://www.eldiario.es/politica/vox-critica-pp-acuerdos-socialdemocratas-bruselas-linea-opuesta-negociacion_1_13727003.html",
       "auto": true
-    },
-    {
-      "d": "2026-12-09",
-      "t": "politica",
-      "q": "Quina acció ha pres Vox a nivell nacional respecte al vot CERA?",
-      "a": [
-        "Ha interposat recursos en diverses províncies per impugnar el resultat",
-        "Ha acceptat els resultats i no ha presentat cap recurs",
-        "Ha sol·licitat una revisió només a la província de Madrid",
-        "Ha abandonat el recurs després de la primera fase"
-      ],
-      "exp": "Vox ha interposat recursos contra el vot CERA a diverses províncies, argumentant un increment desproporcionat a favor del PSOE. Els recursos han generat retards en la entrega de credencials als diputats electes.",
-      "u": "https://www.abc.es/espana/vox-recurre-actas-voto-cera-provincias-junta-20261209115647-nt.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-09",
-      "t": "politica",
-      "q": "Quina acció ha pres el Govern en funcions respecte a les ajudes al cinema de Castilla i León?",
-      "a": [
-        "Ha portat el cas al Tribunal Constitucional per impugnar les ajudes",
-        "Ha aprovat les ajudes sense cap impugnació",
-        "Ha augmentat el finançament del cinema de la regió",
-        "Ha delegat la gestió de les ajudes a la comunitat autònoma"
-      ],
-      "exp": "El Govern en funcions ha interposat un recurs davant del Tribunal Constitucional per impugnar les ajudes al cinema de Castilla i León, considerant-les irregulars.",
-      "u": "https://www.abc.es/espana/castilla-leon/gobierno-funciones-lleva-constitucional-ayudas-cine-castilla-20261209131636-nt.html",
-      "auto": true
     }
   ],
-  "updatedAuto": "2026-12-18"
+  "updatedAuto": "2026-12-19"
 }

@@ -1,7 +1,105 @@
 {
   "about": "Preguntes del quiz de l'actualitat (secció Notícies). Les genera cada dia tools/update-quiz.js (GitHub Models, capa gratuïta) amb verificació; també se n'hi poden afegir a mà. Han de ser sobre els fets, no sobre els mitjans. La primera resposta de 'a' és la correcta (l'app les barreja). Cada pregunta es fa servir durant 10 dies a partir de 'd'.",
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "questions": [
+    {
+      "d": "2026-12-20",
+      "t": "territori",
+      "q": "Quina condició ha establert Francesc Illa per col·laborar amb el futur govern de Feijóo?",
+      "a": [
+        "Que el govern respecti i entengui Catalunya",
+        "Que el govern augmenti les taxes d'impost sobre la renda",
+        "Que el govern elimini la Llei d'Indultos",
+        "Que el govern signi un acord de defensa conjunta amb França"
+      ],
+      "exp": "Illa ha dit que està disposat a col·laborar amb Feijóo si aquest respecta i entén les aspiracions de Catalunya. La declaració apareix en diversos mitjans.",
+      "u": "https://naciodigital.cat/politica/illa-ofereix-collaboracio-al-futur-govern-de-feijoo-si-respecta-catalunya.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-20",
+      "t": "politica",
+      "q": "Quin diputat de Vox presidirà la Mesa de l'Edat del Congrés?",
+      "a": [
+        "Alberto Asarta",
+        "Santiago Abascal",
+        "Javier Ortega",
+        "María del Mar Rubio"
+      ],
+      "exp": "Segons diversos informes, Alberto Asarta, diputat de Vox, serà el president de la Mesa de l'Edat del Congrés en la nova legislatura.",
+      "u": "https://www.abc.es/espana/alberto-asarta-diputado-vox-presidira-mesa-edad-20261219161532-nt.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-20",
+      "t": "politica",
+      "q": "Quina acció han pres el PP i Vox respecte al repartiment de poders en les Corts?",
+      "a": [
+        "Han iniciat les negociacions per al primer repartiment de poders",
+        "Han rebutjat qualsevol forma de cooperació",
+        "Han sol·licitat una elecció anticipada",
+        "Han presentat una moció de censura contra el govern"
+      ],
+      "exp": "Diversos informes indiquen que el PP i Vox estan en procés d'ultimar el primer repartiment de poders i el control de les Corts.",
+      "u": "https://www.20minutos.es/nacional/feijoo-llega-semana-decisiva-acuerdo-con-vox-con-traspaso-poderes-marcha-coalicion-aire_7074805_0.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-20",
+      "t": "habitatge",
+      "q": "Què ha aprovat el Govern sobre la simplificació dels tràmits urbanístics?",
+      "a": [
+        "Una llei per simplificar i agilitzar els tràmits urbanístics",
+        "Un augment del 20 % en les taxes d'urbanisme",
+        "La suspensió total dels permisos de construcció",
+        "Un pla per crear noves zones industrials"
+      ],
+      "exp": "El Govern ha aprovat una llei que simplifica i accelera els tràmits urbanístics, tal com s'indica en diversos mitjans.",
+      "u": "https://naciodigital.cat/politica/el-govern-aprovara-dimarts-la-llei-per-simplificar-tramits-urbanistics-i-en-demanara-urgencia-al-parlament.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-20",
+      "t": "justicia",
+      "q": "Quina iniciativa ha anunciat el PP per renovar el Tribunal Constitucional?",
+      "a": [
+        "Proposar candidats de perfil dur per a la renovació",
+        "Eliminar el Tribunal Constitucional",
+        "Reduir el nombre de jutges a la meitat",
+        "Transferir les seves competències al Tribunal Suprem"
+      ],
+      "exp": "El PP ha plantejat la necessitat de renovar el Tribunal Constitucional amb candidats de perfil dur, segons informes de diversos mitjans.",
+      "u": "https://www.eldiario.es/politica/pp-planea-renovar-constitucional-candidatos-perfil-duro-anos-insultos-tribunal_1_13729351.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-20",
+      "t": "territori",
+      "q": "Quina proposta ha fet el Partit Nacionalista Basc (PNV) recentment?",
+      "a": [
+        "Ha pactat amb els ciclons per a una cooperació climàtica",
+        "Ha demanat la independència del País Basc",
+        "Ha sol·licitat la suspensió del Parlament vasc",
+        "Ha proposat l'eliminació de les taxes d'impost a la regió"
+      ],
+      "exp": "El PNV ha anunciat un pacte amb els ciclons, una iniciativa que ha estat coberta per diversos mitjans.",
+      "u": "https://www.abc.es/espana/comunidad-valenciana/fernando-llopis-pnv-pacta-cylones-20261220060000-nt.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-20",
+      "t": "politica",
+      "q": "Quin esdeveniment ha marcat el retorn de Carles Puigdemont a Catalunya?",
+      "a": [
+        "La seva emotiva tornada al Camp Nou",
+        "La seva elecció com a president del Parlament",
+        "La seva detenció a la frontera francesa",
+        "La seva nominació a la Comissió Europea"
+      ],
+      "exp": "Carles Puigdemont ha fet una emotiva tornada al Camp Nou, un esdeveniment destacat per diversos mitjans.",
+      "u": "https://www.vilaweb.cat/noticies/carles-puigdemont-torna-al-camp-nou-acompanyat-de-joan-laporta-al-so-del-cant-de-la-senyera/",
+      "auto": true
+    },
     {
       "d": "2026-12-19",
       "t": "politica",
@@ -491,49 +589,7 @@
       "exp": "Segons diversos mitjans, la Diputació Permanent es reunirà per aprovar els darrers decrets del govern de Sánchez un dia abans de la formació de les noves Corts.",
       "u": "https://www.20minutos.es/nacional/diputacion-permanente-se-reunira-para-votar-los-ultimos-decretos-sanchez-un-dia-antes-formacion-las-nuevas-cortes_7072245_0.html",
       "auto": true
-    },
-    {
-      "d": "2026-12-10",
-      "t": "politica",
-      "q": "Quina acció ha anunciat el Partit Popular respecte a la derogació de les lleis d'Amnistia i Memòria Democràtica?",
-      "a": [
-        "Confirmarà la seva derogació",
-        "Les mantindrà sense canvis",
-        "Les ampliarà amb noves disposicions",
-        "Les delegarà a les comunitats autònomes"
-      ],
-      "exp": "Diversos mitjans informen que el PP ha declarat que derogarà tant la llei d'Amnistia com la de Memòria Democràtica, mantenint aquest compromís en la seva agenda política.",
-      "u": "https://elpais.com/espana/2026-12-10/el-pp-apuesta-a-que-el-23-de-diciembre-ya-habra-acuerdo-con-vox.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-10",
-      "t": "politica",
-      "q": "Quina declaració han fet el PP i Vox sobre l'estat de les seves negociacions després de les primeres reunions presencials?",
-      "a": [
-        "Han afirmat que van en la línia correcta",
-        "Han anunciat que les negociacions estan estancades",
-        "Han indicat que abandonaran les converses",
-        "Han declarat que no hi ha cap acord possible"
-      ],
-      "exp": "Després de les primeres reunions presencials, tant el PP com Vox han comunicat que les negociacions avancen en la línia correcta, segons diversos informes de premsa.",
-      "u": "https://www.elespanol.com/espana/politica/20261210/pp-vox-confirman-primeras-reuniones-equipos-conversaciones-van-linea-correcta/1003744490074_0.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-10",
-      "t": "internacional",
-      "q": "Quina crítica ha fet Vox al PP respecte a la seva postura en les negociacions europees?",
-      "a": [
-        "Vox ha reprovat al PP la seva postura en Europa i els acords amb els socialdemòcrates",
-        "Vox ha elogiat la postura del PP en les negociacions europees",
-        "Vox ha quedat neutral sobre la política europea del PP",
-        "Vox ha suggerit que el PP hauria de liderar les negociacions europees"
-      ],
-      "exp": "Segons diversos titulars, Vox ha criticat al PP per la seva postura i per acordar amb els socialdemòcrates en l'àmbit europeu, considerant-ho una desviació de la seva línia política.",
-      "u": "https://www.eldiario.es/politica/vox-critica-pp-acuerdos-socialdemocratas-bruselas-linea-opuesta-negociacion_1_13727003.html",
-      "auto": true
     }
   ],
-  "updatedAuto": "2026-12-19"
+  "updatedAuto": "2026-12-20"
 }

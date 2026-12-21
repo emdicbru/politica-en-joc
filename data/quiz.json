@@ -1,7 +1,119 @@
 {
   "about": "Preguntes del quiz de l'actualitat (secció Notícies). Les genera cada dia tools/update-quiz.js (GitHub Models, capa gratuïta) amb verificació; també se n'hi poden afegir a mà. Han de ser sobre els fets, no sobre els mitjans. La primera resposta de 'a' és la correcta (l'app les barreja). Cada pregunta es fa servir durant 10 dies a partir de 'd'.",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "questions": [
+    {
+      "d": "2026-12-21",
+      "t": "politica",
+      "q": "Què ha decidit el Govern espanyol respecte a l'ex fiscal general Álvaro García Ortiz?",
+      "a": [
+        "Indultar-lo aquest dilluns",
+        "Destituir-lo del càrrec",
+        "Recol·locar-lo com a jutge",
+        "Condenar-lo per corrupció"
+      ],
+      "exp": "El Govern en funcions ha anunciat que indultarà l'ex fiscal general Álvaro García Ortiz en el Consell de Ministres del dilluns, una decisió que es reflecteix en diversos mitjans.",
+      "u": "https://www.vilaweb.cat/noticies/govern-espanyol-indultara-fiscal-general-alvaro-garcia-ortiz/",
+      "auto": true
+    },
+    {
+      "d": "2026-12-21",
+      "t": "politica",
+      "q": "Com ha qualificat el PP l'indult a García Ortiz?",
+      "a": [
+        "Vergonyós",
+        "Just i necessari",
+        "Irrelevant",
+        "Beneficiós per a la democràcia"
+      ],
+      "exp": "Diversos diaris del PP descriuen l'indult com a una acció vergonyosa del govern de Sánchez.",
+      "u": "https://www.lavanguardia.com/politica/20261220/11713505/pp-califica-vergonzoso-indulto-ex-fiscal-general-alvaro-garcia-ortiz.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-21",
+      "t": "politica",
+      "q": "Quina acusació ha fet el PP contra Sánchez en relació amb l'indult a García Ortiz?",
+      "a": [
+        "Condició de condescendència enfermiza amb el delicte",
+        "Violació de la Constitució",
+        "Manipulació del mercat financer",
+        "Abús de poder militar"
+      ],
+      "exp": "El PP ha denunciat que Sánchez mostra una condescendència enfermiza cap al delicte amb aquest indult.",
+      "u": "https://www.eldiario.es/politica/pp-acusa-sanchez-condescendencia-delito-indulto-garcia-ortiz-enfermiza_1_13749969.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-21",
+      "t": "politica",
+      "q": "Quin percentatge de documents del traspàs de poders, segons PP i Vox, ja estava disponible a internet?",
+      "a": [
+        "98,9 %",
+        "75 %",
+        "50 %",
+        "30 %"
+      ],
+      "exp": "PP i Vox han afirmat que el 98,9 % de la documentació entregada ja es trobava en línia.",
+      "u": "https://www.lavanguardia.com/politica/20261220/11713420/pp-vox-denuncian-falta-transparencia-gobierno-98-9-paginas-entregado-esta-internet.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-21",
+      "t": "politica",
+      "q": "Quina acció han pres PP i Vox per avançar les negociacions per formar govern?",
+      "a": [
+        "Han apurat el termini de negociació",
+        "Han posat una pausa indefinida",
+        "Han sol·licitat una elecció anticipada",
+        "Han demanat una nova elecció al Parlament"
+      ],
+      "exp": "Ambdós partits han anunciat que acceleraran el calendari de negociacions per arribar a un acord.",
+      "u": "https://www.lavanguardia.com/politica/20261221/11713431/pp-vox-apuran-plazo-negociacion-mayoria-mesa-congreso.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-21",
+      "t": "politica",
+      "q": "Com ha definit el Govern l'indult a García Ortiz en el context de l'era Sánchez?",
+      "a": [
+        "L'últim acte de l'era Sánchez",
+        "Un gest de continuïtat",
+        "Una mesura ordinària",
+        "Una iniciativa del nou govern"
+      ],
+      "exp": "El Govern ha presentat l'indult com l'última acció del govern de Pedro Sánchez abans de la transició.",
+      "u": "https://www.elmundo.es/espana/2026/12/20/6b27c266e4d4d810708b456f.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-21",
+      "t": "politica",
+      "q": "Quina resposta ha donat el Govern a la sol·licitud de PP i Vox sobre la informació del traspàs de poders?",
+      "a": [
+        "Ha entregat exactament el que van demanar",
+        "Ha refusat totalment la sol·licitud",
+        "Ha entregat només una part parcial",
+        "Ha demanat més temps per recopilar dades"
+      ],
+      "exp": "El Govern ha afirmat que la documentació facilitada a PP i Vox és exactament la que van sol·licitar.",
+      "u": "https://www.europapress.es/nacional/noticia-gobierno-responde-informacion-remitida-pp-vox-pidieron-exactamente-les-invita-estudiarla-20261220190008.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-21",
+      "t": "politica",
+      "q": "Quina ha estat la reacció del PP i Vox davant la informació del traspàs que consideren ja pública?",
+      "a": [
+        "Denuncien falta de transparència i consideren que ja era pública",
+        "La consideren completa i suficient",
+        "La rebutgen com a falsificada",
+        "La demanen que sigui revisada per la Cort"
+      ],
+      "exp": "Ambdós partits han denunciat que la major part de la documentació entregada ja era accessible a internet, acusant al Govern de falta de transparència.",
+      "u": "https://www.lavanguardia.com/politica/20261220/11713420/pp-vox-denuncian-falta-transparencia-gobierno-98-9-paginas-entregado-esta-internet.html",
+      "auto": true
+    },
     {
       "d": "2026-12-20",
       "t": "territori",
@@ -547,49 +659,7 @@
       "exp": "Després de nou anys d'exili, Carles Puigdemont ha tornat a Catalunya, rebent homenatge i una gran acollida a la seva ciutat natal, Amer. (Reportat per VilaWeb i La Vanguardia).",
       "u": "https://www.vilaweb.cat/noticies/puigdemont-homenatge-daniel-cardona-acte-rebuda-parlament/",
       "auto": true
-    },
-    {
-      "d": "2026-12-11",
-      "t": "internacional",
-      "q": "Què ha declarat Feijóo sobre les relacions d'Espanya amb Israel després de la visita d'Eisenkot?",
-      "a": [
-        "Ha felicitat a Eisenkot i ha promès una nova etapa de cooperació",
-        "Ha criticat la política d'Eisenkot i ha anunciat sancions",
-        "Ha mantingut una postura neutral i ha demanat més diàleg",
-        "Ha rebutjat qualsevol contacte amb Israel fins a noves eleccions"
-      ],
-      "exp": "Feijóo ha felicitat el ministre israelià Gadi Eisenkot i ha assegurat que Espanya iniciarà una nova etapa de relacions amb Israel, segons diversos mitjans espanyols.",
-      "u": "https://www.20minutos.es/nacional/feijoo-felicita-eisenkot-promete-una-nueva-etapa-las-relaciones-con-israel-trabajaremos-por-paz-oriente-medio_7072174_0.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-11",
-      "t": "politica",
-      "q": "Quin termini ha fixat Vox per que el nou govern comenci a funcionar i quina aportació ha promès?",
-      "a": [
-        "Un mes i mig, amb la incorporació de tècnics al govern",
-        "Tres mesos, amb la creació d'un nou ministeri d'energia",
-        "Sis setmanes, amb la reducció d'impostos per a petites empreses",
-        "Un any, amb la implementació d'un pla de reforma educativa"
-      ],
-      "exp": "Vox ha indicat que el govern ha d'estar operatiu en un termini d'un mes i mig i ha assegurat que aportarà perfils tècnics, encara que no ocupi càrrecs ministerials.",
-      "u": "https://www.eldebate.com/espana/20261211/vox-da-mes-medio-pp-poner-marcha-gobierno-promete-aportar-tecnicos-aunque-no-entre_490574.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-11",
-      "t": "parlament",
-      "q": "Quina decisió ha pres la Diputació Permanent un dia abans de la constitució de les noves Corts?",
-      "a": [
-        "Votar els últims decrets del govern de Sánchez",
-        "Aprovar una nova llei d'autonomia per a Catalunya",
-        "Convocar una consulta popular sobre la reforma electoral",
-        "Nombrar un nou president de la Diputació"
-      ],
-      "exp": "Segons diversos mitjans, la Diputació Permanent es reunirà per aprovar els darrers decrets del govern de Sánchez un dia abans de la formació de les noves Corts.",
-      "u": "https://www.20minutos.es/nacional/diputacion-permanente-se-reunira-para-votar-los-ultimos-decretos-sanchez-un-dia-antes-formacion-las-nuevas-cortes_7072245_0.html",
-      "auto": true
     }
   ],
-  "updatedAuto": "2026-12-20"
+  "updatedAuto": "2026-12-21"
 }

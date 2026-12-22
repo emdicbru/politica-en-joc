@@ -1,7 +1,63 @@
 {
   "about": "Preguntes del quiz de l'actualitat (secció Notícies). Les genera cada dia tools/update-quiz.js (GitHub Models, capa gratuïta) amb verificació; també se n'hi poden afegir a mà. Han de ser sobre els fets, no sobre els mitjans. La primera resposta de 'a' és la correcta (l'app les barreja). Cada pregunta es fa servir durant 10 dies a partir de 'd'.",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "questions": [
+    {
+      "d": "2026-12-22",
+      "t": "justicia",
+      "q": "Quin fet ha anunciat el Govern respecte al maquinista del tren Alvia?",
+      "a": [
+        "Ha concedit un indult al maquinista del Alvia",
+        "Ha condemnat el maquinista del Alvia a una pena de presó",
+        "Ha ordenat la seva expulsió del servei ferroviari",
+        "Ha iniciat una investigació per corrupció contra el maquinista"
+      ],
+      "exp": "El Govern ha aprovat un indult parcial per al maquinista del tren Alvia, reduint la seva condemna. La mesura apareix tant en la cobertura d'ABC com en la d'El Debate.",
+      "u": "https://www.abc.es/espana/gobierno-indulta-parcialmente-maquinista-alvia-accidente-ferroviario-20261221102136-nt.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-22",
+      "t": "habitatge",
+      "q": "Quina iniciativa legislativa han presentat el PP i Vox en matèria d'habitatge a Castella i Lleó?",
+      "a": [
+        "Proposen una nova llei de vivienda que prioritza l'arrelament real i verificable",
+        "Demanen l'abolició total de les lleis d'habitatge existent",
+        "Proposen augmentar els impostos a la propietat per finançar habitatge social",
+        "Soliciten la creació d'un fons europeu d'habitatge per la regió"
+      ],
+      "exp": "El PP i Vox han presentat una proposta de llei d'habitatge que posa èmfasi en l'arrelament real i verificable dels propietaris, segons informes d'ABC i d'El Mundo.",
+      "u": "https://www.abc.es/espana/castilla-leon/pp-vox-plantean-nueva-ley-vivienda-castilla-20261221130540-nt.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-22",
+      "t": "parlament",
+      "q": "Quin acord ha pres el PSOE amb ERC respecte a la composició de la Mesa del Congrés?",
+      "a": [
+        "Cedirà un lloc a ERC a la Mesa del Congrés",
+        "Negarà qualsevol representació a ERC a la Mesa del Congrés",
+        "Cedirà dos llocs a ERC a la Mesa del Senat",
+        "Proposarà un acord de rotació de places entre ERC i el PSOE"
+      ],
+      "exp": "El PSOE ha acceptat cedir una plaça a ERC a la Mesa del Congrés, tal com s'indica en les notícies de 20minutos i La Vanguardia.",
+      "u": "https://www.20minutos.es/nacional/psoe-pacta-ceder-un-puesto-erc-mesa-congreso-otro-frente-amplio-senado_7076451_0.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-22",
+      "t": "campanya",
+      "q": "Quina decisió han pres el PP i Vox respecte al pacte programàtic abans del 23 de novembre?",
+      "a": [
+        "Han allunyat el pacte programàtic abans del 23",
+        "Han signat el pacte programàtic el 22 de novembre",
+        "Han decidit posposar la negociació del pacte fins a gener",
+        "Han augmentat el contingut del pacte amb noves mesures econòmiques"
+      ],
+      "exp": "Segons Europa Press i NacióDigital, el PP i Vox han decidit allunyar un pacte programàtic abans del 23 de novembre, mostrant una ruptura en les negociacions.",
+      "u": "https://www.europapress.es/nacional/noticia-pp-vox-alejan-pacto-programatico-antes-dia-23-cerrar-primer-acuerdo-mesas-congreso-senado-20261221180457.html",
+      "auto": true
+    },
     {
       "d": "2026-12-21",
       "t": "politica",
@@ -589,77 +645,7 @@
       "exp": "El Debate (107) indica que el PP afirma treballar en un acord sòlid i estable, mentre El Español (0) destaca que les negociacions s’estan accelerant per tancar acords concretes.",
       "u": "https://www.eldebate.com/espana/andalucia/malaga/20261212/bendodo-anuncia-pp-trabaja-acuerdo-solido-estable-gobernar-espana_491051.html",
       "auto": true
-    },
-    {
-      "d": "2026-12-12",
-      "t": "politica",
-      "q": "Quina reacció han tingut el PP i Vox envers la llei d'amnistia després del retorn de Puigdemont?",
-      "a": [
-        "Han criticat la llei d'amnistia, acusant-la de ser un obstacle a la justícia",
-        "Han donat suport a la llei d'amnistia com a pas cap a la reconciliació",
-        "Han demanat la seva revisió per incloure més mesures de protecció social",
-        "Han quedat neutres i esperen a que el Govern la modifiqui"
-      ],
-      "exp": "Després del retorn de Puigdemont, tant el PP com Vox van emetre declaracions en les quals carregaven contra la llei d'amnistia, considerant-la inadequada. (Vigents en 20minutos i La Vanguardia).",
-      "u": "https://www.20minutos.es/nacional/reacciones-regreso-puigdemont-cataluna-pp-vox-cargan-contra-ley-amnistia_7072658_0.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-12",
-      "t": "politica",
-      "q": "Quina decisió ha pres la Junta Electoral Central respecte als recursos de Vox contra l'escrutini del vot exterior en 35 províncies?",
-      "a": [
-        "Ha desestimat tots els recursos presentats per Vox",
-        "Ha acceptat parcialment els recursos i ha ordenat una revisió",
-        "Ha suspès temporalment el recompte fins a nova investigació",
-        "Ha delegat la decisió a les comissions autonòmiques"
-      ],
-      "exp": "La Junta Electoral Central ha rebutjat completament els recursos interposats per Vox contra el recompte del vot exterior en 35 províncies, mantenint la validesa dels resultats. (Informació de El Mundo i 20minutos).",
-      "u": "https://www.elmundo.es/espana/2026/12/12/6b1d5338e9cf4ab07e8b4584.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-12",
-      "t": "politica",
-      "q": "Què ha afirmat Santiago Abascal sobre el propòsit del vot a Vox i quin tipus de canvi ha promès?",
-      "a": [
-        "Ha dit que no van votar per «ocupar un lloc» i ha promès un canvi «profund però tranquil»",
-        "Ha assegurat que el seu objectiu era ocupar el govern i ha promès una revolució radical",
-        "Ha indicat que el vot era per mantenir l'statu quo i ha promès una política d'estancament",
-        "Ha declarat que el vot era per reforçar les polítiques d'immigració i ha promès un canvi abrupt"
-      ],
-      "exp": "Abascal ha explicat que el suport a Vox no tenia la intenció d'ocupar posicions, i ha presentat la seva proposta de govern com un canvi profund però tranquil. (Cites de 20minutos i El Debate).",
-      "u": "https://www.20minutos.es/nacional/abascal-afirma-que-no-han-votado-vox-para-ocupar-un-sitio-promete-un-cambio-profundo-pero-tranquilo_7072682_0.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-12",
-      "t": "internacional",
-      "q": "Quina acció ha pres Álvarez de Toledo a Veneçuela en relació amb el suport del PP i les sancions a Delcy Rodríguez?",
-      "a": [
-        "S'ha reunit amb Machado per transferir el suport del PP mantenint les sancions a Delcy Rodríguez",
-        "Ha demanat la retirada de totes les sancions i ha ofert suport total al govern de Delcy",
-        "Ha anunciat la suspensió del suport del PP i la cancel·lació de les sancions",
-        "Ha organitzat una manifestació a favor de la normalització total de les relacions"
-      ],
-      "exp": "Álvarez de Toledo ha viatjat a Veneçuela per reunir-se amb Machado, on ha comunicat el suport del PP al moviment opositor, tot mantenint les sancions contra la ministra Delcy Rodríguez. (Fonts: eldiario.es i La Vanguardia).",
-      "u": "https://www.eldiario.es/politica/alvarez-toledo-reune-machado-venezuela-trasladarle-apoyo-feijoo-pp-exige-mantener-sanciones-delcy-rodriguez_1_13731640.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-12",
-      "t": "politica",
-      "q": "Quin esdeveniment ha marcat el retorn de Carles Puigdemont a Catalunya després de nou anys d'exili?",
-      "a": [
-        "El seu retorn a Catalunya i la recepció pública a la seva localitat natal, Amer",
-        "La seva elecció com a president del Parlament de Catalunya",
-        "La signatura d'un acord de pau amb el Govern espanyol",
-        "La seva designació com a ambaixador d'Espanya a la Unió Europea"
-      ],
-      "exp": "Després de nou anys d'exili, Carles Puigdemont ha tornat a Catalunya, rebent homenatge i una gran acollida a la seva ciutat natal, Amer. (Reportat per VilaWeb i La Vanguardia).",
-      "u": "https://www.vilaweb.cat/noticies/puigdemont-homenatge-daniel-cardona-acte-rebuda-parlament/",
-      "auto": true
     }
   ],
-  "updatedAuto": "2026-12-21"
+  "updatedAuto": "2026-12-22"
 }

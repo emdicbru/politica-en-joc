@@ -1,7 +1,91 @@
 {
   "about": "Preguntes del quiz de l'actualitat (secció Notícies). Les genera cada dia tools/update-quiz.js (GitHub Models, capa gratuïta) amb verificació; també se n'hi poden afegir a mà. Han de ser sobre els fets, no sobre els mitjans. La primera resposta de 'a' és la correcta (l'app les barreja). Cada pregunta es fa servir durant 10 dies a partir de 'd'.",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "questions": [
+    {
+      "d": "2026-12-23",
+      "t": "parlament",
+      "q": "Qui presidirà el Congrés dels Diputats en la nova legislatura?",
+      "a": [
+        "Álvarez de Toledo",
+        "Pedro Rollán",
+        "Cayetana Gamarra",
+        "Rafael Segovia"
+      ],
+      "exp": "Diversos mitjans confirmen que Álvarez de Toledo ha estat elegida presidenta del Congrés després de la constitució de les Corts.",
+      "u": "https://www.elespanol.com/espana/politica/20261223/alvarez-toledo-presidira-congreso-izquierda-pie-guerra-pinganillos-formulas-acatamiento/1003744504171_0.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-23",
+      "t": "parlament",
+      "q": "Quins partits van prendre el control del poder legislatiu amb la constitució del Congrés i del Senat?",
+      "a": [
+        "PP i Vox",
+        "PSOE i ERC",
+        "PP i PSOE",
+        "Vox i PNV"
+      ],
+      "exp": "Segons diversos informes, el PP i Vox van aconseguir la majoria i van assumir el control del Congrés i del Senat en la sessió inaugural.",
+      "u": "https://www.lavanguardia.com/politica/20261223/11715255/pp-vox-toman-control-legislativo-constitucion-congreso-senado.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-23",
+      "t": "campanya",
+      "q": "Quin termini va fixar Vox per decidir si entra al govern?",
+      "a": [
+        "La primera quinzena de gener",
+        "El dia 23 de novembre",
+        "El 31 de desembre",
+        "El 15 de febrer"
+      ],
+      "exp": "Vox va anunciar que comunicarà la seva decisió d’entrar al govern a principis de gener, concretament la primera quinzena.",
+      "u": "https://www.europapress.es/nacional/noticia-vox-apunta-primera-quincena-enero-dar-conocer-decision-entrar-gobierno-20261222163806.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-23",
+      "t": "politica",
+      "q": "Què va exigir el PP a Sánchez respecte al traspàs de poders?",
+      "a": [
+        "Més claredat i informació detallada",
+        "Un augment del pressupost per a les Corts",
+        "La dimissió del ministre d’Interior",
+        "La convocació d’un referèndum autonòmic"
+      ],
+      "exp": "El PP ha demanat a Sánchez que proporcioni informació més clara i completa sobre el procés de traspàs de poders.",
+      "u": "https://naciodigital.cat/politica/pp-i-vox-demanen-mes-claredat-al-govern-de-sanchez-en-la-nova-reunio-pel-traspas-de-poders.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-23",
+      "t": "politica",
+      "q": "Quina mesura ha pres Feijóo respecte al “verso suelto” i al poder d’arbitrar el Congrés?",
+      "a": [
+        "L’ha separat del Govern i li ha donat la facultat d’arbitrar el Congrés",
+        "L’ha nomenat com a nou president del Senat",
+        "L’ha promogut a ministre d’Exteriors",
+        "L’ha expulsat del partit"
+      ],
+      "exp": "Feijóo ha retirat el “verso suelto” del Govern i li ha assignat la responsabilitat d’arbitrar les decisions del Congrés.",
+      "u": "https://www.infolibre.es/politica/feijoo-aparta-gobierno-verso-suelto-le-entrega-arbitrar-congreso_1_2243166.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-23",
+      "t": "parlament",
+      "q": "Quines persones dirigiran la sessió constitutiva del nou Congrés?",
+      "a": [
+        "Un militar de Vox i dos joves de Vox i ERC",
+        "Dos militars del PSOE i una diputada d’ERC",
+        "Un senador del PP i una diputada del PNV",
+        "Tres membres del govern autonòmic de Catalunya"
+      ],
+      "exp": "Segons els informes, la sessió inaugural serà presidida per un militar vinculat a Vox i per dos joves representants de Vox i ERC.",
+      "u": "https://www.europapress.es/nacional/noticia-militar-vox-dos-jovenes-vox-erc-dirigiran-sesion-constitutiva-nuevo-congreso-20261223073337.html",
+      "auto": true
+    },
     {
       "d": "2026-12-22",
       "t": "justicia",
@@ -533,119 +617,7 @@
       "exp": "Segons diversos informes, Feijóo ha sol·licitat a Sánchez informació detallada sobre les comptes públiques, la situació de Gibraltar, la qüestió de Ceuta i el Sàhara, així com temes relacionats amb Europa i Marruec.",
       "u": "https://www.20minutos.es/nacional/feijoo-concentra-politica-exterior-las-cuentas-publicas-sus-principales-exigencias-sanchez-para-traspaso_7073221_0.html",
       "auto": true
-    },
-    {
-      "d": "2026-12-13",
-      "t": "campanya",
-      "q": "Quina acció han pres el PP i Vox respecte a les negociacions per formar govern després del 29‑N?",
-      "a": [
-        "Han accelerat les negociacions per intentar tancar acords aquesta setmana",
-        "Han posat una pausa a les negociacions fins a gener",
-        "Han descartat qualsevol possibilitat d’acord i s’han replegat",
-        "Han sol·licitat una elecció anticipada per trencar el bloqueig"
-      ],
-      "exp": "Segons El Español (0) i 20minutos (8), el PP i Vox han intensificat les negociacions per tancar acords concretes durant la setmana següent.",
-      "u": "https://www.elespanol.com/espana/politica/20261213/ultima-hora-politica-directo-pp-vox-aceleran-negociaciones-intentar-cerrar-acuerdos-concretos-semana/1003744492691_10.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-13",
-      "t": "internacional",
-      "q": "Quina acció ha anunciat Álvarez de Toledo junt amb Corina Machado respecte a la dictadura de Delcy Rodríguez?",
-      "a": [
-        "Derribar la dictadura de Delcy com es va fer amb el mur de Sánchez",
-        "Negociar una nova aliança amb el govern de Delcy",
-        "Proposar sancions addicionals contra el govern de Delcy",
-        "Retirar el suport a les polítiques de Delcy sense canvis"
-      ],
-      "exp": "Álvarez de Toledo i Corina Machado han declarat que volen acabar amb la dictadura de Delcy Rodríguez, comparant-ho amb la caiguda del mur de Berlín (41, 53).",
-      "u": "https://www.20minutos.es/nacional/alvarez-toledo-junto-corina-machado-vamos-derribar-dictadura-delcy-derribamos-muro-sanchez_7072699_0.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-13",
-      "t": "politica",
-      "q": "Quina promesa ha fet Santiago Abascal sobre el tipus de canvi que vol portar a Espanya?",
-      "a": [
-        "Promet un canvi profund però tranquil",
-        "Promet una revolució radical i immediata",
-        "Promet mantenir l’estatus quo sense reformes",
-        "Promet una política d’obertura migratòria massiva"
-      ],
-      "exp": "Abascal ha repetit en diversos mitjans (El Español 16, 20minutos 55, El Debate 66) que el seu objectiu és un canvi “profund però tranquil”.",
-      "u": "https://www.elespanol.com/espana/politica/20261213/abascal-converge-feijoo-italia-ofrece-conversar-socialdemocracia-promete-cambio-profundo-tranquilo/1003744492653_0.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-13",
-      "t": "politica",
-      "q": "Quina decisió ha pres la Junta Electoral Central respecte als recursos de Vox sobre el vot exterior?",
-      "a": [
-        "Ha desestimat tots els recursos i ha ordenat proclamar els diputats electes",
-        "Ha acceptat alguns recursos i anul·lat part del vot exterior",
-        "Ha posat en suspensió el recompte fins a nova revisió judicial",
-        "Ha delegat la decisió a les comissions provincials"
-      ],
-      "exp": "Diversos mitjans (El Español 90, 20minutos 102, Europa Press 106) informen que la JEC ha rebutjat tots els recursos de Vox i ha ordenat la proclamació dels diputats electes.",
-      "u": "https://www.elmundo.es/espana/2026/12/12/6b1d5338e9cf4ab07e8b4584.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-13",
-      "t": "politica",
-      "q": "Com ha descrito 20minutos el govern que pretén formar Feijóo?",
-      "a": [
-        "Un govern de centrodreta reformista",
-        "Una coalició d’esquerra radical",
-        "Un govern d’extrema dreta sense moderació",
-        "Una administració de transició conservadora"
-      ],
-      "exp": "Segons 20minutos (40) i Ara (6), Feijóo apunta a un govern de centre-dreta amb caràcter reformista.",
-      "u": "https://www.20minutos.es/nacional/feijoo-revela-formara-gobierno-centroderecha-reformista-defendera-politica-europea-refuerzo-fronterizo_7072700_0.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-13",
-      "t": "internacional",
-      "q": "Quina ha estat la cobertura internacional del retorn de Puigdemont?",
-      "a": [
-        "Ha generat una gran ressò en la premsa internacional",
-        "Ha passat desapercebuda a nivell mundial",
-        "Ha estat condemnada per tots els mitjans estrangers",
-        "Ha estat ignorada per la comunitat internacional"
-      ],
-      "exp": "El retorn de Puigdemont ha estat destacat per la premsa internacional (VilaWeb 36) i ha estat objecte de cobertura a mitjans com El Mundo (80).",
-      "u": "https://www.vilaweb.cat/noticies/gran-resso-en-la-premsa-internacional-del-retorn-del-president-puigdemont/",
-      "auto": true
-    },
-    {
-      "d": "2026-12-13",
-      "t": "internacional",
-      "q": "Quina pressió ha exercit Vox sobre el PP respecte a les aliances d'Espanya a Europa?",
-      "a": [
-        "Vox pressiona al PP per canviar les aliances d'Espanya a Europa",
-        "Vox demana al PP que mantingui les aliances actuals sense canvis",
-        "Vox proposa una nova aliança amb el partit socialista europeu",
-        "Vox es mostra neutral respecte a les aliances europees del PP"
-      ],
-      "exp": "El Mundo (34) i 20minutos (8) informen que Vox ha pressionat al PP per modificar les aliances europees d'Espanya.",
-      "u": "https://www.elmundo.es/espana/2026/12/13/6b1d7d3be85eced1338b45a0.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-13",
-      "t": "campanya",
-      "q": "Quina ha declarat el PP sobre l’estat de les negociacions amb Vox per a formar govern?",
-      "a": [
-        "El PP treballa en un acord sòlid i estable per governar Espanya",
-        "El PP ha abandonat les negociacions i buscarà altres socis",
-        "El PP ha posat una pausa indefinida a les converses amb Vox",
-        "El PP ha acceptat una coalició minoritària sense Vox"
-      ],
-      "exp": "El Debate (107) indica que el PP afirma treballar en un acord sòlid i estable, mentre El Español (0) destaca que les negociacions s’estan accelerant per tancar acords concretes.",
-      "u": "https://www.eldebate.com/espana/andalucia/malaga/20261212/bendodo-anuncia-pp-trabaja-acuerdo-solido-estable-gobernar-espana_491051.html",
-      "auto": true
     }
   ],
-  "updatedAuto": "2026-12-22"
+  "updatedAuto": "2026-12-23"
 }

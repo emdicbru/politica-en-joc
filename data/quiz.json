@@ -1,7 +1,77 @@
 {
   "about": "Preguntes del quiz de l'actualitat (secció Notícies). Les genera cada dia tools/update-quiz.js (GitHub Models, capa gratuïta) amb verificació; també se n'hi poden afegir a mà. Han de ser sobre els fets, no sobre els mitjans. La primera resposta de 'a' és la correcta (l'app les barreja). Cada pregunta es fa servir durant 10 dies a partir de 'd'.",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "questions": [
+    {
+      "d": "2026-12-24",
+      "t": "politica",
+      "q": "Quina mesura han proposat el PP i Vox respecte a l'ús de les llengües cooficials al Congrés?",
+      "a": [
+        "Volen limitar l'ús de les llengües cooficials i imposar l'espanyol com a única llengua de treball",
+        "Proposen crear una comissió mixta per promoure l'ús del català i del basc al Congrés",
+        "Demanen que cada grup parlamentari pugui decidir quina llengua utilitzar en les seves reunions internes",
+        "Soliciten que el Congrés publiqui simultàniament tots els debats en les quatre llengües cooficials"
+      ],
+      "exp": "El PP i Vox han anunciat una reforma del Reglament del Congrés que pretén restringir l'ús de les llengües cooficials, defensant l'ús exclusiu de l'espanyol. La proposta apareix en diversos mitjans.",
+      "u": "https://www.eldiario.es/politica/pp-vox-prometen-reforma-profundidad-congreso-ponen-diana-lenguas-cooficiales_1_13757362.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-24",
+      "t": "politica",
+      "q": "Quina reducció han proposat el PP i Vox per a la subvenció econòmica que reben els grups parlamentaris al Congrés?",
+      "a": [
+        "Reduir a la meitat la quantitat assignada a cada grup",
+        "Eliminar completament la subvenció i finançar els grups amb recursos propis",
+        "Incrementar la subvenció en un 20% per als grups minoritaris",
+        "Mantenir la subvenció actual però redistribuir-la segons la mida del grup"
+      ],
+      "exp": "Segons diversos informes, el PP i Vox volen tallar a la meitat la dotació econòmica fixa que rep cada grup parlamentari al Congrés, com a part del seu programa de reforma institucional.",
+      "u": "https://www.eldebate.com/espana/20261223/pp-vox-plantean-recortar-mitad-asignacion-economica-reciben-grupos-parlamentarios-congreso_495022.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-24",
+      "t": "politica",
+      "q": "Quines dates ha fixat el Rei Felip VI per a la ronda de consultes sobre la investidura de Feijóo?",
+      "a": [
+        "28 i 29 de desembre",
+        "15 i 16 de gener",
+        "3 i 4 de novembre",
+        "22 i 23 de desembre"
+      ],
+      "exp": "El monarca ha convocat una ronda de consultes amb els partits el 28 i 29 de desembre per avaluar el suport a la investidura del president del Govern, Alberto Núñez Feijóo.",
+      "u": "https://www.europapress.es/nacional/noticia-felipe-vi-cita-partidos-28-29-diciembre-sondear-apoyos-feijoo-investidura-20261223202133.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-24",
+      "t": "politica",
+      "q": "En quina setmana s'ha anunciat que tindrà lloc la investidura d'Alberto Núñez Feijóo?",
+      "a": [
+        "La setmana del 11 de gener",
+        "La setmana del 1 de febrer",
+        "La setmana del 20 de desembre",
+        "La setmana del 5 de març"
+      ],
+      "exp": "Diverses fonts confirmen que la investidura de Feijóo es programarà per a la setmana que comença el 11 de gener, coincidint amb el calendari parlamentari establert.",
+      "u": "https://www.elespanol.com/espana/politica/20261224/ultima-hora-politica-directo-investidura-feijoo-presidente-gobierno-semana-enero/1003744506402_10.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-24",
+      "t": "politica",
+      "q": "Quina ha estat la postura del PP respecte a la possibilitat que Vox entri al govern després de diverses negociacions?",
+      "a": [
+        "Ha admès que no sap si Vox entrarà al govern i ha posat el pacte en espera fins després de Reis",
+        "Ha confirmat que Vox formarà part del govern en una coalició majoritària",
+        "Ha descartat completament qualsevol acord amb Vox",
+        "Ha proposat una coalició de tres partits amb el PSOE com a tercer membre"
+      ],
+      "exp": "El PP ha declarat que, malgrat diversos intents de negociació, encara desconeix si Vox formarà part del govern i ha ajornat el pacte fins després de les festes de Reis.",
+      "u": "https://www.20minutos.es/nacional/pp-admite-que-no-sabe-si-vox-entrara-gobierno-tras-tantearle-varias-veces-sin-exito-aleja-pacto-hasta-despues-reyes_7077314_0.html",
+      "auto": true
+    },
     {
       "d": "2026-12-23",
       "t": "parlament",
@@ -619,5 +689,5 @@
       "auto": true
     }
   ],
-  "updatedAuto": "2026-12-23"
+  "updatedAuto": "2026-12-24"
 }

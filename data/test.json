@@ -1,352 +1,5 @@
 {
  "days": {
-  "2026-12-01": {
-   "v": 2,
-   "n": 10,
-   "model": "claude",
-   "questions": [
-    {
-     "k": "actualitat",
-     "t": "campanya",
-     "q": "Quin partit ha guanyat les eleccions generals del 29 de novembre de 2026?",
-     "a": [
-      "Partit Popular",
-      "PSOE",
-      "Vox",
-      "ERC"
-     ],
-     "exp": "El PP de Feijóo va ser el partit més votat a les eleccions generals del 29N.",
-     "u": "https://www.abc.es/espana/claves-explican-victoria-feijoo-20261130194046-nt.html",
-     "s": [
-      "ABC",
-      "El Español"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "politica",
-     "q": "Quin polític ha dimitit com a líder del PSOE després de les eleccions del 29N?",
-     "a": [
-      "Pedro Sánchez",
-      "Salvador Illa",
-      "Óscar López",
-      "María Jesús Montero"
-     ],
-     "exp": "Pedro Sánchez va anunciar la dimissió com a líder del PSOE després dels resultats electorals.",
-     "u": "https://www.abc.es/espana/sanchez-dimite-lider-psoe-20261130113604-nt.html",
-     "s": [
-      "ABC",
-      "El País"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "politica",
-     "q": "Quin òrgan dirigirà provisionalment el PSOE després de la dimissió de Sánchez?",
-     "a": [
-      "Una comissió gestora",
-      "Un comitè electoral",
-      "Un tribunal d'arbitratge",
-      "Una assemblea de militants"
-     ],
-     "exp": "El PSOE serà dirigit per una comissió gestora mentre no s'elegeixi un nou líder.",
-     "u": "https://www.abc.es/espana/comision-gestora-psoe-dirigira-partido-forma-dura-20261130184118-nt.html",
-     "s": [
-      "ABC",
-      "eldiario.es"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "internacional",
-     "q": "Quin país europeu ha reelegit Ulf Kristersson com a primer ministre?",
-     "a": [
-      "Suècia",
-      "Noruega",
-      "Dinamarca",
-      "Finlàndia"
-     ],
-     "exp": "Kristersson ha estat reelegit primer ministre de Suècia, amb govern conservador.",
-     "u": "https://www.ara.cat/internacional/europa/suecia-repeteix-govern-conservador-despres-esquerres-no-s-hagin-posat-d-acord_1_5928608.html",
-     "s": [
-      "Ara",
-      "VilaWeb"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "campanya",
-     "q": "En quin mes del 2027 estan previstes les eleccions municipals i autonòmiques?",
-     "a": [
-      "Maig",
-      "Març",
-      "Juny",
-      "Octubre"
-     ],
-     "exp": "Les municipals i autonòmiques estan previstes per al 23 de maig de 2027.",
-     "u": "https://www.vilaweb.cat/noticies/sis-mesos-eleccions-illes-vox-pp/",
-     "s": [
-      "VilaWeb",
-      "ABC"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "politica",
-     "q": "Quin expresident del Govern espanyol ha qualificat la dimissió de Sánchez de «lògica i coherent»?",
-     "a": [
-      "Felipe González",
-      "José María Aznar",
-      "José Luis Rodríguez Zapatero",
-      "Mariano Rajoy"
-     ],
-     "exp": "Felipe González va dir que la dimissió de Sánchez era «lògica i coherent» i va demanar «desbunkeritzar» el partit.",
-     "u": "https://www.eldiario.es/politica/felipe-gonzalez-describe-dimision-sanchez-logica-coherente-pide-salir-bunker_1_13706757.html",
-     "s": [
-      "El Mundo",
-      "eldiario.es"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "cultura",
-     "q": "Com es diu el parlament de Suècia?",
-     "a": [
-      "Riksdag",
-      "Storting",
-      "Folketing",
-      "Eduskunta"
-     ],
-     "exp": "El Riksdag és el parlament de Suècia; el Storting és el noruec i el Folketing, el danès.",
-     "u": "https://www.ara.cat/internacional/europa/suecia-repeteix-govern-conservador-despres-esquerres-no-s-hagin-posat-d-acord_1_5928608.html",
-     "s": [
-      "Ara",
-      "VilaWeb"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "historia",
-     "q": "Quin any es va aprovar en referèndum la Constitució espanyola vigent?",
-     "a": [
-      "1978",
-      "1975",
-      "1981",
-      "1982"
-     ],
-     "exp": "La Constitució espanyola es va aprovar en referèndum el 6 de desembre de 1978.",
-     "u": "https://www.20minutos.es/nacional/que-implica-partido-politico-tenga-propio-grupo-parlamentario-congreso_7067646_0.html",
-     "s": [
-      "20minutos",
-      "ABC"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "geografia",
-     "q": "En quin parc de Barcelona hi ha la seu del Parlament de Catalunya?",
-     "a": [
-      "Parc de la Ciutadella",
-      "Parc Güell",
-      "Parc de Montjuïc",
-      "Parc del Laberint d'Horta"
-     ],
-     "exp": "El Parlament de Catalunya té la seu al parc de la Ciutadella.",
-     "u": "https://www.ara.cat/politica/eleccions-generals/raquel-sans-erc-deixara-vicepresidencia-parlament-gener_25_5929016.html",
-     "s": [
-      "Ara",
-      "NacióDigital"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "cultura",
-     "q": "Quin pintor va crear el Guernica, obra relacionada amb la localitat basca de Gernika?",
-     "a": [
-      "Pablo Picasso",
-      "Salvador Dalí",
-      "Joan Miró",
-      "Francisco de Goya"
-     ],
-     "exp": "El Guernica és una obra de Pablo Picasso, pintada el 1937.",
-     "u": "https://www.vilaweb.cat/noticies/otegi-forces-sobiranistes-esquerres-gernika-estrategia-comuna/",
-     "s": [
-      "VilaWeb",
-      "NacióDigital"
-     ]
-    }
-   ]
-  },
-  "2026-12-02": {
-   "v": 2,
-   "n": 10,
-   "model": "claude",
-   "questions": [
-    {
-     "k": "actualitat",
-     "t": "politica",
-     "q": "A quina dirigent ha ofert el PSOE presidir la comissió gestora del partit?",
-     "a": [
-      "Francina Armengol",
-      "Diana Morant",
-      "Margarita Robles",
-      "Montserrat Mínguez"
-     ],
-     "exp": "Després de la dimissió de Pedro Sánchez, el PSOE ha ofert a Francina Armengol presidir la gestora fins al congrés extraordinari.",
-     "u": "https://www.abc.es/espana/psoe-ofrece-francina-armengol-presidir-nueva-gestoria-20261201224151-nt.html",
-     "s": [
-      "ABC",
-      "eldiario.es",
-      "Europa Press",
-      "VilaWeb"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "internacional",
-     "q": "Feijóo ha parlat amb Zelenski i li ha promès suport «inequívoc». Quin país representa Zelenski?",
-     "a": [
-      "Ucraïna",
-      "Polònia",
-      "Letònia",
-      "Moldàvia"
-     ],
-     "exp": "Alberto Núñez Feijóo ha mantingut una conversa amb el president ucraïnès, Volodímir Zelenski, i li ha traslladat el seu suport a Ucraïna.",
-     "u": "https://www.20minutos.es/nacional/feijoo-habla-con-zelenski-promete-su-apoyo-inequivoco-ucrania-mantener-las-relaciones-bilaterales_7068394_0.html",
-     "s": [
-      "20minutos",
-      "La Vanguardia",
-      "El Debate"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "politica",
-     "q": "Otegi proposa una cimera sobiranista oberta a Junts i PNB. A quina localitat basca se celebraria?",
-     "a": [
-      "Gernika",
-      "Bilbao",
-      "Donostia",
-      "Vitòria-Gasteiz"
-     ],
-     "exp": "EH Bildu, amb Arnaldo Otegi, ha proposat una trobada sobiranista a Gernika, a la qual ha convidat Junts i el PNB; ERC s'hi ha apuntat.",
-     "u": "https://naciodigital.cat/politica/otegi-obre-la-cimera-sobiranista-de-guernica-a-junts-i-pnb-pero-els-daitor-esteban-no-li-veuen-sentit.html",
-     "s": [
-      "NacióDigital",
-      "VilaWeb"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "politica",
-     "q": "A quin òrgan consultiu té previst incorporar-se Pedro Sánchez quan deixi la Moncloa?",
-     "a": [
-      "Consell d'Estat",
-      "Tribunal Constitucional",
-      "Tribunal de Comptes",
-      "Defensor del Poble"
-     ],
-     "exp": "Segons diversos mitjans, Sánchez té previst entrar al Consell d'Estat quan abandoni la Moncloa, i mantindria l'aforament.",
-     "u": "https://www.20minutos.es/nacional/sanchez-se-incorporaria-consejo-estado-una-vez-que-abandone-moncloa_7068179_0.html",
-     "s": [
-      "20minutos",
-      "El Debate"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "internacional",
-     "q": "Quin polític neerlandès, ara secretari general de l'OTAN, ha escrit a Feijóo per treballar-hi «estretament»?",
-     "a": [
-      "Mark Rutte",
-      "Jens Stoltenberg",
-      "Josep Borrell",
-      "Ursula von der Leyen"
-     ],
-     "exp": "Mark Rutte, secretari general de l'OTAN, ha mostrat la seva disposició a treballar estretament amb Feijóo.",
-     "u": "https://www.eldebate.com/espana/20261201/rutte-muestra-disposicion-trabajar-estrechamente-feijoo-no-oculta-cercania-sanchez_487324.html",
-     "s": [
-      "El Debate",
-      "Ara"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "politica",
-     "q": "Quin partit ha confirmat «converses» amb el PP però nega que s'hagin iniciat «negociacions» per a un futur Govern?",
-     "a": [
-      "Vox",
-      "Junts",
-      "PNB",
-      "Coalició Canària"
-     ],
-     "exp": "Vox ha reconegut contactes amb el PP, però ha negat que ja hi hagi negociacions formals per a un futur Govern.",
-     "u": "https://www.europapress.es/nacional/noticia-vox-confirma-conversaciones-pp-niega-hayan-comenzado-negociaciones-futuro-gobierno-20261201224356.html",
-     "s": [
-      "Europa Press",
-      "El Debate",
-      "eldiario.es"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "campanya",
-     "q": "Sira Rego ha deixat l'executiva d'una formació després del 29N. De quina?",
-     "a": [
-      "Izquierda Unida",
-      "Podemos",
-      "Comuns",
-      "Compromís"
-     ],
-     "exp": "Sira Rego ha dimitit de l'executiva d'Izquierda Unida i ha demanat responsabilitats a la direcció després del mal resultat electoral.",
-     "u": "https://www.eldiario.es/politica/sira-rego-deja-ejecutiva-iu-batacazo-electoral-pide-responsabilidades-direccion-maillo_1_13708246.html",
-     "s": [
-      "eldiario.es",
-      "La Vanguardia",
-      "Europa Press"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "geografia",
-     "q": "Quina és la capital d'Ucraïna, país del president Zelenski?",
-     "a": [
-      "Kíiv",
-      "Khàrkiv",
-      "Odessa",
-      "Lviv"
-     ],
-     "exp": "Kíiv és la capital i la ciutat més gran d'Ucraïna.",
-     "u": "https://www.20minutos.es/nacional/feijoo-habla-con-zelenski-promete-su-apoyo-inequivoco-ucrania-mantener-las-relaciones-bilaterales_7068394_0.html"
-    },
-    {
-     "k": "cultura",
-     "t": "geografia",
-     "q": "En quina ciutat té la seu principal l'OTAN, l'organització que dirigeix Mark Rutte?",
-     "a": [
-      "Brussel·les",
-      "Estrasburg",
-      "Luxemburg",
-      "Ginebra"
-     ],
-     "exp": "La seu de l'OTAN és a Brussel·les.",
-     "u": "https://www.eldebate.com/espana/20261201/rutte-muestra-disposicion-trabajar-estrechamente-feijoo-no-oculta-cercania-sanchez_487324.html"
-    },
-    {
-     "k": "cultura",
-     "t": "historia",
-     "q": "En quin any va ingressar Espanya a la Comunitat Econòmica Europea, antecessora de la UE?",
-     "a": [
-      "1986",
-      "1975",
-      "1982",
-      "1992"
-     ],
-     "exp": "Espanya (amb Portugal) va ingressar a la CEE l'1 de gener de 1986.",
-     "u": "https://www.20minutos.es/nacional/sanchez-se-incorporaria-consejo-estado-una-vez-que-abandone-moncloa_7068179_0.html"
-    }
-   ]
-  },
   "2026-12-03": {
    "v": 2,
    "n": 10,
@@ -3591,8 +3244,149 @@
      ]
     }
    ]
+  },
+  "2026-12-24": {
+   "v": 2,
+   "n": 8,
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+   "questions": [
+    {
+     "k": "actualitat",
+     "t": "politica",
+     "q": "Què ha promès Álvarez de Toledo en el seu discurs d'obertura del Congrés?",
+     "a": [
+      "Regenerar el Congrés",
+      "Reducir el pressupost",
+      "Augmentar els impostos",
+      "Millorar la sanitat"
+     ],
+     "exp": "El discurs d'Álvarez de Toledo com a nova presidenta del Congrés",
+     "u": "https://elpais.com/espana/2026-12-23/alvarez-de-toledo-se-estrena-como-presidenta-del-congreso-anunciando-una-reforma-para-regenerar-la-camara-baja.html",
+     "s": [
+      "El País",
+      "Europa Press"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "politica",
+     "q": "Qui és el nou portaveu de Vox al Congrés?",
+     "a": [
+      "Carlos Hernández Quero",
+      "Pepa Millán",
+      "Abascal",
+      "Feijóo"
+     ],
+     "exp": "El canvi de portaveu de Vox al Congrés",
+     "u": "https://www.20minutos.es/nacional/vox-nombra-carlos-hernandez-quero-como-portavoz-congreso-sustitucion-pepa-millan_7077243_0.html",
+     "s": [
+      "20minutos",
+      "Europa Press"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "parlament",
+     "q": "Què ha cesat la Mesa del Congrés controlada per PP i Vox?",
+     "a": [
+      "Al letrado mayor del Congrés",
+      "Al president del Congrés",
+      "Al portaveu de Vox",
+      "Al líder del PP"
+     ],
+     "exp": "El canvi en la Mesa del Congrés",
+     "u": "https://www.infolibre.es/politica/mesa-congreso-controlada-pp-vox-cesa-fernando-galindo-letrado-mayor-congreso_1_2243250.html",
+     "s": [
+      "infoLibre",
+      "eldiario.es",
+      "ABC"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "parlament",
+     "q": "Què ha anunciat Álvarez de Toledo en relació amb el Reglament del Congrés?",
+     "a": [
+      "Una reforma ambiciosa",
+      "Una revisió parcial",
+      "Una modificació menor",
+      "Una abolició"
+     ],
+     "exp": "L'anunci de la reforma del Reglament del Congrés",
+     "u": "https://www.20minutos.es/nacional/alvarez-toledo-plantea-una-legislatura-regeneracion-promueve-una-reforma-ambiciosa-reglamento-congreso_7077248_0.html",
+     "s": [
+      "20minutos",
+      "El Mundo",
+      "eldiario.es"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "geografia",
+     "q": "Quina és la capital de Castella i Lleó?",
+     "a": [
+      "Valladolid",
+      "Segòvia",
+      "Àvila",
+      "Salamanca"
+     ],
+     "exp": "La capital de Castella i Lleó",
+     "u": "https://www.eldebate.com/espana/castilla-y-leon/20261224/universidades-castilla-leon-lanzan-futuro-robots-humanoides-drones-limpiadores-antiincendios_494862.html",
+     "s": [
+      "El Debate"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "geografia",
+     "q": "Quin riu travessa la ciutat de Girona?",
+     "a": [
+      "Riu Onyar",
+      "Riu Ter",
+      "Riu Llobregat",
+      "Riu Ebre"
+     ],
+     "exp": "El riu que travessa Girona",
+     "u": "https://www.eldebate.com/espana/castilla-y-leon/20261224/desconocida-altamira-salamanca-castilla-leon-quiere-dar-conocer-inyeccion-economica_494858.html",
+     "s": [
+      "El Debate"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "cultura",
+     "q": "Quina és la seu de la Fiscalia Europea?",
+     "a": [
+      "Luxemburg",
+      "Brussel·les",
+      "Estrasburg",
+      "La Haia"
+     ],
+     "exp": "La seu de la Fiscalia Europea",
+     "u": "https://www.abc.es/espana/fiscalia-europea-pide-supremo-juez-supervise-investigacion-20261223105922-nt.html",
+     "s": [
+      "ABC"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "cultura",
+     "q": "Quin és el nom del parlament d'Israel?",
+     "a": [
+      "Knesset",
+      "Assemblea Nacional",
+      "Congrés",
+      "Parlament"
+     ],
+     "exp": "El nom del parlament d'Israel",
+     "u": "https://www.eldebate.com/espana/baleares/20261223/neus-massanet-profesora-menorquina-catalan-estrena-escano-formentera-senado_495007.html",
+     "s": [
+      "El Debate"
+     ]
+    }
+   ]
   }
  },
  "about": "Test d'actualitat del dia (secció Inici i Rànquing). El genera cada matí tools/update-test.js amb la IA de Cloudflare i una verificació. La primera resposta de 'a' és la correcta (l'app les barreja). 'k': actualitat o cultura.",
- "updated": "2026-12-22"
+ "updated": "2026-12-24"
 }

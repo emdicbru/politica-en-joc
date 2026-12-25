@@ -1,7 +1,49 @@
 {
   "about": "Preguntes del quiz de l'actualitat (secció Notícies). Les genera cada dia tools/update-quiz.js (GitHub Models, capa gratuïta) amb verificació; també se n'hi poden afegir a mà. Han de ser sobre els fets, no sobre els mitjans. La primera resposta de 'a' és la correcta (l'app les barreja). Cada pregunta es fa servir durant 10 dies a partir de 'd'.",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "questions": [
+    {
+      "d": "2026-12-25",
+      "t": "internacional",
+      "q": "Quina prioritat ha destacat el Rei Felipe VI en el context del nou govern PP‑Vox?",
+      "a": [
+        "Posicionar la immigració al centre del debat",
+        "Reduir les despeses militars",
+        "Incrementar les subvencions a les regions",
+        "Reforçar la política energètica"
+      ],
+      "exp": "El Rei ha declarat que la immigració ha de ser el centre del debat en les primeres setmanes del nou govern, segons diversos mitjans.",
+      "u": "https://www.eldiario.es/politica/rey-reclama-proteger-derechos-basicos-inmigrantes-plena-ofensiva-derechas_1_13758407.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-25",
+      "t": "politica",
+      "q": "Com ha qualificat el PP el missatge de Nadal del Rei Felipe VI?",
+      "a": [
+        "Lúcid i reconfortant",
+        "Polític i controvertit",
+        "Escàs i formal",
+        "Excessiu i emotiu"
+      ],
+      "exp": "El Partit Popular ha definit el missatge de Nadal del monarca com a «lúcid i reconfortant», segons les declaracions recollides en dos diaris.",
+      "u": "https://www.elmundo.es/espana/2026/12/25/6b2e10d5e9cf4ae7118b456e.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-25",
+      "t": "justicia",
+      "q": "Quina acció ha anunciat el PSOE si es prohibeixen les llengües cooficials al Congrés?",
+      "a": [
+        "Recórrer al Tribunal Constitucional",
+        "Presentar una moció de censura al govern",
+        "Sol·licitar una reforma constitucional",
+        "Organitzar una vaga parlamentària"
+      ],
+      "exp": "El PSOE ha indicat que, en cas d’interdictar les llengües cooficials al Congrés, acudirà al Tribunal Constitucional, com es reflecteix en diverses fonts.",
+      "u": "https://www.elmundo.es/espana/2026/12/24/6b2cee01fdddff941d8b457f.html",
+      "auto": true
+    },
     {
       "d": "2026-12-24",
       "t": "politica",
@@ -631,63 +673,7 @@
       "exp": "Segons diversos informes, Vox ha declarat que refusarà participar en el govern si el PPE determina les polítiques del Partit Popular.",
       "u": "https://www.europapress.es/nacional/noticia-vox-advierte-no-entrara-gobierno-feijoo-si-ppe-quien-decide-politicas-20261214194158.html",
       "auto": true
-    },
-    {
-      "d": "2026-12-15",
-      "t": "politica",
-      "q": "Quina acció ha pres Feijóo respecte a la inclusió de Vox en el traspàs de poders?",
-      "a": [
-        "Ha inclòs Vox al traspàs de poders",
-        "Ha exclòs Vox del traspàs de poders",
-        "Ha mantingut Vox al marge del traspàs de poders",
-        "Ha demanat a Vox que abandonés el traspàs de poders"
-      ],
-      "exp": "Diversos mitjans informen que Feijóo ha decidit incorporar Vox a les converses i equips del traspàs de poders entre el Govern i el PP.",
-      "u": "https://www.europapress.es/nacional/noticia-feijoo-propone-vox-forme-parte-traspaso-poderes-abascal-designara-persona-partido-20261214144616.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-15",
-      "t": "internacional",
-      "q": "Quina decisió ha pres la Unió Europea respecte a les sancions contra Delcy Rodríguez a petició d'Espanya?",
-      "a": [
-        "Ha posposat la votació sobre les sancions",
-        "Ha aprovat immediatament les sancions",
-        "Ha cancel·lat les sancions de manera definitiva",
-        "Ha augmentat les sancions contra ella"
-      ],
-      "exp": "Segons diversos titulars, la UE ha ajornat la votació per a l'extensió de les sancions contra la ministra veneçolana Delcy Rodríguez després de la sol·licitud del govern espanyol.",
-      "u": "https://elpais.com/espana/2026-12-14/bruselas-acepta-la-peticion-de-espana-de-posponer-la-votacion-sobre-las-sanciones-contra-delcy-rodriguez.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-15",
-      "t": "territori",
-      "q": "Què ha fet Carles Puigdemont després de la mort de Pasqual Maragall?",
-      "a": [
-        "Ha cancel·lat tots els actes previstos per al seu retorn",
-        "Ha avançat la data del seu retorn",
-        "Ha mantingut la programació original sense canvis",
-        "Ha organitzat una manifestació en honor del president"
-      ],
-      "exp": "Diversos mitjans indiquen que Puigdemont ha suspès les activitats i actes programats per al seu retorn a causa del dol oficial per la mort de Maragall.",
-      "u": "https://www.eldebate.com/espana/cataluna/20261214/puigdemont-cancela-todos-actos-previstos-celebrar-retorno-muerte-maragall_491538.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-15",
-      "t": "politica",
-      "q": "Quines són les sis àrees sobre les quals Feijóo ha demanat informació a Sánchez en el marc del traspàs de poders?",
-      "a": [
-        "Contabilitat pública, Gibraltar, Ceuta, Sàhara, Europa i Marruec",
-        "Educació, Salut, Habitatge, Transport, Cultura i Turisme",
-        "Política exterior, Defensa, Energia, Medi ambient, Agricultura i Pesca",
-        "Justícia, Seguretat, Treball, Economia, Tecnologia i Innovació"
-      ],
-      "exp": "Segons diversos informes, Feijóo ha sol·licitat a Sánchez informació detallada sobre les comptes públiques, la situació de Gibraltar, la qüestió de Ceuta i el Sàhara, així com temes relacionats amb Europa i Marruec.",
-      "u": "https://www.20minutos.es/nacional/feijoo-concentra-politica-exterior-las-cuentas-publicas-sus-principales-exigencias-sanchez-para-traspaso_7073221_0.html",
-      "auto": true
     }
   ],
-  "updatedAuto": "2026-12-24"
+  "updatedAuto": "2026-12-25"
 }

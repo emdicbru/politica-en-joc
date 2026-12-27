@@ -1,7 +1,35 @@
 {
   "about": "Preguntes del quiz de l'actualitat (secció Notícies). Les genera cada dia tools/update-quiz.js (GitHub Models, capa gratuïta) amb verificació; també se n'hi poden afegir a mà. Han de ser sobre els fets, no sobre els mitjans. La primera resposta de 'a' és la correcta (l'app les barreja). Cada pregunta es fa servir durant 10 dies a partir de 'd'.",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "questions": [
+    {
+      "d": "2026-12-27",
+      "t": "territori",
+      "q": "Quina proposta ha fet Salvador Illa per al futur govern de Feijóo?",
+      "a": [
+        "Reforçar l'autogovern català i el català",
+        "Augmentar els impostos a les empreses",
+        "Reduir les pensions per a la tercera edat",
+        "Eliminar l'ús del català a les administracions"
+      ],
+      "exp": "Segons diversos titulars, Illa ha advertit a Feijóo que reforçarà l'autogovern català i ha defensat la defensa del català en el missatge de Nadal, mostrant la seva intenció de mantenir i ampliar l'autogovern i la llengua catalana.",
+      "u": "https://www.abc.es/espana/cataluna/illa-advierte-feijoo-reforzara-autogobierno-catalan-20261226210551-nt.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-27",
+      "t": "economia",
+      "q": "Quina afirmació ha fet el PP sobre el balanç econòmic de 2026 de Page?",
+      "a": [
+        "Page tanca 2026 amb rècord de recaptació i inflació més alta",
+        "Page registra dèficit pressupostari i inflació baixa",
+        "Page anuncia una reducció del deute públic",
+        "Page anuncia un augment de l'ocupació per sobre del 80 %"
+      ],
+      "exp": "El PP ha denunciat que el president de la Diputació, Page, finalitza l'any 2026 amb un rècord de recaptació i la inflació més alta, segons informes publicats tant a El Debate com a ABC.",
+      "u": "https://www.eldebate.com/espana/castilla-la-mancha/20261227/pp-presenta-balance-sobre-2026-page-record-recaudacion-inflacion-alta-espana_495529.html",
+      "auto": true
+    },
     {
       "d": "2026-12-26",
       "t": "politica",
@@ -603,63 +631,7 @@
       "exp": "Segons diversos informes, la presidenta de la Comunitat de Madrid va decidir activar una plataforma digital, com la utilitzada durant la pandèmia, per ajudar els estudiants en la preparació de la PAU.",
       "u": "https://www.abc.es/espana/madrid/ayuso-activara-plataforma-pandemia-reforzar-alumnos-pau-20261218102509-nt.html",
       "auto": true
-    },
-    {
-      "d": "2026-12-17",
-      "t": "justicia",
-      "q": "Quina acció ha pres la Fiscalia Europea a la seu de Vox per investigar un possible frau?",
-      "a": [
-        "Ha enviat la UDEF a la seu de Vox per recollir documents",
-        "Ha ordenat la detenció del president de Vox",
-        "Ha imposat una multa a la seu de Vox",
-        "Ha sol·licitat la suspensió del partit"
-      ],
-      "exp": "Diversos mitjans informen que la Fiscalia Europea ha enviat la Unitat d'Investigació Financera (UDEF) a la seu de Vox per investigar un presumptiu frau relacionat amb contractes de la UE.",
-      "u": "https://www.eldebate.com/espana/20261217/pp-expresa-maximo-respeto-entrada-udef-sede-vox-sigan-actuando_492700.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-17",
-      "t": "politica",
-      "q": "Quina reacció ha mostrat el PP després de l'entrada de la UDEF a la seu de Vox?",
-      "a": [
-        "Ha expressat el seu màxim respecte",
-        "Ha denunciat la Fiscalia Europea",
-        "Ha demanat la dimissió del president de Vox",
-        "Ha convocat una manifestació a favor de la transparència"
-      ],
-      "exp": "El Partit Popular ha declarat que mostra el màxim respecte després que la UDEF entrés a la seu de Vox, segons diversos titulars.",
-      "u": "https://www.eldebate.com/espana/20261217/pp-expresa-maximo-respeto-entrada-udef-sede-vox-sigan-actuando_492700.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-17",
-      "t": "politica",
-      "q": "Quina acusació ha fet Vox sobre la investigació de la Fiscalia Europea a la seva seu?",
-      "a": [
-        "La qualifica com un nou intent de persecució de Sánchez",
-        "Una prova de corrupció interna",
-        "Una acció legal per part del govern",
-        "Una iniciativa per millorar la transparència"
-      ],
-      "exp": "Vox ha afirmat que la investigació de la Fiscalia Europea és un intent de persecució política per part del president del govern, Pedro Sánchez.",
-      "u": "https://www.eldebate.com/espana/20261217/vox-atribuye-investigacion-fiscalia-europea-nuevo-intento-persecucion-sanchez_492692.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-17",
-      "t": "justicia",
-      "q": "Quina acció ha pres la Fiscalia Europea respecte a la investigació dels assistents de Vox que paguen la Eurocambra?",
-      "a": [
-        "Ha enviat la UDEF a la seu de Vox per investigar-los",
-        "Ha aprovat una nova llei de transparència",
-        "Ha concedit una exempció fiscal a Vox",
-        "Ha ordenat la suspensió del finançament europeu a Vox"
-      ],
-      "exp": "Segons diversos mitjans, la Fiscalia Europea ha enviat la UDEF a la seu de Vox per investigar els assistents que reben pagaments de la Eurocambra.",
-      "u": "https://www.eldebate.com/espana/20261217/fiscalia-europea-acude-sede-vox-investigar-presunto-fraude-contratos-europeos_492638.html",
-      "auto": true
     }
   ],
-  "updatedAuto": "2026-12-26"
+  "updatedAuto": "2026-12-27"
 }

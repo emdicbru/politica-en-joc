@@ -1,7 +1,91 @@
 {
   "about": "Preguntes del quiz de l'actualitat (secció Notícies). Les genera cada dia tools/update-quiz.js (GitHub Models, capa gratuïta) amb verificació; també se n'hi poden afegir a mà. Han de ser sobre els fets, no sobre els mitjans. La primera resposta de 'a' és la correcta (l'app les barreja). Cada pregunta es fa servir durant 10 dies a partir de 'd'.",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "questions": [
+    {
+      "d": "2026-12-28",
+      "t": "politica",
+      "q": "Quin missatge ha fet Alberto Núñez Feijóo a les formacions que no assistiran a la ronda de consultes del Rei?",
+      "a": [
+        "Ha demanat que no donin plantó al Rei, qualificant-ho com a mala educació",
+        "Ha anunciat que les exclourà del futur govern",
+        "Ha ofert compensacions econòmiques per a la seva assistència",
+        "Ha suggerit que es retirin del Congrés"
+      ],
+      "exp": "Feijóo ha instat les formacions que no anirien a la ronda de consultes a no fer‑ho, definint‑ho com a 'mala educació' i demanant que reconsiderin la decisió.",
+      "u": "https://www.elespanol.com/espana/politica/20261227/feijoo-pide-partidos-separatistas-no-den-planton-rey-no-puede-disfrazar-rebeldia-mala-educacion/1003744508091_0.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-28",
+      "t": "economia",
+      "q": "Quina acusació ha fet el PP i Vox a Pedro Sánchez respecte a la negociació del pressupost europeu?",
+      "a": [
+        "Que ha ocultat informació rellevant per a les negociacions",
+        "Que ha augmentat les despeses del pressupost sense autorització",
+        "Que ha retardat la signatura del pressupost per motius polítics",
+        "Que ha delegat la negociació a un ministre sense competència"
+      ],
+      "exp": "El PP i Vox van afirmar que Sánchez ha amagat informació clau durant les negociacions del pressupost europeu, una acusació repetida en diversos mitjans.",
+      "u": "https://www.20minutos.es/nacional/pp-acusa-sanchez-ocultar-informacion-ante-negociacion-presupuesto-europeo-nos-jugamos-mucho-dinero_7078032_0.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-28",
+      "t": "politica",
+      "q": "Quina decisió han pres ERC, EH Bildu i BNG al Senat?",
+      "a": [
+        "Constituir un grup conjunt anomenat \"Naciones por la Soberanía\"",
+        "Formar una coalició amb el PP per a la majoria",
+        "Presentar una moció per a la dissolució del Senat",
+        "Rebutjar la creació de qualsevol grup parlamentari"
+      ],
+      "exp": "Els tres partits han acordat crear un grup conjunt al Senat, anomenat \"Naciones por la Soberanía\", segons diversos informes.",
+      "u": "https://www.elmundo.es/espana/2026/12/27/6b30fa3ae85eceba308b4577.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-28",
+      "t": "politica",
+      "q": "Quina advertència ha fet Salvador Illa a Feijóo en el seu missatge de Nadal?",
+      "a": [
+        "Que el compromís amb l'autogovern i el català podria complicar la cooperació",
+        "Que ha de renunciar a qualsevol acord amb Vox",
+        "Que ha d'augmentar les despeses en defensa",
+        "Que ha d'acceptar les condicions del govern de Sánchez"
+      ],
+      "exp": "Illa, en el seu missatge de Nadal, va advertir a Feijóo que el reforç de l'autogovern i la defensa del català podrien ser obstacles per a una col·laboració.",
+      "u": "https://www.eldebate.com/espana/cataluna/20261227/illa-usa-mensaje-navidad-advertir-feijoo-compromiso-autogobierno-catalan_495605.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-28",
+      "t": "politica",
+      "q": "Quina crida ha fet Feijóo a les formacions que no assistiran a la ronda de consultes del Rei?",
+      "a": [
+        "Que rectifiquin la seva decisió i no donin plantó",
+        "Que presentin una moció d'impugnació del procés",
+        "Que demanin una nova ronda de consultes",
+        "Que sol·licitin una investigació judicial"
+      ],
+      "exp": "Feijóo ha sol·licitat que les formacions que no aniran a la ronda de consultes rectifiquin la seva postura i no facin plantó al Rei.",
+      "u": "https://www.20minutos.es/nacional/feijoo-pide-rectificar-los-partidos-que-no-iran-ronda-rey-no-pueden-disfrazar-rebeldia-que-es-mala-educacion_7078022_0.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-28",
+      "t": "politica",
+      "q": "Quina expressió ha utilitzat Feijóo per demanar respecte institucional a les formacions que no aniran a la ronda del Rei?",
+      "a": [
+        "Ha invocat el \"respecte institucional\" i ha demanat que reconsiderin la seva posició",
+        "Ha exigit la dimissió del President del Congrés",
+        "Ha anunciat la suspensió de les sessions parlamentàries",
+        "Ha proposat una reforma constitucional"
+      ],
+      "exp": "Feijóo ha invocat el respecte institucional i ha demanat a les formacions que no assistiran a la ronda que reconsiderin la seva decisió, segons diversos mitjans.",
+      "u": "https://www.lavanguardia.com/politica/20261227/11717616/feijoo-respeto-institucional-pide-partidos-planton-rey-reconsideren.html",
+      "auto": true
+    },
     {
       "d": "2026-12-27",
       "t": "territori",
@@ -603,35 +687,7 @@
       "exp": "El Govern ha enviat 2.200 pàgines de documents al PP i a Vox, excloent els informes del CNI, com a resposta a les seves peticions.",
       "u": "https://elpais.com/espana/2026-12-18/el-gobierno-envia-a-pp-y-vox-la-documentacion-2200-paginas-de-datos-e-informes-que-solicitaron.html",
       "auto": true
-    },
-    {
-      "d": "2026-12-18",
-      "t": "justicia",
-      "q": "Quantes persones van ser detingudes en l'operació policial contra el partit d'Alvise Pérez per presumpta finançament il·legal?",
-      "a": [
-        "Tres",
-        "Cinc",
-        "Set",
-        "Nou"
-      ],
-      "exp": "Diversos mitjans informen que tres persones van ser arrestades en l'operació contra el partit d'Alvise Pérez per sospita de finançament il·legal.",
-      "u": "https://www.infolibre.es/politica/tres-detenidos-operacion-policial-partido-alvise-perez-presunta-financiacion-ilegal_1_2242968.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-18",
-      "t": "politica",
-      "q": "Quina iniciativa va anunciar Isabel Díaz‑Ayuso per reforçar l'estudi de la PAU dels alumnes?",
-      "a": [
-        "Activar una plataforma similar a la de la pandèmia",
-        "Crear una nova prova oral",
-        "Posposar la PAU per un any",
-        "Eliminar les hores de suport escolar"
-      ],
-      "exp": "Segons diversos informes, la presidenta de la Comunitat de Madrid va decidir activar una plataforma digital, com la utilitzada durant la pandèmia, per ajudar els estudiants en la preparació de la PAU.",
-      "u": "https://www.abc.es/espana/madrid/ayuso-activara-plataforma-pandemia-reforzar-alumnos-pau-20261218102509-nt.html",
-      "auto": true
     }
   ],
-  "updatedAuto": "2026-12-27"
+  "updatedAuto": "2026-12-28"
 }

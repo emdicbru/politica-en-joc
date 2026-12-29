@@ -1,7 +1,49 @@
 {
   "about": "Preguntes del quiz de l'actualitat (secció Notícies). Les genera cada dia tools/update-quiz.js (GitHub Models, capa gratuïta) amb verificació; també se n'hi poden afegir a mà. Han de ser sobre els fets, no sobre els mitjans. La primera resposta de 'a' és la correcta (l'app les barreja). Cada pregunta es fa servir durant 10 dies a partir de 'd'.",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "questions": [
+    {
+      "d": "2026-12-29",
+      "t": "internacional",
+      "q": "Quin missatge ha fet Alberto Núñez Feijóo sobre la situació a Cuba?",
+      "a": [
+        "Demana contenció i respecte al dret internacional",
+        "Exigeix sancions econòmiques a l'estat cubà",
+        "Anuncia una visita oficial a l'Havana",
+        "Rebutja qualsevol intervenció estrangera a Cuba"
+      ],
+      "exp": "Feijóó ha sol·licitat al govern que mantingui una postura de contenció i respecte al dret internacional respecte a la crisi a Cuba, segons diversos titulars.",
+      "u": "https://www.europapress.es/nacional/noticia-feijoo-pide-contencion-respeto-derecho-internacional-cuba-espera-maxima-informacion-gobierno-sanchez-20261228143838.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-29",
+      "t": "politica",
+      "q": "Quin partit ha comunicat al Rei el seu rebuig a un govern de PP‑Vox per temors a drets i autogovern?",
+      "a": [
+        "Partit Nacionalista Basc (PNV)",
+        "Esquerra Republicana de Catalunya (ERC)",
+        "Coalició Compromís",
+        "Unió del Poble Valencià (UPV)"
+      ],
+      "exp": "El PNV ha enviat una carta al Rei manifestant el seu rebuig a un govern de PP‑Vox per por d'un retrocés en drets i autogovern vasco.",
+      "u": "https://www.europapress.es/nacional/noticia-pnv-comunica-rey-rechazo-gobierno-pp-vox-temor-retroceso-derechos-autogobierno-vasco-20261228152552.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-29",
+      "t": "politica",
+      "q": "Què han demanat el PP i Vox a la ronda de consultes amb el Rei?",
+      "a": [
+        "Calma i discreció",
+        "Un augment del finançament dels grups parlamentaris",
+        "La convocatòria immediata d'una elecció anticipada",
+        "La inclusió de traductors per a les llengües cooficials"
+      ],
+      "exp": "El PP i Vox han sol·licitat que es mantingui la calma i discreció durant les negociacions per formar govern.",
+      "u": "https://www.elmundo.es/espana/2026/12/28/6b32b153fdddff8a098b456d.html",
+      "auto": true
+    },
     {
       "d": "2026-12-28",
       "t": "politica",
@@ -617,77 +659,7 @@
       "exp": "Carles Puigdemont ha fet una emotiva tornada al Camp Nou, un esdeveniment destacat per diversos mitjans.",
       "u": "https://www.vilaweb.cat/noticies/carles-puigdemont-torna-al-camp-nou-acompanyat-de-joan-laporta-al-so-del-cant-de-la-senyera/",
       "auto": true
-    },
-    {
-      "d": "2026-12-19",
-      "t": "politica",
-      "q": "Quin partit ha reconegut que un dels seus diputats rep fons de la Eurocambra?",
-      "a": [
-        "Vox",
-        "PP",
-        "PSOE",
-        "Ciudadanos"
-      ],
-      "exp": "Segons diversos mitjans, Vox ha admès que un dels seus diputats cobra diners dels fons de la Eurocambra.",
-      "u": "https://www.abc.es/espana/vox-defiende-legalidad-trabajo-jose-maria-sanchez-20261218130126-nt.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-19",
-      "t": "parlament",
-      "q": "Quants pàgines de documents ha enviat el Govern a PP i Vox per al traspàs de poders?",
-      "a": [
-        "2.200",
-        "1.500",
-        "3.000",
-        "800"
-      ],
-      "exp": "El Govern ha remitit un dossier de 2.200 pàgines al PP i a Vox com a resposta a les seves sol·licituds per al traspàs de poders.",
-      "u": "https://www.abc.es/espana/moncloa-envia-pp-vox-2200-folios-informacion-20261218190620-nt.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-19",
-      "t": "internacional",
-      "q": "Quin termini mínim ha indicat la Fiscalia Europea per a la investigació sobre Vox?",
-      "a": [
-        "Tres mesos",
-        "Sis mesos",
-        "Un any",
-        "Dos setmanes"
-      ],
-      "exp": "Diverses fonts informen que la Fiscalia Europea ha anunciat que la investigació sobre Vox durarà com a mínim tres mesos.",
-      "u": "https://www.abc.es/espana/partido-abascal-foco-investigacion-fiscalia-europea-encima-20261219012155-nt.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-19",
-      "t": "justicia",
-      "q": "Quants empresaris han estat detinguts en una operació policial que investiga la finançament del partit d'Alvise Pérez?",
-      "a": [
-        "Tres",
-        "Cinc",
-        "Set",
-        "Deu"
-      ],
-      "exp": "L'operació policial ha resultat en la detenció de tres empresaris vinculats a una possible finançament il·legal del partit d'Alvise Pérez.",
-      "u": "https://www.abc.es/espana/tres-detenidos-operacion-policial-investiga-financiacion-partido-20261218123945-nt.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-19",
-      "t": "parlament",
-      "q": "Quants documents ha enviat el Govern a PP i Vox exclosos els informes del CNI?",
-      "a": [
-        "2.200",
-        "1.800",
-        "2.500",
-        "1.200"
-      ],
-      "exp": "El Govern ha enviat 2.200 pàgines de documents al PP i a Vox, excloent els informes del CNI, com a resposta a les seves peticions.",
-      "u": "https://elpais.com/espana/2026-12-18/el-gobierno-envia-a-pp-y-vox-la-documentacion-2200-paginas-de-datos-e-informes-que-solicitaron.html",
-      "auto": true
     }
   ],
-  "updatedAuto": "2026-12-28"
+  "updatedAuto": "2026-12-29"
 }

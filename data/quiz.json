@@ -1,7 +1,119 @@
 {
   "about": "Preguntes del quiz de l'actualitat (secció Notícies). Les genera cada dia tools/update-quiz.js (GitHub Models, capa gratuïta) amb verificació; també se n'hi poden afegir a mà. Han de ser sobre els fets, no sobre els mitjans. La primera resposta de 'a' és la correcta (l'app les barreja). Cada pregunta es fa servir durant 10 dies a partir de 'd'.",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "questions": [
+    {
+      "d": "2026-12-30",
+      "t": "parlament",
+      "q": "Quina data s'ha fixat per la investidura d'Alberto Núñez Feijóo?",
+      "a": [
+        "12 i 13 de gener",
+        "10 i 11 de gener",
+        "14 i 15 de gener",
+        "9 i 10 de gener"
+      ],
+      "exp": "Diversos mitjans indiquen que la investidura de Feijóo es celebrarà els dies 12 i 13 de gener de 2027.",
+      "u": "https://www.europapress.es/nacional/noticia-alvarez-toledo-fija-debate-investidura-feijoo-dias-12-13-enero-20261229170431.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-30",
+      "t": "territori",
+      "q": "Quina proposta ha fet Álvarez de Toledo respecte a les llengües cooficials al Congrés?",
+      "a": [
+        "Eliminar el català, l'euscar i el gallec del Congrés",
+        "Introduir una quota mínima del 30 % de discursos en català",
+        "Crear una comissió mixta per a la traducció simultània",
+        "Permetre l'ús exclusiu del castellà en les comissions permanents"
+      ],
+      "exp": "Álvarez de Toledo ha declarat que vol suprimir les llengües cooficials del Congrés, una proposta citada en diversos mitjans.",
+      "u": "https://www.vilaweb.cat/noticies/alvarez-toledo-prohibicio-catala-congres-espanyol/",
+      "auto": true
+    },
+    {
+      "d": "2026-12-30",
+      "t": "internacional",
+      "q": "Què ha afirmat Isabel Díaz Ayuso sobre el règim comunista a Cuba?",
+      "a": [
+        "Desitja que caigui definitivament",
+        "Defensa la continuïtat del règim",
+        "Proposa una visita oficial a l'illa",
+        "Manté una postura neutral"
+      ],
+      "exp": "Ayuso ha manifestat que el règim comunista a Cuba ha de caure, segons diversos informes de premsa.",
+      "u": "https://www.abc.es/espana/madrid/ayuso-confia-regimen-comunista-cuba-caiga-definitivamente-20261229164851-nt.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-30",
+      "t": "politica",
+      "q": "Quina acusació ha fet el Govern en funcions contra el PP i Vox?",
+      "a": [
+        "Negociació clandestina",
+        "Corruptela en contractes d'energia",
+        "Manipulació de resultats electorals",
+        "Desobediència a la Constitució"
+      ],
+      "exp": "El Govern en funcions ha denunciat que el PP i Vox estan duent a terme una negociació clandestina per a la formació del govern.",
+      "u": "https://www.lavanguardia.com/politica/20261230/11719329/gobierno-funciones-acusa-pp-vox-negociar-forma-clandestina.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-30",
+      "t": "politica",
+      "q": "Quina ha estat la declaració d'Alberto Núñez Feijóo sobre l'estat de les negociacions amb Vox?",
+      "a": [
+        "Progresa adequadament",
+        "Està estancada",
+        "Ha fracassat completament",
+        "No ha començat encara"
+      ],
+      "exp": "Feijóo ha afirmat que les negociacions amb Vox avancen de manera adequada, segons diversos informes.",
+      "u": "https://www.abc.es/espana/feijoo-acepta-encargo-rey-pretende-someterse-investidura-20261229152320-nt.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-30",
+      "t": "politica",
+      "q": "Quina acció ha pres el PSOE respecte a la visita de Pedro Sánchez a la tomba d'Azaña?",
+      "a": [
+        "Sánchez visita la tomba d'Azaña a França",
+        "Sánchez es nega a visitar la tomba",
+        "Sánchez visita la tomba a Espanya",
+        "Sánchez envia una delegació oficial"
+      ],
+      "exp": "Pedro Sánchez ha viatjat a França per visitar la tomba de l'expresident Manuel Azaña, fet reportat per diversos mitjans.",
+      "u": "https://www.eldebate.com/espana/20261230/sanchez-viaja-francia-visitar-tumba-azana-antes-abandonar-moncloa_496579.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-30",
+      "t": "territori",
+      "q": "Quina mesura ha proposat el PP i Vox respecte a l'ús del castellà al Congrés?",
+      "a": [
+        "Utilitzar exclusivament el castellà per dignificar la Cambra",
+        "Permetre l'ús de totes les llengües cooficials",
+        "Crear una nova llengua oficial",
+        "Establir traducció simultània obligatòria"
+      ],
+      "exp": "Álvarez de Toledo, representant del PP, ha insistit en l'ús exclusiu del castellà al Congrés per a “dignificar la Cambra”.",
+      "u": "https://www.lavanguardia.com/politica/20261230/11719304/alvarez-toledo-insiste-castellano-dignificar-camara-armengol-advierte-feijoo.html",
+      "auto": true
+    },
+    {
+      "d": "2026-12-30",
+      "t": "politica",
+      "q": "Quin termini ha donat Feijóo a Vox per decidir si entra al govern?",
+      "a": [
+        "15 dies",
+        "30 dies",
+        "7 dies",
+        "45 dies"
+      ],
+      "exp": "Feijóo ha concedit a Vox un termini de quinze dies per decidir la seva incorporació al govern.",
+      "u": "https://www.elmundo.es/espana/2026/12/29/6b33feb4e4d4d8012b8b458c.html",
+      "auto": true
+    },
     {
       "d": "2026-12-29",
       "t": "internacional",
@@ -561,105 +673,7 @@
       "exp": "Ambdós partits han denunciat que la major part de la documentació entregada ja era accessible a internet, acusant al Govern de falta de transparència.",
       "u": "https://www.lavanguardia.com/politica/20261220/11713420/pp-vox-denuncian-falta-transparencia-gobierno-98-9-paginas-entregado-esta-internet.html",
       "auto": true
-    },
-    {
-      "d": "2026-12-20",
-      "t": "territori",
-      "q": "Quina condició ha establert Francesc Illa per col·laborar amb el futur govern de Feijóo?",
-      "a": [
-        "Que el govern respecti i entengui Catalunya",
-        "Que el govern augmenti les taxes d'impost sobre la renda",
-        "Que el govern elimini la Llei d'Indultos",
-        "Que el govern signi un acord de defensa conjunta amb França"
-      ],
-      "exp": "Illa ha dit que està disposat a col·laborar amb Feijóo si aquest respecta i entén les aspiracions de Catalunya. La declaració apareix en diversos mitjans.",
-      "u": "https://naciodigital.cat/politica/illa-ofereix-collaboracio-al-futur-govern-de-feijoo-si-respecta-catalunya.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-20",
-      "t": "politica",
-      "q": "Quin diputat de Vox presidirà la Mesa de l'Edat del Congrés?",
-      "a": [
-        "Alberto Asarta",
-        "Santiago Abascal",
-        "Javier Ortega",
-        "María del Mar Rubio"
-      ],
-      "exp": "Segons diversos informes, Alberto Asarta, diputat de Vox, serà el president de la Mesa de l'Edat del Congrés en la nova legislatura.",
-      "u": "https://www.abc.es/espana/alberto-asarta-diputado-vox-presidira-mesa-edad-20261219161532-nt.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-20",
-      "t": "politica",
-      "q": "Quina acció han pres el PP i Vox respecte al repartiment de poders en les Corts?",
-      "a": [
-        "Han iniciat les negociacions per al primer repartiment de poders",
-        "Han rebutjat qualsevol forma de cooperació",
-        "Han sol·licitat una elecció anticipada",
-        "Han presentat una moció de censura contra el govern"
-      ],
-      "exp": "Diversos informes indiquen que el PP i Vox estan en procés d'ultimar el primer repartiment de poders i el control de les Corts.",
-      "u": "https://www.20minutos.es/nacional/feijoo-llega-semana-decisiva-acuerdo-con-vox-con-traspaso-poderes-marcha-coalicion-aire_7074805_0.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-20",
-      "t": "habitatge",
-      "q": "Què ha aprovat el Govern sobre la simplificació dels tràmits urbanístics?",
-      "a": [
-        "Una llei per simplificar i agilitzar els tràmits urbanístics",
-        "Un augment del 20 % en les taxes d'urbanisme",
-        "La suspensió total dels permisos de construcció",
-        "Un pla per crear noves zones industrials"
-      ],
-      "exp": "El Govern ha aprovat una llei que simplifica i accelera els tràmits urbanístics, tal com s'indica en diversos mitjans.",
-      "u": "https://naciodigital.cat/politica/el-govern-aprovara-dimarts-la-llei-per-simplificar-tramits-urbanistics-i-en-demanara-urgencia-al-parlament.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-20",
-      "t": "justicia",
-      "q": "Quina iniciativa ha anunciat el PP per renovar el Tribunal Constitucional?",
-      "a": [
-        "Proposar candidats de perfil dur per a la renovació",
-        "Eliminar el Tribunal Constitucional",
-        "Reduir el nombre de jutges a la meitat",
-        "Transferir les seves competències al Tribunal Suprem"
-      ],
-      "exp": "El PP ha plantejat la necessitat de renovar el Tribunal Constitucional amb candidats de perfil dur, segons informes de diversos mitjans.",
-      "u": "https://www.eldiario.es/politica/pp-planea-renovar-constitucional-candidatos-perfil-duro-anos-insultos-tribunal_1_13729351.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-20",
-      "t": "territori",
-      "q": "Quina proposta ha fet el Partit Nacionalista Basc (PNV) recentment?",
-      "a": [
-        "Ha pactat amb els ciclons per a una cooperació climàtica",
-        "Ha demanat la independència del País Basc",
-        "Ha sol·licitat la suspensió del Parlament vasc",
-        "Ha proposat l'eliminació de les taxes d'impost a la regió"
-      ],
-      "exp": "El PNV ha anunciat un pacte amb els ciclons, una iniciativa que ha estat coberta per diversos mitjans.",
-      "u": "https://www.abc.es/espana/comunidad-valenciana/fernando-llopis-pnv-pacta-cylones-20261220060000-nt.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-20",
-      "t": "politica",
-      "q": "Quin esdeveniment ha marcat el retorn de Carles Puigdemont a Catalunya?",
-      "a": [
-        "La seva emotiva tornada al Camp Nou",
-        "La seva elecció com a president del Parlament",
-        "La seva detenció a la frontera francesa",
-        "La seva nominació a la Comissió Europea"
-      ],
-      "exp": "Carles Puigdemont ha fet una emotiva tornada al Camp Nou, un esdeveniment destacat per diversos mitjans.",
-      "u": "https://www.vilaweb.cat/noticies/carles-puigdemont-torna-al-camp-nou-acompanyat-de-joan-laporta-al-so-del-cant-de-la-senyera/",
-      "auto": true
     }
   ],
-  "updatedAuto": "2026-12-29"
+  "updatedAuto": "2026-12-30"
 }

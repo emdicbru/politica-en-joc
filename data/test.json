@@ -1,1053 +1,5 @@
 {
  "days": {
-  "2026-12-03": {
-   "v": 2,
-   "n": 10,
-   "model": "claude",
-   "questions": [
-    {
-     "k": "actualitat",
-     "t": "politica",
-     "q": "De quin organisme públic ha presentat la dimissió José Félix Tezanos?",
-     "a": [
-      "Centre d'Investigacions Sociològiques (CIS)",
-      "Institut Nacional d'Estadística (INE)",
-      "Tribunal de Comptes",
-      "Banc d'Espanya"
-     ],
-     "exp": "Tezanos ha presentat la dimissió com a president del CIS, tot i que continuarà en funcions fins que es formi nou Govern.",
-     "u": "https://www.eldiario.es/politica/jose-felix-tezanos-dimite-presidente-cis_1_13710708.html",
-     "s": [
-      "eldiario.es",
-      "El País"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "politica",
-     "q": "Vox ha anunciat que participarà per primer cop en molts anys en els actes institucionals de quina celebració?",
-     "a": [
-      "Dia de la Constitució",
-      "Dia de la Hispanitat",
-      "Dia de les Forces Armades",
-      "Dia d'Europa"
-     ],
-     "exp": "Vox acudirà als actes del Dia de la Constitució, posant fi a sis anys d'absència en aquests actes institucionals.",
-     "u": "https://www.europapress.es/nacional/noticia-vox-pone-fin-ausencia-actos-institucionales-acudira-actos-dia-constitucion-20261202172042.html",
-     "s": [
-      "Europa Press",
-      "El Debate"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "immigracio",
-     "q": "Quina organització empresarial presideix Antonio Garamendi, que s'ha pronunciat sobre la immigració i el creixement econòmic?",
-     "a": [
-      "CEOE",
-      "Foment del Treball",
-      "Pimec",
-      "Cambra de Comerç d'Espanya"
-     ],
-     "exp": "Antonio Garamendi, president de la CEOE, ha defensat que la immigració és una part important del creixement, cosa que ha motivat una rèplica de Vox.",
-     "u": "https://www.lavanguardia.com/politica/20261202/11699277/vox-reprocha-garamendi-quiera-inmigrantes-salarios-suban.html",
-     "s": [
-      "La Vanguardia",
-      "infoLibre"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "justicia",
-     "q": "La Fiscalia demana imputar la número dos d'Interior per la gestió de la crisi migratòria a quina ciutat autònoma?",
-     "a": [
-      "Ceuta",
-      "Melilla",
-      "Algesires",
-      "Tànger"
-     ],
-     "exp": "La Fiscalia ha demanat la imputació de la secretària d'Estat de Seguretat per la gestió de l'entrada massiva de migrants a Ceuta.",
-     "u": "https://www.europapress.es/nacional/noticia-fiscalia-pide-imputar-numero-dos-interior-gestion-crisis-migratoria-ceuta-20261202150235.html",
-     "s": [
-      "Europa Press",
-      "eldiario.es"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "politica",
-     "q": "Per a quin mes ha plantejat Vox enllestir la negociació amb el PP per formar govern?",
-     "a": [
-      "Desembre",
-      "Gener",
-      "Febrer",
-      "Març"
-     ],
-     "exp": "Vox vol culminar les negociacions amb el PP al desembre, començant per un acord programàtic abans de parlar de càrrecs.",
-     "u": "https://www.europapress.es/nacional/noticia-vox-espera-culminar-negociaciones-formar-gobierno-pp-diciembre-20261202151116.html",
-     "s": [
-      "Europa Press",
-      "NacióDigital",
-      "La Vanguardia"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "parlament",
-     "q": "A quina institució catalana ha anunciat Carles Puigdemont que anirà directament en tornar de l'exili el 12 de desembre?",
-     "a": [
-      "Parlament de Catalunya",
-      "Palau de la Generalitat",
-      "Ajuntament de Girona",
-      "Palau de Pedralbes"
-     ],
-     "exp": "Puigdemont tornarà el 12 de desembre i, segons el seu anunci, anirà al Parlament, que farà una recepció institucional.",
-     "u": "https://naciodigital.cat/politica/aixi-sera-la-rebuda-del-parlament-a-puigdemont-pel-seu-retorn-a-catalunya.html",
-     "s": [
-      "VilaWeb",
-      "NacióDigital"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "geografia",
-     "q": "A quina comarca catalana pertany Amer, el poble on es crià Carles Puigdemont?",
-     "a": [
-      "La Selva",
-      "El Gironès",
-      "La Garrotxa",
-      "El Pla de l'Estany"
-     ],
-     "exp": "Amer és un municipi de la comarca de la Selva, a la província de Girona.",
-     "u": "https://www.vilaweb.cat/noticies/puigdemont-tornara-amer12-de-desembre-tarda-despres-nou-anys-exili/",
-     "s": [
-      "VilaWeb"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "geografia",
-     "q": "Quina és la capital del Marroc, país veí de Ceuta i Melilla?",
-     "a": [
-      "Rabat",
-      "Casablanca",
-      "Marràqueix",
-      "Tànger"
-     ],
-     "exp": "Rabat és la capital del Marroc, que fa frontera terrestre amb Ceuta i Melilla.",
-     "u": "https://www.europapress.es/nacional/noticia-fiscalia-pide-imputar-numero-dos-interior-gestion-crisis-migratoria-ceuta-20261202150235.html",
-     "s": [
-      "Europa Press"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "politica",
-     "q": "Com es diu la cambra baixa de les Corts Generals, on s'han de constituir les noves Corts?",
-     "a": [
-      "Congrés dels Diputats",
-      "Senat",
-      "Consell d'Estat",
-      "Tribunal Constitucional"
-     ],
-     "exp": "El Congrés dels Diputats és la cambra baixa de les Corts Generals; el Senat n'és la cambra alta.",
-     "u": "https://www.20minutos.es/nacional/nuevos-rostros-congreso-quienes-llegan-quienes-se-quedan-fuera_7068521_0.html",
-     "s": [
-      "20minutos"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "cultura",
-     "q": "Quina agència de l'ONU atorga les declaracions de Patrimoni Mundial i de Patrimoni Immaterial?",
-     "a": [
-      "UNESCO",
-      "UNICEF",
-      "FAO",
-      "OMS"
-     ],
-     "exp": "La UNESCO, l'agència de l'ONU per a l'educació, la ciència i la cultura, reconeix el patrimoni cultural, com la cultura de l'espart.",
-     "u": "https://www.abc.es/espana/castilla-la-mancha/castillala-mancha-celebra-reconocimiento-cultura-esparto-unesco-20261201221032-nt.html",
-     "s": [
-      "ABC"
-     ]
-    }
-   ]
-  },
-  "2026-12-04": {
-   "v": 2,
-   "n": 10,
-   "model": "claude",
-   "questions": [
-    {
-     "k": "actualitat",
-     "t": "justicia",
-     "q": "Quin tribunal europeu ha donat llum verda a l'amnistia de Josep Maria Jové i Lluís Salvadó?",
-     "a": [
-      "Tribunal de Justícia de la Unió Europea",
-      "Tribunal Europeu de Drets Humans",
-      "Tribunal Penal Internacional",
-      "Tribunal de Comptes Europeu"
-     ],
-     "exp": "El Tribunal de Justícia de la Unió Europea (TJUE) ha avalat l'aplicació de l'amnistia a Jové i Salvadó.",
-     "u": "https://www.ara.cat/politica/tjue-dona-llum-verda-l-amnistia-jove-salvado_1_5932589.html",
-     "s": [
-      "Ara",
-      "NacióDigital"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "politica",
-     "q": "Qui ha confirmat que es presentarà a la reelecció com a presidenta del PP de Madrid?",
-     "a": [
-      "Isabel Díaz Ayuso",
-      "Alberto Núñez Feijóo",
-      "José Luis Martínez-Almeida",
-      "Juanma Moreno"
-     ],
-     "exp": "Isabel Díaz Ayuso ha confirmat que optarà a renovar la presidència del PP de Madrid en el proper congrés del partit.",
-     "u": "https://www.abc.es/espana/madrid/ayuso-confirma-presentara-reeleccion-presidenta-pp-madrid-20261203174910-nt.html",
-     "s": [
-      "ABC",
-      "Europa Press"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "politica",
-     "q": "Quina durada té el mandat previst de la gestora del PSOE, que es reunirà per primer cop el dia 9?",
-     "a": [
-      "Entre tres i nou mesos",
-      "Entre un i dos mesos",
-      "Entre nou i dotze mesos",
-      "Més de dos anys"
-     ],
-     "exp": "La gestora del PSOE celebrarà la primera reunió el 9 de desembre i tindrà un mandat ampli d'entre tres i nou mesos.",
-     "u": "https://www.europapress.es/nacional/noticia-gestora-psoe-celebrara-primera-reunion-dia-tendra-mandato-amplio-tres-nueve-meses-20261203143935.html",
-     "s": [
-      "Europa Press",
-      "20minutos"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "justicia",
-     "q": "Amb quin argument ha rebutjat una jutgessa la denúncia de Begoña Gómez contra el PP pel vídeo fet amb IA?",
-     "a": [
-      "La llibertat d'expressió en campanya",
-      "La manca de competència del jutjat",
-      "La prescripció dels fets",
-      "La manca de prova del vídeo"
-     ],
-     "exp": "El jutjat ha rebutjat la denúncia i emmarca el vídeo en la llibertat d'expressió durant la campanya electoral.",
-     "u": "https://www.ara.cat/politica/jutgessa-rebutja-denuncia-begona-gomez-pp-pel-video-fet-ia_25_5932587.html",
-     "s": [
-      "El Mundo",
-      "20minutos",
-      "Ara"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "societat",
-     "q": "Quin és el nom de la campanya del Govern per impulsar l'ús del català amb Gavaldà, Cubarsí i Bassas?",
-     "a": [
-      "Comencem en català",
-      "Parlem-ne en català",
-      "Tothom en català",
-      "Passa al català"
-     ],
-     "exp": "El Govern ha llançat la campanya «Comencem en català» per trencar prejudicis i impulsar l'ús de la llengua.",
-     "u": "https://www.ara.cat/llengua/lluis-gavalda-pau-cubarsi-antoni-bassas-anunci-ple-d-estrelles-promocionar-catala_1_5931876.html",
-     "s": [
-      "VilaWeb",
-      "Ara"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "politica",
-     "q": "Amb quin líder es va reunir Feijóo per iniciar les negociacions per formar un nou govern?",
-     "a": [
-      "Santiago Abascal",
-      "Gabriel Rufián",
-      "Carles Puigdemont",
-      "Oriol Junqueras"
-     ],
-     "exp": "Feijóo i Abascal es van reunir a Madrid i van crear equips negociadors per formar govern, amb les converses en secret.",
-     "u": "https://www.eldiario.es/politica/feijoo-abascal-pactan-mantener-secreto-equipos-negociadores-conversaciones-gobierno-conjunto_1_13713368.html",
-     "s": [
-      "El País",
-      "La Vanguardia",
-      "eldiario.es"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "politica",
-     "q": "Com es diu el parlament d'Israel?",
-     "a": [
-      "Knesset",
-      "Majlis",
-      "Duma",
-      "Sejm"
-     ],
-     "exp": "El parlament unicameral d'Israel s'anomena Knesset i té 120 membres.",
-     "u": "https://www.vilaweb.cat/noticies/divisio-oposicio-israeliana-perill-alternativa-netanyahu/",
-     "s": [
-      "VilaWeb"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "geografia",
-     "q": "De quin país del Regne Unit és capital Cardiff, ciutat del Pacte esmentat per ERC i Bildu?",
-     "a": [
-      "Gal·les",
-      "Escòcia",
-      "Irlanda del Nord",
-      "Anglaterra"
-     ],
-     "exp": "Cardiff és la capital de Gal·les.",
-     "u": "https://www.vilaweb.cat/noticies/erc-bildu-pacte-cardiff-autodeterminacio/",
-     "s": [
-      "VilaWeb",
-      "NacióDigital"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "historia",
-     "q": "Quina diputada va defensar el sufragi femení a les Corts de la Segona República el 1931?",
-     "a": [
-      "Clara Campoamor",
-      "Victoria Kent",
-      "Dolores Ibárruri",
-      "Federica Montseny"
-     ],
-     "exp": "Clara Campoamor va defensar el vot de les dones a les Corts el 1931, i es va aprovar.",
-     "u": "https://www.lavanguardia.com/politica/20261203/11699973/congreso-salda-deuda-pioneras-republica-alertas-armengol-frente-reaccion.html",
-     "s": [
-      "La Vanguardia"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "geografia",
-     "q": "A quina ciutat es troba la famosa estàtua del Manneken Pis?",
-     "a": [
-      "Brussel·les",
-      "Amberes",
-      "Bruges",
-      "Gant"
-     ],
-     "exp": "El Manneken Pis és una icona de Brussel·les, la capital de Bèlgica.",
-     "u": "https://www.eldebate.com/espana/galicia/20261203/manneken-pis-bruselas-viste-peregrino-promocionar-camino-santiago_488289.html",
-     "s": [
-      "El Debate"
-     ]
-    }
-   ]
-  },
-  "2026-12-05": {
-   "v": 2,
-   "n": 10,
-   "model": "claude",
-   "questions": [
-    {
-     "k": "actualitat",
-     "t": "politica",
-     "q": "Per a quin mes ha convocat Podem una assemblea extraordinària després que Ione Belarra anunciés que deixa el lideratge?",
-     "a": [
-      "Març",
-      "Gener",
-      "Febrer",
-      "Juny"
-     ],
-     "exp": "Ione Belarra ha anunciat que deixarà la direcció de Podem i ha convocat una assemblea extraordinària al març per escollir-ne una de nova.",
-     "u": "https://elpais.com/espana/elecciones-generales/2026-12-04/belarra-anuncia-la-convocatoria-de-una-asamblea-extraordinaria-de-podemos-en-marzo-y-dejara-la-direccion.html",
-     "s": [
-      "El País",
-      "Europa Press",
-      "La Vanguardia"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "politica",
-     "q": "Qui presidirà la gestora que pilotarà el PSOE després de la sortida de Pedro Sánchez?",
-     "a": [
-      "Francina Armengol",
-      "Adriana Lastra",
-      "Jordi Hereu",
-      "Ángel Víctor Torró"
-     ],
-     "exp": "La gestora del PSOE estarà presidida per Francina Armengol; Ángel Víctor Torró la coordinarà.",
-     "u": "https://www.europapress.es/nacional/noticia-torro-coordinara-gestora-psoe-presidida-armengol-representantes-todas-federaciones-20261204112117.html",
-     "s": [
-      "Europa Press",
-      "VilaWeb"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "justicia",
-     "q": "Quin tribunal ha rebutjat tramitar la querella de Vox contra Sánchez i Bolaños pel cas de les «clavegueres»?",
-     "a": [
-      "El Tribunal Suprem",
-      "L'Audiència Nacional",
-      "El Tribunal Constitucional",
-      "El TSJ de Madrid"
-     ],
-     "exp": "El Tribunal Suprem ha rebutjat tramitar la querella de Vox contra Pedro Sánchez i Félix Bolaños arran de l'informe de la UCO.",
-     "u": "https://www.europapress.es/nacional/noticia-supremo-rechaza-querella-vox-contra-sanchez-bolanos-informe-uco-les-vincula-caso-leire-20261204135935.html",
-     "s": [
-      "Europa Press",
-      "20minutos",
-      "El Mundo"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "politica",
-     "q": "En quina localitat belga s'ha reunit Josep Rull amb Carles Puigdemont abans del seu retorn de l'exili?",
-     "a": [
-      "Waterloo",
-      "Lieja",
-      "Gant",
-      "Lovaina"
-     ],
-     "exp": "Josep Rull ha visitat Puigdemont a Waterloo en la que ha descrit com la seva «darrera reunió» abans del retorn.",
-     "u": "https://naciodigital.cat/politica/rull-visita-puigdemont-a-waterloo-en-la-seva-darrera-reunio-abans-del-retorn.html",
-     "s": [
-      "VilaWeb",
-      "NacióDigital",
-      "Ara"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "economia",
-     "q": "Quin instrument econòmic busquen pactar PP i Vox per a tota la legislatura, a més de formar govern?",
-     "a": [
-      "Tots els pressupostos",
-      "Una reforma fiscal",
-      "Un pacte de rendes",
-      "Un pla de pensions"
-     ],
-     "exp": "PP i Vox negocien un acord que inclogui aprovar els pressupostos de tota la legislatura, de quatre anys.",
-     "u": "https://www.lavanguardia.com/politica/20261204/11700765/pp-vox-negocian-acuerdo-aprobar-todos-presupuestos-legislatura.html",
-     "s": [
-      "La Vanguardia",
-      "El Debate"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "politica",
-     "q": "En quina ciutat ha convocat EH Bildu una trobada de forces d'esquerra a la qual assistiran Comuns i CUP?",
-     "a": [
-      "Gernika",
-      "Bilbao",
-      "Pamplona",
-      "Vitòria"
-     ],
-     "exp": "Otegi ha convocat la reunió a Gernika, a la qual han confirmat que assistiran els Comuns i la CUP.",
-     "u": "https://www.vilaweb.cat/noticies/la-cup-confirma-que-participara-en-la-trobada-convocada-per-eh-bildu-a-gernika/",
-     "s": [
-      "VilaWeb",
-      "El Mundo"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "historia",
-     "q": "Quin pintor va immortalitzar el bombardeig de Gernika en una de les obres més famoses del segle XX?",
-     "a": [
-      "Pablo Picasso",
-      "Salvador Dalí",
-      "Joan Miró",
-      "Francisco de Goya"
-     ],
-     "exp": "El Guernica és l'obra de Pablo Picasso, pintada el 1937 arran del bombardeig de la vila basca.",
-     "u": "https://www.vilaweb.cat/noticies/la-cup-confirma-que-participara-en-la-trobada-convocada-per-eh-bildu-a-gernika/",
-     "s": [
-      "VilaWeb",
-      "El Mundo"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "historia",
-     "q": "Quin general va ser derrotat a la batalla de Waterloo, localitat on s'ha reunit Rull amb Puigdemont?",
-     "a": [
-      "Napoleó Bonaparte",
-      "Duc de Wellington",
-      "Otto von Bismarck",
-      "Garibaldi"
-     ],
-     "exp": "Napoleó Bonaparte va ser derrotat a Waterloo (Bèlgica) per les tropes aliades el 1815.",
-     "u": "https://naciodigital.cat/politica/rull-visita-puigdemont-a-waterloo-en-la-seva-darrera-reunio-abans-del-retorn.html",
-     "s": [
-      "VilaWeb",
-      "NacióDigital"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "historia",
-     "q": "Quin sobrenom va rebre la Constitució espanyola de 1812, aprovada a Cadis?",
-     "a": [
-      "La Pepa",
-      "La Gloriosa",
-      "La Bonita",
-      "La Niña"
-     ],
-     "exp": "La Constitució de 1812 es coneix com «La Pepa» perquè es va proclamar el dia de Sant Josep.",
-     "u": "https://www.eldebate.com/espana/20261204/abascal-cambia-idea-no-ira-actos-constitucion-no-coincidir-sanchez_488861.html",
-     "s": [
-      "El Debate",
-      "20minutos"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "politica",
-     "q": "Com es diu la cambra baixa del Parlament francès, país de Marine Le Pen?",
-     "a": [
-      "Assemblea Nacional",
-      "Senat",
-      "Consell d'Estat",
-      "Convent Nacional"
-     ],
-     "exp": "L'Assemblea Nacional és la cambra baixa del Parlament de França.",
-     "u": "https://www.eldebate.com/internacional/20261204/santiago-abascal-marine-le-pen-intervendran-foro-anual-partido-giorgia-meloni_487966.html",
-     "s": [
-      "El Debate"
-     ]
-    }
-   ]
-  },
-  "2026-12-06": {
-   "v": 2,
-   "n": 10,
-   "model": "claude",
-   "questions": [
-    {
-     "k": "actualitat",
-     "t": "campanya",
-     "q": "Quin partit va perdre un escó a la Corunya després d'escrutar el vot dels residents a l'estranger?",
-     "a": [
-      "BNG",
-      "PP",
-      "Vox",
-      "Sumar"
-     ],
-     "exp": "El vot CERA va donar al PSdeG el vuitè diputat per A Coruña, escó que va perdre el BNG.",
-     "u": "https://www.infolibre.es/politica/psdeg-arrebata-bng-ultimo-escano-provincia-coruna_1_2242147.html",
-     "s": [
-      "infoLibre",
-      "El Mundo",
-      "ABC"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "politica",
-     "q": "En quin territori ha admès la Junta Electoral de Zona una reclamació del PP per anomalies el 29-N?",
-     "a": [
-      "Melilla",
-      "Ceuta",
-      "Almeria",
-      "Alacant"
-     ],
-     "exp": "La Junta Electoral de Zona de Melilla ha admès la protesta del PP per anomalies durant el procés electoral.",
-     "u": "https://www.abc.es/espana/junta-electoral-zona-melilla-admite-protesta-pp-20261205194115-nt.html",
-     "s": [
-      "ABC",
-      "El Debate"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "politica",
-     "q": "A quin diari belga ha concedit Puigdemont una entrevista abans del seu retorn de l'exili?",
-     "a": [
-      "Le Soir",
-      "La Libre Belgique",
-      "De Standaard",
-      "Le Monde"
-     ],
-     "exp": "Puigdemont va declarar a Le Soir que la seva victòria és no haver estat empresonat per la justícia espanyola.",
-     "u": "https://www.ara.cat/politica/proces/puigdemont-le-soir-meva-victoria-no-empresonat-justicia-espanyola_25_5934815.html",
-     "s": [
-      "Ara",
-      "VilaWeb"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "politica",
-     "q": "Quin termini s'ha donat el PSOE per fixar la data del relleu de Pedro Sánchez?",
-     "a": [
-      "Dues setmanes",
-      "Una setmana",
-      "Un mes",
-      "Tres mesos"
-     ],
-     "exp": "Després del Comitè Federal, el PSOE es dona dues setmanes per fixar la data del relleu de Sánchez.",
-     "u": "https://www.abc.es/espana/psoe-dos-semanas-fijar-fecha-relevo-sanchez-20261205155520-nt.html",
-     "s": [
-      "ABC",
-      "20minutos"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "politica",
-     "q": "Què ha reclamat el PP al Govern en funcions en el primer contacte per al traspàs de poders?",
-     "a": [
-      "Neutralitat institucional",
-      "Un pacte de pressupostos",
-      "Eleccions anticipades",
-      "Un canvi de ministres"
-     ],
-     "exp": "L'equip de Feijóo ha demanat neutralitat i informació detallada al Govern en funcions durant el traspàs de poders.",
-     "u": "https://www.vilaweb.cat/noticies/pp-reclama-neutralitat-institucional-govern-funcions-traspas-poders/",
-     "s": [
-      "VilaWeb",
-      "20minutos",
-      "La Vanguardia"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "parlament",
-     "q": "A quins actes al Congrés ha decidit Abascal no assistir per no coincidir amb Pedro Sánchez?",
-     "a": [
-      "Als del Dia de la Constitució",
-      "Als de la Festa Nacional",
-      "A la jura de nous diputats",
-      "Al ple de pressupostos"
-     ],
-     "exp": "Santiago Abascal no anirà als actes del Dia de la Constitució al Congrés per no coincidir amb Sánchez.",
-     "u": "https://www.eldebate.com/espana/20261204/abascal-cambia-idea-no-ira-actos-constitucion-no-coincidir-sanchez_488861.html",
-     "s": [
-      "20minutos",
-      "El Debate"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "historia",
-     "q": "En quin any es va aprovar en referèndum la Constitució espanyola actualment vigent?",
-     "a": [
-      "1978",
-      "1975",
-      "1981",
-      "1982"
-     ],
-     "exp": "La Constitució es va aprovar en referèndum el 6 de desembre de 1978, data que se celebra com el Dia de la Constitució."
-    },
-    {
-     "k": "cultura",
-     "t": "politica",
-     "q": "Com es diu la cambra alta de les Corts Generals d'Espanya?",
-     "a": [
-      "Senat",
-      "Consell d'Estat",
-      "Tribunal Constitucional",
-      "Consell General"
-     ],
-     "exp": "Les Corts Generals estan formades pel Congrés dels Diputats i el Senat, que n'és la cambra alta."
-    },
-    {
-     "k": "cultura",
-     "t": "geografia",
-     "q": "Quina és la capital de Galícia, comunitat on el BNG ha perdut un escó pel vot exterior?",
-     "a": [
-      "Santiago de Compostel·la",
-      "A Corunya",
-      "Vigo",
-      "Lugo"
-     ],
-     "exp": "Santiago de Compostel·la és la capital de Galícia i seu de la Xunta i del Parlament gallec."
-    },
-    {
-     "k": "cultura",
-     "t": "cultura",
-     "q": "Quin arquitecte va projectar la Sagrada Família de Barcelona?",
-     "a": [
-      "Antoni Gaudí",
-      "Lluís Domènech i Montaner",
-      "Josep Puig i Cadafalch",
-      "Josep Maria Jujol"
-     ],
-     "exp": "Antoni Gaudí es va fer càrrec del projecte del temple de la Sagrada Família el 1883 i hi va dedicar gran part de la seva vida."
-    }
-   ]
-  },
-  "2026-12-07": {
-   "v": 2,
-   "n": 10,
-   "model": "claude",
-   "questions": [
-    {
-     "k": "actualitat",
-     "t": "politica",
-     "q": "Què han acordat fer Sánchez i Feijóo en els pròxims dies, després de saludar-se al Congrés?",
-     "a": [
-      "Reunir-se per al traspàs de poders",
-      "Fer un debat televisat",
-      "Signar un pacte d'Estat",
-      "Convocar noves eleccions"
-     ],
-     "exp": "Sánchez i Feijóo es van saludar el Dia de la Constitució i van quedar de veure's aviat per preparar el traspàs de poders.",
-     "u": "https://www.20minutos.es/nacional/feijoo-sanchez-acuerdan-reunirse-unos-dias-lider-pp-le-reclama-que-no-apruebe-ningun-indulto-funciones_7070359_0.html",
-     "s": [
-      "20minutos",
-      "Europa Press"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "politica",
-     "q": "Quin model de govern ha defensat Feijóo per a la seva investidura?",
-     "a": [
-      "Una coalició amb Vox",
-      "Un govern del PP en solitari",
-      "Un govern tècnic",
-      "Una gran coalició amb el PSOE"
-     ],
-     "exp": "Feijóo ha apostat per una coalició «bien acordada» amb Vox, amb un acord programàtic previst abans del 23 de desembre.",
-     "u": "https://naciodigital.cat/politica/feijoo-concreta-govern-de-coalicio-amb-vox-i-acord-programatic-abans-del-23-de-desembre.html",
-     "s": [
-      "NacióDigital",
-      "El Mundo",
-      "20minutos"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "internacional",
-     "q": "Quin polític ha anunciat que ha aconseguit formar govern a Israel per substituir Netanyahu?",
-     "a": [
-      "Gadi Eisenkot",
-      "Naftali Bennett",
-      "Yair Lapid",
-      "Avigdor Liberman"
-     ],
-     "exp": "Gadi Eisenkot ha anunciat que ha format govern a Israel, posant fi a l'etapa de Benjamin Netanyahu.",
-     "u": "https://www.vilaweb.cat/noticies/eisenkot-anuncia-aconseguit-formar-govern-israel-fer-fora-netanyahu/",
-     "s": [
-      "VilaWeb",
-      "Ara"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "politica",
-     "q": "Quina decisió ha pres la Junta Electoral de Melilla sobre les queixes de PP i Vox pel 29N?",
-     "a": [
-      "Descartar repetir les eleccions",
-      "Repetir les eleccions a tota la ciutat",
-      "Repetir-les només en alguns col·legis",
-      "Anul·lar el vot per correu"
-     ],
-     "exp": "La Junta Electoral de Melilla va desestimar les reclamacions de PP i Vox per presumptes anomalies i va descartar repetir els comicis.",
-     "u": "https://www.vilaweb.cat/noticies/junta-electoral-melilla-refusa-reclamacions-pp-vox-suposades-anomalies/",
-     "s": [
-      "20minutos",
-      "VilaWeb"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "parlament",
-     "q": "Quin partit ha tornat a l'acte del Dia de la Constitució al Congrés després de sis anys sense anar-hi?",
-     "a": [
-      "Vox",
-      "Junts",
-      "PNV",
-      "Sumar"
-     ],
-     "exp": "Vox va tornar a l'acte institucional del 6 de desembre després de sis anys, tot i que sense Santiago Abascal.",
-     "u": "https://www.eldebate.com/espana/20261206/vox-vuelve-acudir-dia-constitucion-despues-seis-anos_489129.html",
-     "s": [
-      "El Debate",
-      "20minutos"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "parlament",
-     "q": "Quin càrrec institucional ocupava fins ara Francina Armengol i del qual es va acomiadar el 6 de desembre?",
-     "a": [
-      "Presidenta del Congrés",
-      "Presidenta del Senat",
-      "Defensora del Poble",
-      "Presidenta del Tribunal Constitucional"
-     ],
-     "exp": "Armengol es va acomiadar com a presidenta del Congrés en l'acte del Dia de la Constitució.",
-     "u": "https://www.eldiario.es/politica/armengol-despide-presidenta-congreso-no-hay-democracia-sostenga-rechazo-exclusion_1_13720005.html",
-     "s": [
-      "eldiario.es",
-      "Europa Press"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "politica",
-     "q": "Quina ministra en funcions ha confirmat que recollirà l'acta de diputada per fer oposició?",
-     "a": [
-      "Margarita Robles",
-      "Elma Saiz",
-      "Pilar Alegría",
-      "Diana Morant"
-     ],
-     "exp": "Margarita Robles ha confirmat que recollirà l'acta de diputada al Congrés per fer oposició al PP i Vox.",
-     "u": "https://www.europapress.es/nacional/noticia-margarita-robles-quedara-diputada-congreso-hacer-oposicion-pp-vox-20261206145059.html",
-     "s": [
-      "Europa Press",
-      "20minutos"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "historia",
-     "q": "En quin any es va aprovar en referèndum la Constitució espanyola, que cada 6 de desembre se celebra?",
-     "a": [
-      "1978",
-      "1976",
-      "1981",
-      "1982"
-     ],
-     "exp": "La Constitució es va ratificar en referèndum el 6 de desembre de 1978.",
-     "u": "https://www.infolibre.es/politica/discurso-completo-presidente-gobierno-funciones-pedro-sanchez-48o-aniversario-constitucion_1_2242152.html",
-     "s": [
-      "infoLibre",
-      "Europa Press"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "geografia",
-     "q": "Quin és el nom de la moneda oficial d'Israel, país on s'ha format un nou govern?",
-     "a": [
-      "Xéquel nou",
-      "Dinar",
-      "Lira",
-      "Dírham"
-     ],
-     "exp": "La moneda d'Israel és el xéquel nou (shékel).",
-     "u": "https://www.ara.cat/internacional/proxim-orient/eisenkot-anuncia-nou-govern-posar-l-netanyahu_1_5935165.html",
-     "s": [
-      "Ara",
-      "VilaWeb"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "cultura",
-     "q": "Com es diu el complex de Madrid que és la seu i residència oficial de la presidència del Govern?",
-     "a": [
-      "La Moncloa",
-      "La Zarzuela",
-      "El Pardo",
-      "Palau de Cibeles"
-     ],
-     "exp": "El complex de la Moncloa és la seu de la presidència del Govern d'Espanya; el traspàs de poders s'hi prepara.",
-     "u": "https://naciodigital.cat/politica/sanchez-promet-una-transicio-exemplar-mentre-pp-i-vox-posen-la-directa-a-la-moncloa.html",
-     "s": [
-      "NacióDigital",
-      "VilaWeb"
-     ]
-    }
-   ]
-  },
-  "2026-12-08": {
-   "v": 2,
-   "n": 10,
-   "model": "claude",
-   "questions": [
-    {
-     "k": "actualitat",
-     "t": "justicia",
-     "q": "Quin ministre en funcions ha renunciat a recollir l'acta de diputat per tornar a la carrera judicial?",
-     "a": [
-      "Fernando Grande-Marlaska",
-      "Carlos Cuerpo",
-      "José Manuel Albares",
-      "Félix Bolaños"
-     ],
-     "exp": "Marlaska no recollirà l'acta de diputat per Madrid i s'incorporarà al Tribunal Suprem.",
-     "u": "https://elpais.com/espana/2026-12-07/marlaska-renuncia-a-recoger-el-acta-de-diputado-y-volvera-a-la-carrera-judicial.html",
-     "s": [
-      "El País",
-      "La Vanguardia",
-      "Europa Press"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "internacional",
-     "q": "Quin partit lidera Kemi Badenoch, la política britànica amb qui s'ha reunit Ayuso a Londres?",
-     "a": [
-      "Partit Conservador",
-      "Partit Laborista",
-      "Liberal Demòcrates",
-      "Reform UK"
-     ],
-     "exp": "Ayuso s'ha reunit a Londres amb Kemi Badenoch, líder del Partit Conservador.",
-     "u": "https://www.abc.es/espana/madrid/ayuso-reivindica-londres-gran-entendimiento-pp-vox-20261207150425-nt.html",
-     "s": [
-      "ABC",
-      "La Vanguardia",
-      "20minutos"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "politica",
-     "q": "En quina institució internacional homenatjarà Salvador Illa Pau Casals durant el seu viatge als EUA?",
-     "a": [
-      "Nacions Unides (ONU)",
-      "UNESCO",
-      "OTAN",
-      "Banc Mundial"
-     ],
-     "exp": "Illa viatja als Estats Units i homenatjarà Pau Casals a l'ONU, a més de visitar Massachusetts.",
-     "u": "https://naciodigital.cat/politica/illa-torna-als-estats-units-per-homenatjar-pau-casals-a-lonu-i-estrenyer-lligams-amb-massachusetts.html",
-     "s": [
-      "NacióDigital",
-      "Ara",
-      "La Vanguardia"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "politica",
-     "q": "Abans de quina festivitat veu Feijóo «molt difícil» que hi hagi la seva investidura?",
-     "a": [
-      "Els Reis",
-      "Nadal",
-      "Cap d'Any",
-      "Sant Esteve"
-     ],
-     "exp": "Feijóo ha dit que veu molt difícil una investidura abans de Reis i prioritza una coalició amb Vox.",
-     "u": "https://www.europapress.es/nacional/noticia-feijoo-ve-muy-dificil-haya-investidura-antes-reyes-20261206133008.html",
-     "s": [
-      "Europa Press",
-      "ABC",
-      "20minutos"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "territori",
-     "q": "Amb quina comunitat autònoma vol Transports restablir l'AVE de Madrid abans de Nadal?",
-     "a": [
-      "Andalusia",
-      "Galícia",
-      "Catalunya",
-      "País Valencià"
-     ],
-     "exp": "Transports treballa perquè l'AVE entre Madrid i Andalusia (Sevilla) torni a operar abans de Nadal.",
-     "u": "https://www.20minutos.es/nacional/transportes-trabaja-reabrir-ave-madrid-sevilla-antes-navidad_7070358_0.html",
-     "s": [
-      "20minutos",
-      "ABC"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "politica",
-     "q": "Quin partit ha convocat la trobada per unir l'esquerra i el sobiranisme, a la qual assistirà la CUP?",
-     "a": [
-      "EH Bildu",
-      "PNB",
-      "Junts",
-      "BNG"
-     ],
-     "exp": "EH Bildu, amb Arnaldo Otegi, ha convocat una reunió d'esquerres i sobiranistes; la CUP i els Comuns han confirmat que hi aniran.",
-     "u": "https://www.ara.cat/politica/anira-trobada-proposa-bildu-unir-l-esquerra-sobiranisme_1_5933033.html",
-     "s": [
-      "Ara",
-      "VilaWeb",
-      "El Mundo"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "politica",
-     "q": "Qui presideix la comissió gestora que pilota el PSOE després de la marxa de Pedro Sánchez?",
-     "a": [
-      "Francina Armengol",
-      "Juan Lobato",
-      "Elma Saiz",
-      "Emiliano García-Page"
-     ],
-     "exp": "Francina Armengol encapçala la gestora de 22 membres que dirigeix el PSOE en la transició.",
-     "u": "https://www.vilaweb.cat/noticies/armengol-torro-hereu-mascarell-i-herrera-formaran-part-de-la-gestora-del-psoe/",
-     "s": [
-      "20minutos",
-      "El Español",
-      "ABC"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "internacional",
-     "q": "Com es diu el parlament d'Israel, país on Eisenkot ha anunciat un nou govern?",
-     "a": [
-      "Knesset",
-      "Majlis",
-      "Duma",
-      "Sejm"
-     ],
-     "exp": "El parlament d'Israel és la Knesset, de 120 escons.",
-     "u": "https://www.ara.cat/internacional/proxim-orient/eisenkot-anuncia-nou-govern-posar-l-netanyahu_1_5935165.html",
-     "s": [
-      "Ara",
-      "VilaWeb"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "historia",
-     "q": "Quina peça popular catalana va interpretar Pau Casals davant l'ONU el 1971?",
-     "a": [
-      "El cant dels ocells",
-      "Els segadors",
-      "La Santa Espina",
-      "L'emigrant"
-     ],
-     "exp": "Casals va tocar «El cant dels ocells» a la seu de l'ONU el 1971, que va esdevenir un símbol de pau.",
-     "u": "https://naciodigital.cat/politica/illa-torna-als-estats-units-per-homenatjar-pau-casals-a-lonu-i-estrenyer-lligams-amb-massachusetts.html",
-     "s": [
-      "NacióDigital",
-      "Ara"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "geografia",
-     "q": "Quina capital europea s'alça a la desembocadura del riu Tajo, el del trasvasament al Segura?",
-     "a": [
-      "Lisboa",
-      "Madrid",
-      "Roma",
-      "París"
-     ],
-     "exp": "El Tajo (Tejo) desemboca a l'Atlàntic a Lisboa; el trasvasament Tajo-Segura és motiu de debat.",
-     "u": "https://www.abc.es/espana/castilla-la-mancha/municipios-riberenos-exigen-nuevo-gobierno-espana-reducir-20261207142532-nt.html",
-     "s": [
-      "ABC"
-     ]
-    }
-   ]
-  },
   "2026-12-09": {
    "v": 2,
    "n": 10,
@@ -3385,8 +2337,184 @@
      ]
     }
    ]
+  },
+  "2026-12-30": {
+   "v": 2,
+   "n": 10,
+   "model": "claude",
+   "questions": [
+    {
+     "k": "actualitat",
+     "t": "politica",
+     "q": "Quins dies de gener se celebrarà el debat d'investidura de Feijóo?",
+     "a": [
+      "12 i 13 de gener",
+      "5 i 6 de gener",
+      "19 i 20 de gener",
+      "26 i 27 de gener"
+     ],
+     "exp": "La presidenta del Congrés va convocar el debat d'investidura d'Alberto Núñez Feijóo per al 12 i 13 de gener.",
+     "u": "https://www.eldiario.es/politica/feijoo-presiona-abascal-pide-alvarez-toledo-investido-semana-11-enero_1_13764142.html",
+     "s": [
+      "Europa Press",
+      "20minutos"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "politica",
+     "q": "A qui ha proposat el Rei com a candidat a la investidura per presidir el Govern?",
+     "a": [
+      "Alberto Núñez Feijóo",
+      "Santiago Abascal",
+      "Pedro Sánchez",
+      "Isabel Díaz Ayuso"
+     ],
+     "exp": "Després de la ronda de consultes, Felip VI va proposar Alberto Núñez Feijóo com a candidat a la investidura.",
+     "u": "https://elpais.com/espana/2026-12-29/el-rey-encarga-la-investidura-a-alberto-nunez-feijoo.html",
+     "s": [
+      "El País",
+      "ABC"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "parlament",
+     "q": "Qui presideix actualment el Congrés dels Diputats?",
+     "a": [
+      "Cayetana Álvarez de Toledo",
+      "Francina Armengol",
+      "Patxi López",
+      "Meritxell Batet"
+     ],
+     "exp": "Cayetana Álvarez de Toledo, presidenta del Congrés, va comunicar la proposta del Rei i va convocar el debat d'investidura.",
+     "u": "https://www.lavanguardia.com/politica/20261229/11718969/alvarez-toledo-fija-investidura-feijoo-12-13-enero.html",
+     "s": [
+      "La Vanguardia",
+      "Europa Press"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "politica",
+     "q": "Quin partit, a part del PP, ha confirmat al Rei que donarà suport a la investidura de Feijóo?",
+     "a": [
+      "Vox",
+      "PSOE",
+      "Bildu",
+      "Podemos"
+     ],
+     "exp": "Santiago Abascal va confirmar al Rei el suport de Vox a la investidura de Feijóo, tot i que l'entrada al Govern encara és oberta.",
+     "u": "https://www.elmundo.es/espana/2026/12/29/6b338172e9cf4a6c238b4584.html",
+     "s": [
+      "El Mundo",
+      "ABC"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "parlament",
+     "q": "Quines llengües cooficials ha dit Álvarez de Toledo que proposarà suprimir al Congrés?",
+     "a": [
+      "Català, èuscar i gallec",
+      "Només el català",
+      "Català i èuscar",
+      "Èuscar i gallec"
+     ],
+     "exp": "La presidenta del Congrés va anunciar que proposarà suprimir l'ús del català, l'èuscar i el gallec a la cambra.",
+     "u": "https://www.elespanol.com/espana/politica/20261229/alvarez-toledo-apoya-fin-lenguas-cooficiales-congreso-ve-pueril-planton-partidos-felipe-vi/1003744510382_0.html",
+     "s": [
+      "VilaWeb",
+      "El Español"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "justicia",
+     "q": "Quin tribunal ha rebutjat repetir les eleccions generals a Melilla?",
+     "a": [
+      "Tribunal Suprem",
+      "Tribunal Constitucional",
+      "Audiència Nacional",
+      "Tribunal de Comptes"
+     ],
+     "exp": "El Tribunal Suprem va rebutjar repetir els comicis a Melilla, com demanava Vox, i va declarar vàlids els resultats del 29N.",
+     "u": "https://www.elmundo.es/espana/2026/12/29/6b3389dae85ece51208b4574.html",
+     "s": [
+      "El Mundo",
+      "ABC"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "immigracio",
+     "q": "Quina ciutat autònoma ha reclamat a Feijóo una «estratègia d'Estat» amb deu eixos prioritaris?",
+     "a": [
+      "Ceuta",
+      "Melilla",
+      "Las Palmas",
+      "Santa Cruz de Tenerife"
+     ],
+     "exp": "El president de Ceuta, Juan Jesús Vivas, va demanar a Feijóo una estratègia d'Estat per a la ciutat amb deu eixos prioritaris.",
+     "u": "https://www.elmundo.es/espana/2026/12/30/6b33c931e4d4d889758b45aa.html",
+     "s": [
+      "El Mundo",
+      "Europa Press"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "historia",
+     "q": "En quin tractat de 1713 va cedir Espanya Gibraltar a la Gran Bretanya?",
+     "a": [
+      "Tractat d'Utrecht",
+      "Tractat de Westfàlia",
+      "Tractat de Versalles",
+      "Tractat de Tordesillas"
+     ],
+     "exp": "El Tractat d'Utrecht (1713) va posar fi a la Guerra de Successió i va cedir Gibraltar a la Gran Bretanya.",
+     "u": "https://www.vilaweb.cat/noticies/la-nova-ministra-principal-de-gibraltar-es-nega-a-negociar-la-sobirania-amb-el-govern-espanyol/",
+     "s": [
+      "VilaWeb"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "geografia",
+     "q": "Quina és la capital de Cuba?",
+     "a": [
+      "L'Havana",
+      "Santiago de Cuba",
+      "Kingston",
+      "Santo Domingo"
+     ],
+     "exp": "L'Havana és la capital i la ciutat més gran de Cuba.",
+     "u": "https://www.eldebate.com/espana/madrid/20261229/ayuso-defiende-libertad-cuba-tilda-hipocritas-cobardes-ahora-dan-lecciones-derecho_496429.html",
+     "s": [
+      "ABC",
+      "Europa Press"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "cultura",
+     "q": "En quina llengua va escriure principalment el poeta Rainer Maria Rilke?",
+     "a": [
+      "Alemany",
+      "Francès",
+      "Rus",
+      "Txec"
+     ],
+     "exp": "Rilke, que Toledo ha homenatjat amb una placa, va escriure sobretot en alemany.",
+     "u": "https://www.abc.es/espana/castilla-la-mancha/toledo/toledo-coloca-placa-antiguo-hotel-castilla-saldar-20261229191915-nt.html",
+     "s": [
+      "ABC",
+      "El Debate"
+     ]
+    }
+   ]
   }
  },
  "about": "Test d'actualitat del dia (secció Inici i Rànquing). El genera cada matí tools/update-test.js amb la IA de Cloudflare i una verificació. La primera resposta de 'a' és la correcta (l'app les barreja). 'k': actualitat o cultura.",
- "updated": "2026-12-24"
+ "updated": 1798607366744
 }

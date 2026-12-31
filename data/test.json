@@ -1,360 +1,5 @@
 {
  "days": {
-  "2026-12-09": {
-   "v": 2,
-   "n": 10,
-   "model": "claude",
-   "questions": [
-    {
-     "k": "actualitat",
-     "t": "internacional",
-     "q": "En quin estat federal alemany s'ha format el primer govern regional d'extrema dreta des de la Segona Guerra Mundial?",
-     "a": [
-      "Saxònia-Anhalt",
-      "Turíngia",
-      "Saxònia",
-      "Brandenburg"
-     ],
-     "exp": "L'AfD ha guanyat la votació al parlament de Saxònia-Anhalt i ha format el primer govern regional d'extrema dreta de l'Alemanya posterior a la Segona Guerra Mundial.",
-     "u": "https://www.20minutos.es/nacional/candidato-ultraderechista-afd-votacion-parlamento-gobierno-sajonia-anhalt_7070732_0.html",
-     "s": [
-      "20minutos",
-      "Ara",
-      "VilaWeb"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "politica",
-     "q": "Què considera «fonamental» Vox pactar amb el PP abans de decidir si entra o no al Govern d'Espanya?",
-     "a": [
-      "Un programa de govern",
-      "Les carteres ministerials",
-      "La presidència del Congrés",
-      "Els pressupostos"
-     ],
-     "exp": "Vox sosté que el fonamental és tancar un acord programàtic amb el PP i que entrar al Govern és secundari.",
-     "u": "https://www.20minutos.es/nacional/vox-sostiene-que-fundamental-es-pactar-un-programa-con-pp-es-secundario-si-entra-gobierno_7070785_0.html",
-     "s": [
-      "20minutos",
-      "Ara",
-      "NacióDigital"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "internacional",
-     "q": "A quin càrrec es presentarà Alexandria Ocasio-Cortez el 2028, després de descartar la candidatura presidencial?",
-     "a": [
-      "Senat dels EUA",
-      "Alcaldia de Nova York",
-      "Governació de Nova York",
-      "Presidència del Partit Demòcrata"
-     ],
-     "exp": "Ocasio-Cortez ha renunciat a la cursa presidencial del 2028 i ha anunciat que es presentarà al Senat.",
-     "u": "https://www.ara.cat/internacional/estats-units/alexandria-ocasio-cortez-descarta-candidatura-presidencial-anuncia-presentara-pel-senat-2028_1_5936681.html",
-     "s": [
-      "Ara",
-      "VilaWeb"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "politica",
-     "q": "Quin polític, exiliat des del 2017, torna aquests dies a Catalunya?",
-     "a": [
-      "Carles Puigdemont",
-      "Oriol Junqueras",
-      "Artur Mas",
-      "Quim Torra"
-     ],
-     "exp": "Carles Puigdemont torna aquesta setmana a Catalunya després de l'exili, amb una rebuda mobilitzada per entitats.",
-     "u": "https://www.vilaweb.cat/noticies/setmana-retorn-puigdemont-exili/",
-     "s": [
-      "ABC",
-      "VilaWeb"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "justicia",
-     "q": "Quin càrrec va ocupar Álvaro García Ortiz, a qui el Govern en funcions ha anunciat un indult?",
-     "a": [
-      "Fiscal general de l'Estat",
-      "Defensor del Poble",
-      "President del Tribunal Suprem",
-      "Director de la Guàrdia Civil"
-     ],
-     "exp": "El Govern en funcions de Pedro Sánchez ha anunciat l'indult a Álvaro García Ortiz, que va ser fiscal general de l'Estat.",
-     "u": "https://www.eldebate.com/espana/20261208/sanchez-preside-consejo-ministros-entre-93-advertencias-pp-anuncio-indulto-garcia-ortiz_489648.html",
-     "s": [
-      "El Debate",
-      "20minutos",
-      "El Español"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "politica",
-     "q": "Quin tipus de perfils diu que busca Feijóo per al seu Govern, sense exigir el carnet del PP?",
-     "a": [
-      "Tècnics amb experiència de gestió",
-      "Només dirigents del PP",
-      "Només alcaldes i presidents autonòmics",
-      "Exministres de governs anteriors"
-     ],
-     "exp": "Feijóo busca perfils tècnics i amb experiència de gestió i no demanarà el carnet d'afiliat del PP.",
-     "u": "https://www.20minutos.es/nacional/feijoo-busca-perfiles-tecnicos-con-experiencia-gestion-para-su-gobierno-los-que-no-pedira-carnet-afiliado-pp_7070749_0.html",
-     "s": [
-      "20minutos",
-      "Europa Press",
-      "El Debate"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "territori",
-     "q": "Què ha exigit la Comunitat de Madrid al Govern en funcions de Sánchez que paralitzi?",
-     "a": [
-      "La planificació hidrològica",
-      "Les oposicions docents",
-      "La llei d’habitatge",
-      "Els pressupostos"
-     ],
-     "exp": "Madrid demana al Govern en funcions que paralitzi la planificació hidrològica i els nous plans de conca.",
-     "u": "https://www.abc.es/espana/madrid/madrid-exige-gobierno-funciones-sanchez-paralice-planificacion-20261208161803-nt.html",
-     "s": [
-      "ABC",
-      "20minutos"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "geografia",
-     "q": "Quina és la capital de Saxònia-Anhalt, on l'AfD ha format govern?",
-     "a": [
-      "Magdeburg",
-      "Dresden",
-      "Erfurt",
-      "Leipzig"
-     ],
-     "exp": "Magdeburg és la capital de l'estat federal de Saxònia-Anhalt.",
-     "u": "https://www.20minutos.es/nacional/candidato-ultraderechista-afd-votacion-parlamento-gobierno-sajonia-anhalt_7070732_0.html",
-     "s": [
-      "20minutos",
-      "Ara"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "politica",
-     "q": "Com es diu la cambra baixa del Congrés dels Estats Units, de la qual forma part Ocasio-Cortez?",
-     "a": [
-      "Cambra de Representants",
-      "Senat",
-      "Parlament Federal",
-      "Cambra dels Comuns"
-     ],
-     "exp": "El Congrés dels EUA té dues cambres: el Senat i la Cambra de Representants, que és la baixa.",
-     "u": "https://www.ara.cat/internacional/estats-units/alexandria-ocasio-cortez-descarta-candidatura-presidencial-anuncia-presentara-pel-senat-2028_1_5936681.html",
-     "s": [
-      "Ara",
-      "VilaWeb"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "geografia",
-     "q": "Quin país fa frontera terrestre amb la ciutat autònoma de Melilla?",
-     "a": [
-      "Marroc",
-      "Algèria",
-      "Portugal",
-      "Mauritània"
-     ],
-     "exp": "Melilla, ciutat autònoma espanyola al nord d'Àfrica, només té frontera terrestre amb el Marroc.",
-     "u": "https://www.abc.es/espana/tres-furgonetas-trasladaban-votantes-residentes-marruecos-frontera-20261208013715-nt.html",
-     "s": [
-      "20minutos",
-      "ABC"
-     ]
-    }
-   ]
-  },
-  "2026-12-10": {
-   "v": 2,
-   "n": 10,
-   "model": "claude",
-   "questions": [
-    {
-     "k": "actualitat",
-     "t": "politica",
-     "q": "Quin dia es reuniran Sánchez i Feijóo a la Moncloa per començar el traspàs de poders?",
-     "a": [
-      "El 14 de desembre",
-      "El 11 de desembre",
-      "El 17 de desembre",
-      "El 21 de desembre"
-     ],
-     "exp": "El president en funcions i el líder del PP s'han citat a la Moncloa el dilluns 14 de desembre per començar a treballar en el traspàs de poders.",
-     "u": "https://www.lavanguardia.com/politica/20261209/11704003/sanchez-feijoo-reuniran-proximo-lunes-empezar-organizar-traspaso-poderes.html",
-     "s": [
-      "La Vanguardia",
-      "Europa Press"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "politica",
-     "q": "Qui ha presidit la primera reunió de la gestora del PSOE després de la marxa de Sánchez?",
-     "a": [
-      "Francina Armengol",
-      "Margarita Robles",
-      "Pilar Alegría",
-      "Yolanda Díaz"
-     ],
-     "exp": "Francina Armengol ha presidit la primera reunió de la comissió gestora del PSOE, que ha ajornat la decisió sobre el relleu de Sánchez.",
-     "u": "https://www.lavanguardia.com/politica/20261209/11704116/armengol-carga-pp-debut-frente-psoe-supieron-perder-ganar.html",
-     "s": [
-      "La Vanguardia",
-      "El Debate"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "campanya",
-     "q": "Quin organisme ha de resoldre els recursos de Vox contra el vot CERA, que frenen l'entrega d'actes als diputats?",
-     "a": [
-      "La Junta Electoral Central",
-      "El Tribunal Constitucional",
-      "El Tribunal Suprem",
-      "El Consell d'Estat"
-     ],
-     "exp": "La Junta Electoral Central resoldrà entre divendres i la setmana vinent els recursos de Vox sobre el vot dels residents a l'exterior.",
-     "u": "https://www.eldebate.com/espana/20261209/junta-electoral-resolvera-entre-viernes-proxima-semana-recursos-vox-sobre-voto-cera_489871.html",
-     "s": [
-      "El Debate",
-      "El País"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "internacional",
-     "q": "De quin territori deixarà de ser ministre principal Fabián Picardo el 17 de desembre?",
-     "a": [
-      "Gibraltar",
-      "Malta",
-      "Andorra",
-      "Mònaco"
-     ],
-     "exp": "Fabián Picardo deixarà el càrrec de ministre principal de Gibraltar el 17 de desembre.",
-     "u": "https://elpais.com/espana/2026-12-09/fabian-picardo-dejara-el-cargo-de-ministro-principal-de-gibraltar-el-17-de-diciembre.html",
-     "s": [
-      "El País",
-      "La Vanguardia"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "justicia",
-     "q": "Quin jutge investigarà de manera independent la causa de les «clavegueres» vinculada al PSOE?",
-     "a": [
-      "Santiago Pedraz",
-      "Manuel García-Castellón",
-      "Juan Carlos Peinado",
-      "Joaquín Aguirre"
-     ],
-     "exp": "El jutge de l'Audiència Nacional Santiago Pedraz ha acordat investigar de forma autònoma la peça de les «clavegueres».",
-     "u": "https://www.lavanguardia.com/politica/20261209/11703927/pedraz-investigara-manera-independiente-causa-cloaca-vinculada-psoe.html",
-     "s": [
-      "El Mundo",
-      "La Vanguardia"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "politica",
-     "q": "A quina institució es farà dissabte l'acte de benvinguda a Puigdemont arran del seu retorn a Catalunya?",
-     "a": [
-      "Parlament de Catalunya",
-      "Palau de la Generalitat",
-      "Ajuntament de Barcelona",
-      "Parlament Europeu"
-     ],
-     "exp": "La CUP assistirà a l'acte de benvinguda a Carles Puigdemont al Parlament, previst per dissabte.",
-     "u": "https://www.vilaweb.cat/noticies/cup-assistira-acte-benvinguda-puigdemont-parlament/",
-     "s": [
-      "VilaWeb",
-      "NacióDigital"
-     ]
-    },
-    {
-     "k": "actualitat",
-     "t": "immigracio",
-     "q": "Des de quina ciutat autònoma s'han fet els trasllats de menors migrants que Ayuso ha denunciat?",
-     "a": [
-      "Ceuta",
-      "Melilla",
-      "Las Palmas",
-      "Cadis"
-     ],
-     "exp": "Ayuso ha denunciat el delegat del Govern a Ceuta pels trasllats de menors migrants cap a la Comunitat de Madrid.",
-     "u": "https://www.lavanguardia.com/politica/20261209/11703897/ayuso-denuncia-delegado-gobierno-ceuta-envio-menores-migrantes.html",
-     "s": [
-      "La Vanguardia",
-      "infoLibre"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "historia",
-     "q": "Com es diu el parlament d'Israel, on el líder Eisenkot busca una majoria per desallotjar Netanyahu?",
-     "a": [
-      "Kenésset",
-      "Duma",
-      "Sejm",
-      "Majlis"
-     ],
-     "exp": "El parlament d'Israel és la Kenésset, de 120 escons.",
-     "u": "https://www.vilaweb.cat/noticies/eisenkot-acord-partit-ultraortodox-compta-majoria-fora-netanyahu/",
-     "s": [
-      "VilaWeb"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "geografia",
-     "q": "Quin estret comunica la Mediterrània i l'Atlàntic, just al costat de Gibraltar?",
-     "a": [
-      "L'estret de Gibraltar",
-      "L'estret de Messina",
-      "El Bòsfor",
-      "L'estret d'Ormuz"
-     ],
-     "exp": "L'estret de Gibraltar separa Europa i Àfrica i connecta la Mediterrània amb l'Atlàntic.",
-     "u": "https://elpais.com/espana/2026-12-09/fabian-picardo-dejara-el-cargo-de-ministro-principal-de-gibraltar-el-17-de-diciembre.html",
-     "s": [
-      "El País"
-     ]
-    },
-    {
-     "k": "cultura",
-     "t": "historia",
-     "q": "Quin any va tornar de l'exili el president de la Generalitat Josep Tarradellas?",
-     "a": [
-      "1977",
-      "1975",
-      "1979",
-      "1981"
-     ],
-     "exp": "Josep Tarradellas va tornar a Catalunya el 23 d'octubre de 1977, després de dècades d'exili.",
-     "u": "https://www.vilaweb.cat/noticies/mas-defensa-que-el-retorn-de-puigdemont-repara-una-anomalia-pero-no-suposa-tornar-a-la-normalitat/",
-     "s": [
-      "VilaWeb"
-     ]
-    }
-   ]
-  },
   "2026-12-11": {
    "v": 2,
    "n": 8,
@@ -2513,8 +2158,186 @@
      ]
     }
    ]
+  },
+  "2026-12-31": {
+   "v": 2,
+   "n": 10,
+   "model": "claude",
+   "questions": [
+    {
+     "k": "actualitat",
+     "t": "politica",
+     "q": "En quina ciutat francesa ha homenatjat Sánchez el president Manuel Azaña?",
+     "a": [
+      "Montauban",
+      "Tolosa de Llenguadoc",
+      "Perpinyà",
+      "Bordeus"
+     ],
+     "exp": "Pedro Sánchez va fer una ofrena floral a la tomba d'Azaña a Montauban, en un dels seus últims actes com a president del Govern.",
+     "u": "https://www.europapress.es/nacional/noticia-sanchez-participa-montauban-francia-homenaje-manuel-azana-20261230122726.html",
+     "s": [
+      "Europa Press",
+      "El Mundo"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "justicia",
+     "q": "Quin expresident valencià ha avalat el Tribunal Suprem no imputar per la dana?",
+     "a": [
+      "Carlos Mazón",
+      "Francisco Camps",
+      "Ximo Puig",
+      "Eduardo Zaplana"
+     ],
+     "exp": "El Suprem ha avalat la decisió del TSJ valencià de no imputar Carlos Mazón en la causa de la dana.",
+     "u": "https://www.ara.cat/politica/suprem-avala-decisio-no-imputar-mazon-tsj-valencia_25_5957124.html",
+     "s": [
+      "Ara",
+      "El Debate",
+      "La Vanguardia"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "habitatge",
+     "q": "Davant quin tribunal ha portat la Comunitat de Madrid el decret Maricarmen?",
+     "a": [
+      "Tribunal Constitucional",
+      "Tribunal Suprem",
+      "Audiència Nacional",
+      "Tribunal de Comptes"
+     ],
+     "exp": "El Govern d'Ayuso ha portat el decret Maricarmen al Constitucional per presumpta invasió de competències.",
+     "u": "https://www.ara.cat/politica/govern-d-ayuso-porta-decret-maricarmen-constitucional_25_5957228.html",
+     "s": [
+      "Ara",
+      "El Debate"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "societat",
+     "q": "Quina mesura aplicarà el Govern a moltes cel·les de les presons catalanes per la saturació?",
+     "a": [
+      "Afegir-hi un tercer llit",
+      "Cel·les d'ús individual",
+      "Tancar mòduls antics",
+      "Rebaixar el nombre de places"
+     ],
+     "exp": "El Govern ampliarà la capacitat de les presons catalanes amb mòduls nous i un tercer llit en algunes cel·les.",
+     "u": "https://www.vilaweb.cat/noticies/ampliacio-presons-catalanes-tercer-llit-celles-moduls-nous/",
+     "s": [
+      "VilaWeb",
+      "El Debate"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "internacional",
+     "q": "Contra l'atac de quin país han marxat a Madrid centenars de persones?",
+     "a": [
+      "Els Estats Units contra Cuba",
+      "Rússia contra Ucraïna",
+      "Israel contra l'Iran",
+      "Xina contra Taiwan"
+     ],
+     "exp": "Sindicats i partits han marxat a Madrid contra l'atac dels Estats Units a Cuba.",
+     "u": "https://www.europapress.es/nacional/noticia-mas-2000-personas-claman-vez-mas-madrid-contra-ataque-eeuu-cuba-trump-amenaza-20261230210112.html",
+     "s": [
+      "Europa Press",
+      "El Debate"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "justicia",
+     "q": "Sobre quin assumpte versava la denúncia de Manos Limpias contra Sánchez arxivada pel Suprem?",
+     "a": [
+      "La llei d'amnistia",
+      "El cas dels màsters",
+      "Els indults de 2021",
+      "La compra de vacunes"
+     ],
+     "exp": "El Suprem ha tombat el darrer intent de Manos Limpias d'imputar Sánchez per les revelacions sobre l'amnistia.",
+     "u": "https://www.ara.cat/politica/suprem-tomba-denuncia-manos-limpias-sanchez-l-amnistia_25_5957246.html",
+     "s": [
+      "Ara",
+      "eldiario.es",
+      "20minutos"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "politica",
+     "q": "A quina cambra ha fet el salt María Jesús Montero després de les eleccions generals?",
+     "a": [
+      "Senat",
+      "Congrés dels Diputats",
+      "Parlament Europeu",
+      "Parlament d'Andalusia"
+     ],
+     "exp": "Montero ha saltat al Senat, un fet que ha generat debat dins del PSOE andalús.",
+     "u": "https://www.eldebate.com/espana/andalucia/20261231/salto-montero-senado-fractura-definitivamente-psoe-andalucia-parece-sucursal-ferraz_496644.html",
+     "s": [
+      "El Debate",
+      "ABC"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "historia",
+     "q": "Quin càrrec va ocupar Manuel Azaña durant la Guerra Civil espanyola?",
+     "a": [
+      "President de la República",
+      "President de la Generalitat",
+      "Cap de l'Estat Major",
+      "President de les Corts"
+     ],
+     "exp": "Azaña va ser president de la Segona República entre 1936 i 1939 i va morir a Montauban el 1940.",
+     "u": "https://www.20minutos.es/nacional/sanchez-visita-este-miercoles-tumba-manuel-azana-francia-dos-semanas-abandonar-moncloa_7079068_0.html",
+     "s": [
+      "20minutos",
+      "El País"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "ciencia",
+     "q": "Què significa la sigla DANA, coneguda per les pluges torrencials?",
+     "a": [
+      "Depressió aïllada en nivells alts",
+      "Depressió atlàntica de nord-est",
+      "Direcció d'aigües no assolides",
+      "Descàrrega acumulada de neu"
+     ],
+     "exp": "DANA vol dir «depressió aïllada en nivells alts», un fenomen meteorològic lligat a pluges intenses.",
+     "u": "https://www.abc.es/espana/comunidad-valenciana/victimas-dana-despiden-ano-rabia-exigen-justicia-20261230093802-nt.html",
+     "s": [
+      "ABC",
+      "El Debate"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "cultura",
+     "q": "Quina orquestra ofereix cada 1 de gener el famós Concert de Cap d'Any de Viena?",
+     "a": [
+      "Filharmònica de Viena",
+      "Simfònica de Viena",
+      "Filharmònica de Berlín",
+      "Orquestra del Concertgebouw"
+     ],
+     "exp": "El Concert de Cap d'Any de Viena l'interpreta l'Orquestra Filharmònica de Viena al Musikverein.",
+     "u": "https://www.vilaweb.cat/noticies/els-paisos-baltics-i-ucraina-es-neguen-a-emetre-el-concert-de-cap-dany-de-viena-per-leleccio-dun-director-rus/",
+     "s": [
+      "VilaWeb"
+     ]
+    }
+   ]
   }
  },
  "about": "Test d'actualitat del dia (secció Inici i Rànquing). El genera cada matí tools/update-test.js amb la IA de Cloudflare i una verificació. La primera resposta de 'a' és la correcta (l'app les barreja). 'k': actualitat o cultura.",
- "updated": 1798607366744
+ "updated": 1798693763372
 }

@@ -2336,8 +2336,171 @@
      ]
     }
    ]
+  },
+  "2027-01-01": {
+   "v": 2,
+   "n": 10,
+   "model": "claude",
+   "questions": [
+    {
+     "k": "actualitat",
+     "t": "politica",
+     "q": "Quina força política ha quedat exclosa de la ronda de contactes d'investidura de Feijóo?",
+     "a": [
+      "EH Bildu",
+      "PNB",
+      "UPN",
+      "PSOE"
+     ],
+     "exp": "Feijóo iniciarà el 7 de gener una ronda de contactes amb els grups parlamentaris de cara a la investidura i n'ha exclòs EH Bildu.",
+     "u": "https://www.abc.es/espana/feijoo-arrancara-enero-ronda-contactos-investidura-excluye-20261231102128-nt.html",
+     "s": [
+      "ABC",
+      "El Mundo",
+      "VilaWeb"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "internacional",
+     "q": "Quina missió de l'ONU al Líban, amb militars espanyols durant 20 anys, ha acabat el mandat?",
+     "a": [
+      "FINUL",
+      "KFOR",
+      "EUFOR Althea",
+      "MINUSMA"
+     ],
+     "exp": "La FINUL, la força de l'ONU al Líban, ha conclòs el seu mandat i Feijóo ha homenatjat els militars espanyols que hi han participat.",
+     "u": "https://www.europapress.es/seguridad-y-defensa/noticia-feijoo-rinde-homenaje-militares-libano-concluir-mandato-finul-espana-orgullosa-vosotros-20261231122455.html",
+     "s": [
+      "Europa Press",
+      "El Debate"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "immigracio",
+     "q": "Quina ciutat autònoma afronta l'arribada de migrants amb un comandament únic del Govern?",
+     "a": [
+      "Ceuta",
+      "Melilla",
+      "Algesires",
+      "Tarifa"
+     ],
+     "exp": "El Govern treballa per buidar d'immigrants els espais de Ceuta, on s'ha activat un comandament únic, i admet que continuaran arribant persones.",
+     "u": "https://www.20minutos.es/nacional/gobierno-senala-que-trabaja-para-despejar-todos-los-espacios-migrante-ceuta-pero-advierte-que-siempre-van-llegar_7079407_0.html",
+     "s": [
+      "20minutos",
+      "El Español"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "internacional",
+     "q": "Quin territori té una nova ministra principal que rebutja negociar la sobirania amb Espanya?",
+     "a": [
+      "Gibraltar",
+      "Jersey",
+      "Bermudes",
+      "Illes Malvines"
+     ],
+     "exp": "La nova ministra principal de Gibraltar, Gemma Arias-Vásquez, ha dit que no negociarà la sobirania del Penyal amb el futur govern espanyol.",
+     "u": "https://www.europapress.es/nacional/noticia-nueva-ministra-principal-gibraltar-niega-negociar-futuro-nuevo-gobierno-espanol-soberania-penon-20261229082656.html",
+     "s": [
+      "Europa Press",
+      "El Debate",
+      "VilaWeb"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "societat",
+     "q": "Quin organisme públic va patir el ciberatac pel qual han detingut un jove a Barcelona?",
+     "a": [
+      "La DGT (Trànsit)",
+      "L'Agència Tributària",
+      "La Seguretat Social",
+      "El SEPE"
+     ],
+     "exp": "La Guardia Civil ha detingut a Barcelona el presumpte autor del ciberatac que va afectar els serveis de la DGT.",
+     "u": "https://www.eldiario.es/politica/guardia-civil-detiene-barcelona-hacker-chino-ciberataque-dgt_1_13765410.html",
+     "s": [
+      "eldiario.es",
+      "Vozpópuli"
+     ]
+    },
+    {
+     "k": "actualitat",
+     "t": "cultura",
+     "q": "Quina ciutat gallega obre la Porta Santa per començar l'Any Jacobeu de 2027?",
+     "a": [
+      "Santiago de Compostel·la",
+      "A Corunya",
+      "Lugo",
+      "Ourense"
+     ],
+     "exp": "El 2027 és Any Jacobeu (el 25 de juliol cau en diumenge) i la Porta Santa de la catedral de Santiago de Compostel·la s'obre per iniciar-lo.",
+     "u": "https://www.abc.es/espana/castilla-leon/apertura-puerta-perdon-marca-inicio-ano-jacobeo-20261231183352-nt.html",
+     "s": [
+      "ABC",
+      "El Debate"
+     ]
+    },
+    {
+     "k": "cultura",
+     "t": "geografia",
+     "q": "Quina és la capital del Líban, país on ha acabat la missió FINUL?",
+     "a": [
+      "Beirut",
+      "Damasc",
+      "Amman",
+      "Trípoli"
+     ],
+     "exp": "Beirut és la capital del Líban.",
+     "u": "https://www.europapress.es/seguridad-y-defensa/noticia-feijoo-rinde-homenaje-militares-libano-concluir-mandato-finul-espana-orgullosa-vosotros-20261231122455.html"
+    },
+    {
+     "k": "cultura",
+     "t": "historia",
+     "q": "Quin tractat del 1713 va cedir Gibraltar a la Gran Bretanya?",
+     "a": [
+      "Tractat d'Utrecht",
+      "Pau de Westfàlia",
+      "Tractat de Versalles",
+      "Congrés de Viena"
+     ],
+     "exp": "Pel Tractat d'Utrecht (1713), que va posar fi a la Guerra de Successió, Espanya va cedir Gibraltar.",
+     "u": "https://www.europapress.es/nacional/noticia-nueva-ministra-principal-gibraltar-niega-negociar-futuro-nuevo-gobierno-espanol-soberania-penon-20261229082656.html"
+    },
+    {
+     "k": "cultura",
+     "t": "geografia",
+     "q": "Quin estret separa Ceuta de la península Ibèrica?",
+     "a": [
+      "Estret de Gibraltar",
+      "Estret del Bòsfor",
+      "Estret de Messina",
+      "Estret d'Ormuz"
+     ],
+     "exp": "L'estret de Gibraltar separa Europa i Àfrica, i Ceuta és a la riba africana.",
+     "u": "https://www.20minutos.es/nacional/gobierno-senala-que-trabaja-para-despejar-todos-los-espacios-migrante-ceuta-pero-advierte-que-siempre-van-llegar_7079407_0.html"
+    },
+    {
+     "k": "cultura",
+     "t": "politica",
+     "q": "Segons la Constitució, qui proposa el candidat a la presidència del Govern després de consultar els grups?",
+     "a": [
+      "El Rei",
+      "El Tribunal Constitucional",
+      "El Consell d'Estat",
+      "El Senat"
+     ],
+     "exp": "L'article 99 de la Constitució atribueix al Rei la proposta de candidat, després de consultar els representants dels grups parlamentaris.",
+     "u": "https://www.abc.es/espana/constitucion-cortes-formacion-nuevo-congreso-senado-directo-20261223091839-di.html"
+    }
+   ]
   }
  },
  "about": "Test d'actualitat del dia (secció Inici i Rànquing). El genera cada matí tools/update-test.js amb la IA de Cloudflare i una verificació. La primera resposta de 'a' és la correcta (l'app les barreja). 'k': actualitat o cultura.",
- "updated": 1798693763372
+ "updated": 1798780217903
 }

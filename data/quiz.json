@@ -1,7 +1,119 @@
 {
   "about": "Preguntes del quiz de l'actualitat (secció Notícies). Les genera cada dia tools/update-quiz.js (GitHub Models, capa gratuïta) amb verificació; també se n'hi poden afegir a mà. Han de ser sobre els fets, no sobre els mitjans. La primera resposta de 'a' és la correcta (l'app les barreja). Cada pregunta es fa servir durant 10 dies a partir de 'd'.",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "questions": [
+    {
+      "d": "2027-01-01",
+      "t": "campanya",
+      "q": "Quina data iniciarà Alberto Núñez Feijóo la ronda de contactes per a la seva investidura, excloent EH Bildu?",
+      "a": [
+        "7 de gener",
+        "15 de gener",
+        "22 de gener",
+        "29 de gener"
+      ],
+      "exp": "Diversos mitjans informen que Feijóo començarà la ronda de contactes el 7 de gener, amb la decisió d'excloure EH Bildu d'aquestes reunions.",
+      "u": "https://www.abc.es/espana/feijoo-arrancara-enero-ronda-contactos-investidura-excluye-20261231102128-nt.html",
+      "auto": true
+    },
+    {
+      "d": "2027-01-01",
+      "t": "campanya",
+      "q": "Quin partit ha confirmat que assistirà a la ronda de contactes de Feijóo per a l'investidura?",
+      "a": [
+        "PSOE",
+        "PP",
+        "Vox",
+        "Junts"
+      ],
+      "exp": "El PSOE ha anunciat la seva participació a la ronda de contactes de Feijóo, tal com es reflecteix en diverses fonts.",
+      "u": "https://www.eldebate.com/espana/20261231/psoe-acudira-ronda-contactos-feijoo-investidura-erc-bng-rechazan_496973.html",
+      "auto": true
+    },
+    {
+      "d": "2027-01-01",
+      "t": "campanya",
+      "q": "Quin partit ha declinat assistir a la ronda de contactes de Feijóo a causa del veto a EH Bildu?",
+      "a": [
+        "ERC",
+        "PP",
+        "Vox",
+        "Ciudadanos"
+      ],
+      "exp": "ERC ha comunicat que no acudirà a la ronda de contactes de Feijóo per protestar del veto a EH Bildu.",
+      "u": "https://www.elmundo.es/cataluna/2026/12/31/6b364615e9cf4ab5578b459b.html",
+      "auto": true
+    },
+    {
+      "d": "2027-01-01",
+      "t": "campanya",
+      "q": "Quin partit ha anunciat que no assistirà a la ronda de Feijóo i l'ha acusat d'intentar amagar un acord amb Vox?",
+      "a": [
+        "Compromís",
+        "PSOE",
+        "PP",
+        "Más País"
+      ],
+      "exp": "Compromís ha declarat que no acudirà a la ronda de Feijóo i ha acusat el president de voler amagar un acord amb Vox.",
+      "u": "https://www.eldebate.com/espana/comunidad-valenciana/20261231/compromis-no-acudira-ronda-feijoo-ocultar-todo-tiene-arreglado-vox_497048.html",
+      "auto": true
+    },
+    {
+      "d": "2027-01-01",
+      "t": "politica",
+      "q": "Quina declaració ha fet Azcón sobre el nou govern espanyol?",
+      "a": [
+        "Ha celebrat que el nou govern nàixerà lliure d'influència independentista",
+        "Ha criticat la presència d'independentistes al govern",
+        "Ha demanat la dimissió del president",
+        "Ha proposat una nova reforma constitucional"
+      ],
+      "exp": "Azcón ha manifestat que el futur govern estarà lliure d'influència independentista, segons diversos informes de premsa.",
+      "u": "https://naciodigital.cat/politica/azcon-celebra-des-de-sixena-que-el-nou-govern-espanyol-estara-lliure-de-la-influencia-independentista.html",
+      "auto": true
+    },
+    {
+      "d": "2027-01-01",
+      "t": "politica",
+      "q": "Quina postura ha adoptat Pérez Llorca respecte al govern de Feijóo?",
+      "a": [
+        "Ha ofert diàleg i major lleialtat institucional",
+        "Ha rebutjat qualsevol col·laboració",
+        "Ha demanat la dimissió del president",
+        "Ha proposat una moció de censura"
+      ],
+      "exp": "Pérez Llorca ha ofert diàleg i ha subratllat la necessitat d'una major lleialtat institucional al govern de Feijóo.",
+      "u": "https://www.elmundo.es/espana/2026/12/31/6b3617a7e85ece5c118b4593.html",
+      "auto": true
+    },
+    {
+      "d": "2027-01-01",
+      "t": "territori",
+      "q": "Quina afirmació ha fet el president de la Junta de Castilla‑La Mancha, Page, sobre la situació del territori?",
+      "a": [
+        "Ha declarat que la regió té la consciència tranquil·la i compleix la Constitució",
+        "Ha advertit d'una crisi institucional",
+        "Ha sol·licitat una reforma fiscal",
+        "Ha anunciat la renúncia al càrrec"
+      ],
+      "exp": "Page ha afirmat que Castilla‑La Mancha té la consciència tranquil·la i que està complint la Constitució, segons diverses fonts.",
+      "u": "https://www.eldebate.com/espana/20261231/page-afirma-castilla-mancha-tiene-conciencia-tranquila-cumple-constitucion_497066.html",
+      "auto": true
+    },
+    {
+      "d": "2027-01-01",
+      "t": "campanya",
+      "q": "Quina acció ha pres el PSOE a la ronda de contactes de Feijóo segons les notícies?",
+      "a": [
+        "Ha assistit a la ronda i ha demanat que es revelin les negociacions amb Vox",
+        "Ha boicotejat la ronda",
+        "Ha proposat una nova data",
+        "Ha sol·licitat la inclusió d'EH Bildu"
+      ],
+      "exp": "El PSOE ha confirmat la seva assistència a la ronda de contactes i ha exigit que Feijóo reveli les negociacions amb Vox.",
+      "u": "https://www.eldebate.com/espana/20261231/psoe-acudira-ronda-contactos-feijoo-investidura-erc-bng-rechazan_496973.html",
+      "auto": true
+    },
     {
       "d": "2026-12-31",
       "t": "politica",
@@ -561,63 +673,7 @@
       "exp": "Segons els informes, la sessió inaugural serà presidida per un militar vinculat a Vox i per dos joves representants de Vox i ERC.",
       "u": "https://www.europapress.es/nacional/noticia-militar-vox-dos-jovenes-vox-erc-dirigiran-sesion-constitutiva-nuevo-congreso-20261223073337.html",
       "auto": true
-    },
-    {
-      "d": "2026-12-22",
-      "t": "justicia",
-      "q": "Quin fet ha anunciat el Govern respecte al maquinista del tren Alvia?",
-      "a": [
-        "Ha concedit un indult al maquinista del Alvia",
-        "Ha condemnat el maquinista del Alvia a una pena de presó",
-        "Ha ordenat la seva expulsió del servei ferroviari",
-        "Ha iniciat una investigació per corrupció contra el maquinista"
-      ],
-      "exp": "El Govern ha aprovat un indult parcial per al maquinista del tren Alvia, reduint la seva condemna. La mesura apareix tant en la cobertura d'ABC com en la d'El Debate.",
-      "u": "https://www.abc.es/espana/gobierno-indulta-parcialmente-maquinista-alvia-accidente-ferroviario-20261221102136-nt.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-22",
-      "t": "habitatge",
-      "q": "Quina iniciativa legislativa han presentat el PP i Vox en matèria d'habitatge a Castella i Lleó?",
-      "a": [
-        "Proposen una nova llei de vivienda que prioritza l'arrelament real i verificable",
-        "Demanen l'abolició total de les lleis d'habitatge existent",
-        "Proposen augmentar els impostos a la propietat per finançar habitatge social",
-        "Soliciten la creació d'un fons europeu d'habitatge per la regió"
-      ],
-      "exp": "El PP i Vox han presentat una proposta de llei d'habitatge que posa èmfasi en l'arrelament real i verificable dels propietaris, segons informes d'ABC i d'El Mundo.",
-      "u": "https://www.abc.es/espana/castilla-leon/pp-vox-plantean-nueva-ley-vivienda-castilla-20261221130540-nt.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-22",
-      "t": "parlament",
-      "q": "Quin acord ha pres el PSOE amb ERC respecte a la composició de la Mesa del Congrés?",
-      "a": [
-        "Cedirà un lloc a ERC a la Mesa del Congrés",
-        "Negarà qualsevol representació a ERC a la Mesa del Congrés",
-        "Cedirà dos llocs a ERC a la Mesa del Senat",
-        "Proposarà un acord de rotació de places entre ERC i el PSOE"
-      ],
-      "exp": "El PSOE ha acceptat cedir una plaça a ERC a la Mesa del Congrés, tal com s'indica en les notícies de 20minutos i La Vanguardia.",
-      "u": "https://www.20minutos.es/nacional/psoe-pacta-ceder-un-puesto-erc-mesa-congreso-otro-frente-amplio-senado_7076451_0.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-22",
-      "t": "campanya",
-      "q": "Quina decisió han pres el PP i Vox respecte al pacte programàtic abans del 23 de novembre?",
-      "a": [
-        "Han allunyat el pacte programàtic abans del 23",
-        "Han signat el pacte programàtic el 22 de novembre",
-        "Han decidit posposar la negociació del pacte fins a gener",
-        "Han augmentat el contingut del pacte amb noves mesures econòmiques"
-      ],
-      "exp": "Segons Europa Press i NacióDigital, el PP i Vox han decidit allunyar un pacte programàtic abans del 23 de novembre, mostrant una ruptura en les negociacions.",
-      "u": "https://www.europapress.es/nacional/noticia-pp-vox-alejan-pacto-programatico-antes-dia-23-cerrar-primer-acuerdo-mesas-congreso-senado-20261221180457.html",
-      "auto": true
     }
   ],
-  "updatedAuto": "2026-12-31"
+  "updatedAuto": "2027-01-01"
 }

@@ -1,7 +1,77 @@
 {
   "about": "Preguntes del quiz de l'actualitat (secció Notícies). Les genera cada dia tools/update-quiz.js (GitHub Models, capa gratuïta) amb verificació; també se n'hi poden afegir a mà. Han de ser sobre els fets, no sobre els mitjans. La primera resposta de 'a' és la correcta (l'app les barreja). Cada pregunta es fa servir durant 10 dies a partir de 'd'.",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "questions": [
+    {
+      "d": "2027-01-02",
+      "t": "politica",
+      "q": "Quina mesura ha pres Feijóo respecte a Bildu en la ronda de contactes per a l'investidura?",
+      "a": [
+        "Ha exclòs Bildu de la ronda de contactes",
+        "Ha convidat Bildu a la ronda de contactes",
+        "Ha mantingut una posició neutral sobre Bildu",
+        "Ha demanat al Rei que medi entre Bildu i el PP"
+      ],
+      "exp": "Feijóo ha decidit no incloure EH Bildu en les negociacions per a l'investidura, una decisió confirmada tant per Europa Press com per El País.",
+      "u": "https://www.europapress.es/nacional/noticia-feijoo-abascal-afrontan-recta-final-negociacion-mientras-vox-pide-garantias-temor-perder-peso-politico-20270102092952.html",
+      "auto": true
+    },
+    {
+      "d": "2027-01-02",
+      "t": "habitatge",
+      "q": "Segons les enquestes, quina és la prioritat majoritària dels votants espanyols?",
+      "a": [
+        "L'accés a la vivenda",
+        "La reducció d'impostos",
+        "L'augment de les pensions",
+        "La lluita contra la immigració irregular"
+      ],
+      "exp": "Diverses enquestes mostren que la majoria dels votants considera la vivenda com la prioritat principal, encara que els votants de PP i Vox posen més èmfasi en la immigració.",
+      "u": "https://www.elespanol.com/espana/politica/20270102/mayoria-cree-vivienda-debe-prioridad-feijoo-votantes-pp-vox-anteponen-inmigracion-ilegal/1003744512764_0.html",
+      "auto": true
+    },
+    {
+      "d": "2027-01-02",
+      "t": "politica",
+      "q": "Quants presidents autonòmics del PP i del PSOE s'han anunciat que s'augmentaràn el sou el 2027?",
+      "a": [
+        "Cinc del PP i tres del PSOE",
+        "Tres del PP i cinc del PSOE",
+        "Dos del PP i dos del PSOE",
+        "Cap del PP i cap del PSOE"
+      ],
+      "exp": "Segons El Debate i Europa Press, cinc presidents autonòmics del PP i tres del PSOE incrementaran el seu salari l'any 2027.",
+      "u": "https://www.eldebate.com/espana/20270101/cinco-presidentes-autonomicos-pp-tres-psoe-subiran-sueldo-2027_497255.html",
+      "auto": true
+    },
+    {
+      "d": "2027-01-02",
+      "t": "parlament",
+      "q": "Quina és la data prevista per a la constitució dels grups parlamentaris al Congrés, com a pas previ a la investidura de Feijóo?",
+      "a": [
+        "4 de gener",
+        "7 de gener",
+        "13 de gener",
+        "1 de febrer"
+      ],
+      "exp": "La agenda estableix que la constitució dels grups parlamentaris tindrà lloc el 4 de gener, seguida de les consultes al candidat el 7 i la votació el 13.",
+      "u": "https://www.20minutos.es/nacional/cuenta-atras-congreso-para-investir-feijoo-constitucion-los-grupos-4-enero-consultas-candidato-7-voto-13_7079641_0.html",
+      "auto": true
+    },
+    {
+      "d": "2027-01-02",
+      "t": "parlament",
+      "q": "Quina acció ha pres el Congrés en relació amb l'organització de la investidura de Feijóo?",
+      "a": [
+        "Ha finalitzat els detalls organitzatius i la distribució d'escons",
+        "Ha posposat la data de l'investidura",
+        "Ha refusat reconèixer els grups parlamentaris",
+        "Ha demanat una nova elecció"
+      ],
+      "exp": "El Congrés ha completat els preparatius logístics i la distribució d'escons al hemicicle per a l'investidura, tal com informen El Debate i Europa Press.",
+      "u": "https://www.eldebate.com/espana/20270101/congreso-ultima-detalles-organizativos-antes-investidura-grupos-batalla-asientos_497166.html",
+      "auto": true
+    },
     {
       "d": "2027-01-01",
       "t": "campanya",
@@ -589,91 +659,7 @@
       "exp": "El PP ha declarat que, malgrat diversos intents de negociació, encara desconeix si Vox formarà part del govern i ha ajornat el pacte fins després de les festes de Reis.",
       "u": "https://www.20minutos.es/nacional/pp-admite-que-no-sabe-si-vox-entrara-gobierno-tras-tantearle-varias-veces-sin-exito-aleja-pacto-hasta-despues-reyes_7077314_0.html",
       "auto": true
-    },
-    {
-      "d": "2026-12-23",
-      "t": "parlament",
-      "q": "Qui presidirà el Congrés dels Diputats en la nova legislatura?",
-      "a": [
-        "Álvarez de Toledo",
-        "Pedro Rollán",
-        "Cayetana Gamarra",
-        "Rafael Segovia"
-      ],
-      "exp": "Diversos mitjans confirmen que Álvarez de Toledo ha estat elegida presidenta del Congrés després de la constitució de les Corts.",
-      "u": "https://www.elespanol.com/espana/politica/20261223/alvarez-toledo-presidira-congreso-izquierda-pie-guerra-pinganillos-formulas-acatamiento/1003744504171_0.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-23",
-      "t": "parlament",
-      "q": "Quins partits van prendre el control del poder legislatiu amb la constitució del Congrés i del Senat?",
-      "a": [
-        "PP i Vox",
-        "PSOE i ERC",
-        "PP i PSOE",
-        "Vox i PNV"
-      ],
-      "exp": "Segons diversos informes, el PP i Vox van aconseguir la majoria i van assumir el control del Congrés i del Senat en la sessió inaugural.",
-      "u": "https://www.lavanguardia.com/politica/20261223/11715255/pp-vox-toman-control-legislativo-constitucion-congreso-senado.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-23",
-      "t": "campanya",
-      "q": "Quin termini va fixar Vox per decidir si entra al govern?",
-      "a": [
-        "La primera quinzena de gener",
-        "El dia 23 de novembre",
-        "El 31 de desembre",
-        "El 15 de febrer"
-      ],
-      "exp": "Vox va anunciar que comunicarà la seva decisió d’entrar al govern a principis de gener, concretament la primera quinzena.",
-      "u": "https://www.europapress.es/nacional/noticia-vox-apunta-primera-quincena-enero-dar-conocer-decision-entrar-gobierno-20261222163806.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-23",
-      "t": "politica",
-      "q": "Què va exigir el PP a Sánchez respecte al traspàs de poders?",
-      "a": [
-        "Més claredat i informació detallada",
-        "Un augment del pressupost per a les Corts",
-        "La dimissió del ministre d’Interior",
-        "La convocació d’un referèndum autonòmic"
-      ],
-      "exp": "El PP ha demanat a Sánchez que proporcioni informació més clara i completa sobre el procés de traspàs de poders.",
-      "u": "https://naciodigital.cat/politica/pp-i-vox-demanen-mes-claredat-al-govern-de-sanchez-en-la-nova-reunio-pel-traspas-de-poders.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-23",
-      "t": "politica",
-      "q": "Quina mesura ha pres Feijóo respecte al “verso suelto” i al poder d’arbitrar el Congrés?",
-      "a": [
-        "L’ha separat del Govern i li ha donat la facultat d’arbitrar el Congrés",
-        "L’ha nomenat com a nou president del Senat",
-        "L’ha promogut a ministre d’Exteriors",
-        "L’ha expulsat del partit"
-      ],
-      "exp": "Feijóo ha retirat el “verso suelto” del Govern i li ha assignat la responsabilitat d’arbitrar les decisions del Congrés.",
-      "u": "https://www.infolibre.es/politica/feijoo-aparta-gobierno-verso-suelto-le-entrega-arbitrar-congreso_1_2243166.html",
-      "auto": true
-    },
-    {
-      "d": "2026-12-23",
-      "t": "parlament",
-      "q": "Quines persones dirigiran la sessió constitutiva del nou Congrés?",
-      "a": [
-        "Un militar de Vox i dos joves de Vox i ERC",
-        "Dos militars del PSOE i una diputada d’ERC",
-        "Un senador del PP i una diputada del PNV",
-        "Tres membres del govern autonòmic de Catalunya"
-      ],
-      "exp": "Segons els informes, la sessió inaugural serà presidida per un militar vinculat a Vox i per dos joves representants de Vox i ERC.",
-      "u": "https://www.europapress.es/nacional/noticia-militar-vox-dos-jovenes-vox-erc-dirigiran-sesion-constitutiva-nuevo-congreso-20261223073337.html",
-      "auto": true
     }
   ],
-  "updatedAuto": "2027-01-01"
+  "updatedAuto": "2027-01-02"
 }
